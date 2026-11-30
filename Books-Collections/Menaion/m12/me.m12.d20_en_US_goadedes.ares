@@ -27,20 +27,20 @@ meHO.note2 = ""
 meVE.Stichera01.poet = poets_en_US_goadedes.po.Anatoliou
 meVE.Stichera01.mode = miscellanea_en_US_goadedes.misc.Mode1
 meVE.Stichera01.melody = ""
-meVE.Stichera01.incipit = "…"
-meVE.Stichera01.text = ""
+meVE.Stichera01.incipit = "Let us begin…"
+meVE.Stichera01.text = "Let us begin to celebrate the Birth of Christ, O people. Let us lift up our minds and mentally be transported to Bethlehem; and using our imagination, let us see the Virgin hurrying to the Grotto, to give birth to the Lord of all, who is our God. Witnessing the great wonders surrounding this birth, Joseph saw a human infant, wrapped in swaddling clothes, but understood from all that happened that this was the true God, who is granting to our souls the great mercy."
 
 meVE.Stichera02.poet = poets_en_US_goadedes.po.Anatoliou
 meVE.Stichera02.mode = miscellanea_en_US_goadedes.misc.Mode1
 meVE.Stichera02.melody = ""
-meVE.Stichera02.incipit = "…"
-meVE.Stichera02.text = ""
+meVE.Stichera02.incipit = "Let us begin to celebrate…"
+meVE.Stichera02.text = "Let us begin to celebrate the Birth of Christ, O people. Let us lift up our minds and mentally be transported to Bethlehem; and using our imagination, let us see the great mystery in the Grotto: Eden has been reopened, as from the pure Virgin God comes forth, fully divine and fully human. So let us cry aloud: “Holy God, the unoriginate Father, Holy Mighty, the incarnate Son, Holy Immortal, the Comforter Spirit: O Holy Trinity, glory to You!”"
 
 meVE.Stichera03.poet = poets_en_US_goadedes.po.Anatoliou
 meVE.Stichera03.mode = miscellanea_en_US_goadedes.misc.Mode1
 meVE.Stichera03.melody = ""
-meVE.Stichera03.incipit = "…"
-meVE.Stichera03.text = ""
+meVE.Stichera03.incipit = "Hear, O heavens…"
+meVE.Stichera03.text = "Hear, O heavens, and listen, O earth; for the Son and Logos of God and Father is going to be born of a virgin Girl, by the good pleasure of the Father who impassibly begot Him and the cooperation of the Holy Spirit. Prepare for this, O Bethlehem, and you, O Eden, now open your gate. He who is becomes what He was not, the fashioner of all creation is being formed, He who grants to the world the great mercy."
 
 meVE.Stichera04.mode = miscellanea_en_US_goadedes.misc.Mode4
 meVE.Stichera04.greekmelody = he.a.m4_en_US_goadedes.heAU.OExYpsistouKlitheis.greekname
