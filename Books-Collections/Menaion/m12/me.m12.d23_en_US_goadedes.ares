@@ -91,8 +91,8 @@ meVE.AposGlory.text = ""
 meVE.AposBoth.poet = poets_en_US_goadedes.po.Anatoliou
 meVE.AposBoth.mode = miscellanea_en_US_goadedes.misc.Mode3
 meVE.AposBoth.melody = ""
-meVE.AposBoth.incipit = "…"
-meVE.AposBoth.text = ""
+meVE.AposBoth.incipit = "Bethlehem, prepare…"
+meVE.AposBoth.text = "Bethlehem, prepare, for Eden is reopened. Ephrathah, get ready, for Adam is renewed and so is Eve. The curse has been lifted; salvation has blossomed in the world, and the souls of the Righteous adorn themselves, offering a hymn of praise instead of a gift of perfume, as they receive salvation of soul and incorruption. For behold, He is lying in a manger, calling us to celebrate with spiritual songs, as we unceasingly cry aloud, “O Lord, glory to You!”"
 
 meVE.Apolytikion1.mode = miscellanea_en_US_goadedes.misc.Mode4
 meVE.Apolytikion1.greekmelody = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.greekname
@@ -103,8 +103,8 @@ meVE.Apolytikion1.text = me.m12.d20_en_US_goadedes.meVE.Apolytikion1.text
 meVE.Apolytikion2.mode = miscellanea_en_US_goadedes.misc.Mode3
 meVE.Apolytikion2.greekmelody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.greekname
 meVE.Apolytikion2.melody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.name
-meVE.Apolytikion2.incipit = "…"
-meVE.Apolytikion2.text = ""
+meVE.Apolytikion2.incipit = "Let us extol…"
+meVE.Apolytikion2.text = "Let us extol and praise that wondrous isle of Crete, * for bringing forth like sweet flowers those paragons * of holy Martyrs, who indeed were precious as the pearls of Christ. * For although these blessed men * were in number a meager ten, * they put to shame the myriads * of demonic hosts, defeating them. * And therefore they received shining halos * of victory as staunch and steadfast Martyrs of Christ."
 
 meVE.Apolytikion3ger.poet = poets_en_US_goadedes.po.Gerasimou
 meVE.Apolytikion3ger.mode = miscellanea_en_US_goadedes.misc.Mode3
@@ -1012,8 +1012,8 @@ meMA.AposGlory.text = ""
 meMA.AposBoth.poet = poets_en_US_goadedes.po.Anatoliou
 meMA.AposBoth.mode = miscellanea_en_US_goadedes.misc.Mode8
 meMA.AposBoth.melody = ""
-meMA.AposBoth.incipit = "…"
-meMA.AposBoth.text = ""
+meMA.AposBoth.incipit = "Born in Bethlehem…"
+meMA.AposBoth.text = "Born in Bethlehem is the Maker of all, and Eden is opened by the pre-eternal King. The fiery sword turns aside; the barrier wall has come down. The heavenly powers mingle with people on earth. Angels and humans join in mighty celebration. Let those who are pure approach Him who is pure, and let us see the Virgin, like the cherubic throne of glory, in her womb carrying God whom nothing can contain, and holding Him whom the Cherubim hold with fear, so that He might grant to the world the great mercy."
 
 meLI.Kontakion1.mode = me.m12.d23_en_US_goadedes.meMA.Kontakion1.mode
 meLI.Kontakion1.greekmelody = me.m12.d23_en_US_goadedes.meMA.Kontakion1.greekmelody
