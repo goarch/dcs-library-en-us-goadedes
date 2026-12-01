@@ -63,8 +63,8 @@ meVE.MM.Stichera456as567.text = properties_en_US_goadedes.media.key
 meVE.SticGlory.poet = poets_en_US_goadedes.po.Anatoliou
 meVE.SticGlory.mode = miscellanea_en_US_goadedes.misc.Mode8
 meVE.SticGlory.melody = ""
-meVE.SticGlory.incipit = "…"
-meVE.SticGlory.text = ""
+meVE.SticGlory.incipit = "O St. Ignatius…"
+meVE.SticGlory.text = "O St. Ignatius, held by God, holding Christ, your Love, close to your heart, you received the reward for your priestly service of the Gospel of Christ: to end your life through the shedding of your own blood. Being, as you wrote, the immortal Farmer’s wheat, you were ground by the teeth of wild beasts, and indeed became for Him pure and pleasing bread. O blessed Athlete, intercede for us."
 
 meVE.SticBoth.mode = miscellanea_en_US_goadedes.misc.Mode8
 meVE.SticBoth.melody = ""
@@ -74,8 +74,8 @@ meVE.SticBoth.text = me.m11.d30_en_US_goadedes.meMA.LaudsBoth.text
 meVE.Aposticha1.poet = poets_en_US_goadedes.po.Kyprianou
 meVE.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode2
 meVE.Aposticha1.melody = ""
-meVE.Aposticha1.incipit = "…"
-meVE.Aposticha1.text = ""
+meVE.Aposticha1.incipit = "O Bethlehem…"
+meVE.Aposticha1.text = "O Bethlehem, land of Judah, the physical municipality, brightly deck the divine Grotto, where God is born physically, from the holy Virgin who knew not man, to save us, the human race."
 
 meVE.Aposticha2.poet = poets_en_US_goadedes.po.AndreouPyrou
 meVE.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode2
@@ -92,8 +92,8 @@ meVE.Aposticha3.text = he.a.m2_en_US_goadedes.heAU.OikosTouEfratha.text
 meVE.AposGlory.poet = poets_en_US_goadedes.po.Stouditou
 meVE.AposGlory.mode = miscellanea_en_US_goadedes.misc.Mode1
 meVE.AposGlory.melody = ""
-meVE.AposGlory.incipit = "…"
-meVE.AposGlory.text = ""
+meVE.AposGlory.incipit = "O praiseworthy Ignatius…"
+meVE.AposGlory.text = "O praiseworthy Ignatius, how steadfast was your soul and unbreakable! Your desire for Christ, truly your Beloved, unquenchable, you said, “It is not material fire in me, but indeed the living water, that speaks in me, and inwardly says to me, ‘Come to the Father.’” And so, on fire with the Holy Spirit, you encouraged the wild beasts to rip you from this world, and to send you to the One for whom you longed. Implore Him to save our souls."
 
 meVE.AposBoth.poet = poets_en_US_goadedes.po.Kyprianou
 meVE.AposBoth.mode = miscellanea_en_US_goadedes.misc.Mode2
@@ -851,14 +851,14 @@ meMA.LaudsBoth.text = "Truly zeal and fire shall devour you, O senseless * decei
 
 meMA.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode4
 meMA.Aposticha1.melody = ""
-meMA.Aposticha1.incipit = "…"
-meMA.Aposticha1.text = ""
+meMA.Aposticha1.incipit = "Bethlehem, prepare…"
+meMA.Aposticha1.text = "Bethlehem, prepare yourself; sing hymns, O city of Zion. Celebrate, O wilderness, betrothed as you are to joy. For the star is advancing, signaling that Christ will be born in Bethlehem. And the Grotto receives Him whom nothing can contain. The Manger is readied to host eternal life. Let us all sing to Him and cry aloud: “Save our souls, O Jesus God, incarnate for us!”"
 
 meMA.Aposticha2.poet = poets_en_US_goadedes.po.Anatoliou
 meMA.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode4
 meMA.Aposticha2.melody = ""
-meMA.Aposticha2.incipit = "…"
-meMA.Aposticha2.text = ""
+meMA.Aposticha2.incipit = "Christ, our God…"
+meMA.Aposticha2.text = "Christ, our God who is coming openly, will come and will not delay. He will be seen to be born of the Virgin who knew not man, and then He will rest in a Grotto. O Manger meant for brutes, receive Him, not contained by heaven, who will be wrapped in swaddling clothes and laid in you, and who released us from brutishness by His word. The Star announces; the Magi adore; the Shepherds keeping watch in the field behold the formidable wonder. And Angels are singing, as they see on earth the redemption of our human race."
 
 meMA.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode4
 meMA.Aposticha3.melody = ""
