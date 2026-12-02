@@ -77,14 +77,14 @@ meVE.MM.CommunionHymn.text = properties_en_US_goadedes.media.key
 meVE.Lity1.poet = poets_en_US_goadedes.po.IoannouMonachou
 meVE.Lity1.mode = miscellanea_en_US_goadedes.misc.Mode1
 meVE.Lity1.melody = ""
-meVE.Lity1.incipit = "…"
-meVE.Lity1.text = ""
+meVE.Lity1.incipit = "Let heaven and earth…"
+meVE.Lity1.text = "Let heaven and earth rejoice today, as the Prophet said. Angels and humans, let us spiritually celebrate! For when God was born of a woman, He revealed himself to us, who were sitting in darkness and the shadow. Grotto and manger received Him. Shepherds proclaim the marvel. Magi from the orient give Him gifts in Bethlehem. As for us, with unworthy lips, let us offer Him the angelic hymn of praise: “Glory to God in the highest, and peace on earth!” For the expectation of the nations has come. He came and saved us from slavery to the foe."
 
 meVE.Lity2.poet = poets_en_US_goadedes.po.IoannouMonachou
 meVE.Lity2.mode = miscellanea_en_US_goadedes.misc.Mode1
 meVE.Lity2.melody = ""
-meVE.Lity2.incipit = "…"
-meVE.Lity2.text = ""
+meVE.Lity2.incipit = "Heaven and earth…"
+meVE.Lity2.text = "Heaven and earth were united today, when Christ was born. Today, God appeared on earth and humanity went up to heaven. Today, for humanity’s sake, He who is naturally invisible has become physically visible. And therefore we sing the doxology and cry aloud to Him: “Glory to God in the highest, and peace on earth! Your coming has awarded us peace. O our Savior, glory to You!”"
 
 meVE.Lity3.poet = poets_en_US_goadedes.po.IoannouMonachou
 meVE.Lity3.mode = miscellanea_en_US_goadedes.misc.Mode1
@@ -94,14 +94,14 @@ meVE.Lity3.text = ""
 
 meVE.Lity4.mode = miscellanea_en_US_goadedes.misc.Mode1
 meVE.Lity4.melody = ""
-meVE.Lity4.incipit = "…"
-meVE.Lity4.text = ""
+meVE.Lity4.incipit = "Seeing how His image…"
+meVE.Lity4.text = "Seeing how His image and likeness had slipped and fallen because of disobedience, Jesus bowed the heavens and came down, and he inalterably inhabited a virgin womb, so that therein He could refashion damaged Adam, who now cries aloud: “Glory to Your appearance, O my redeemer and God!”"
 
 meVE.LityGlory.poet = poets_en_US_goadedes.po.IoannouMonachou
 meVE.LityGlory.mode = miscellanea_en_US_goadedes.misc.Mode5
 meVE.LityGlory.melody = miscellanea_en_US_goadedes.misc.Idiomelon
-meVE.LityGlory.incipit = "…"
-meVE.LityGlory.text = ""
+meVE.LityGlory.incipit = "The Wise Men…"
+meVE.LityGlory.text = "The Wise Men, those kings from Persia, clearly understood that the heavenly King was born on earth. They were led by a bright star and they arrived in Bethlehem. They offered Him precious gifts, gold, frankincense, and myrrh, and they bowed in adoration. For they saw timeless God as an infant lying in the Grotto."
 
 meVE.LityBoth.poet = poets_en_US_goadedes.po.Germanou
 meVE.LityBoth.mode = miscellanea_en_US_goadedes.misc.Mode6
