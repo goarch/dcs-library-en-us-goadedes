@@ -60,8 +60,8 @@ meVE.Stichera06.text = "You were adorned with the ornaments of virtue. * You obe
 meVE.SticGlory.poet = poets_en_US_goadedes.po.IoannouMonachou
 meVE.SticGlory.mode = miscellanea_en_US_goadedes.misc.Mode5
 meVE.SticGlory.melody = ""
-meVE.SticGlory.incipit = "…"
-meVE.SticGlory.text = ""
+meVE.SticGlory.incipit = "Let the heavens…"
+meVE.SticGlory.text = "Let the heavens be glad, and let the earth rejoice exceedingly! For indeed, today, Angels and humans have become one flock. Oh how marvellous! The Unseen is seen, the Uncontainable is contained, the Unoriginate originates, the Son of God becomes the Son of man. And the Virgin who knew not man is seen as the Mother of God, and even after childbirth, the Mother remains a virgin. The incarnate Logos of the Father is lying in a manger, and Shepherds as heralds take part in the mystery. Wise Men from the orient, being led by a star, presented their gifts and adored the newborn Savior. Let us join them, O fans of the Church’s feasts, and let us eagerly open the treasures of our hearts, and offer good deeds to Him, faith, hope, and love, like gold, frankincense, and myrrh. And let us sing the angelic hymn and cry aloud to Him: “Glory to God in the highest heaven, and on earth peace among those whom He favors. Glory to Him who came to save our human race from destruction!”"
 
 meVE.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode5
 meVE.Aposticha1.greekmelody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.greekname
@@ -641,8 +641,8 @@ meMA.Aposticha3.text = "Openly announce to us, O Prophet Isaiah, * “A Virgin s
 
 meMA.AposGlory.mode = miscellanea_en_US_goadedes.misc.Mode5
 meMA.AposGlory.melody = ""
-meMA.AposGlory.incipit = "…"
-meMA.AposGlory.text = ""
+meMA.AposGlory.incipit = "Seeing You…"
+meMA.AposGlory.text = "Seeing You, the Fashioner and Creator of all, bodily born in Bethlehem, all creation was made new again and refashioned. The sun has spread its light, and the earth rejoices exceedingly. The Magi, those three kings from Persia, present gifts to the King of all. The Shepherds are amazed by the wonder, and they bow in worship before God and His Mother. Oh how marvelous! He who feeds is fed by His all-pure Mother, for the salvation of the world and its refashioning."
 
 meLI.Kontakion1.mode = me.m12.d30_en_US_goadedes.meMA.Kontakion1.mode
 meLI.Kontakion1.greekmelody = me.m12.d30_en_US_goadedes.meMA.Kontakion1.greekmelody
