@@ -462,8 +462,8 @@ meMA.Lauds3.text = "Loud laments are heard in Ramah, and wailing, as Rachel weep
 
 meMA.LaudsGlory.mode = miscellanea_en_US_goadedes.misc.Mode8
 meMA.LaudsGlory.melody = ""
-meMA.LaudsGlory.incipit = "…"
-meMA.LaudsGlory.text = ""
+meMA.LaudsGlory.incipit = "Herod, that villain…"
+meMA.LaudsGlory.text = "Herod, that villain, saw the star that was brighter than all others, and he was frightened. So he had the Nurslings seized from their mothers’ arms. Elizabeth took John, and she implored a boulder, “Let me in, mother and child!” And the boulder received the Forerunner. The manger protected the treasure that the star had revealed and the Magi adored. O Lord, glory to You!"
 
 meMA.LaudsBoth.mode = miscellanea_en_US_goadedes.misc.Mode8
 meMA.LaudsBoth.melody = ""
@@ -473,19 +473,19 @@ meMA.LaudsBoth.text = me.m12.d26_en_US_goadedes.meVE.AposGlory.text
 meMA.Aposticha1.poet = poets_en_US_goadedes.po.Kyprianou
 meMA.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode1
 meMA.Aposticha1.melody = ""
-meMA.Aposticha1.incipit = "…"
-meMA.Aposticha1.text = ""
+meMA.Aposticha1.incipit = "The Innocents became…"
+meMA.Aposticha1.text = "The Innocents became the first offering to Your immaculate childbirth, O Christ our God. For wishing to assassinate You, the untouchable, Herod unknowingly presented You a host of Martyrs. And we now implore You who became human to save our souls."
 
 meMA.Aposticha2.poet = poets_en_US_goadedes.po.Kyprianou
 meMA.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode2
 meMA.Aposticha2.melody = ""
-meMA.Aposticha2.incipit = "…"
-meMA.Aposticha2.text = ""
+meMA.Aposticha2.incipit = "O precious Infants…"
+meMA.Aposticha2.text = "O precious Infants, your slaughter reached the ears of the Lord of hosts, for your blood was spilled on His account. And now you repose in the bosom of Abraham, and for all time you denounce Herod’s abominable wickedness, by the might of Christ who was born."
 
 meMA.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode3
 meMA.Aposticha3.melody = ""
 meMA.Aposticha3.incipit = "…"
-meMA.Aposticha3.text = ""
+meMA.Aposticha3.text = "Abominable was Herod’s slaughter of the Innocents, because of his bloodthirstiness. But venerable was the Infants’ sacrifice, coinciding with the birth of Christ, offered and suffered in anticipation of His own unique slaughter for our salvation. Do not weep for your children, O Rachel, but remember the bosom of Abraham, and how joyful it is to dwell there."
 
 meMA.AposGlory.mode = miscellanea_en_US_goadedes.misc.Mode6
 meMA.AposGlory.melody = ""
