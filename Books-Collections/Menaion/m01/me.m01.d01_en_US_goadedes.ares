@@ -110,14 +110,14 @@ meVE.Aposticha2.text = "Our father Basil, you modeled yourself on the virtues of
 meVE.Aposticha3.poet = poets_en_US_goadedes.po.IoannouMonachou
 meVE.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode2
 meVE.Aposticha3.melody = ""
-meVE.Aposticha3.incipit = "…"
-meVE.Aposticha3.text = ""
+meVE.Aposticha3.incipit = "After thoroughly studying…"
+meVE.Aposticha3.text = "After thoroughly studying the nature of what exists, and surveying the instability of everything, you found that only the transcendently existing Creator of all is unmoved. So you devoted yourself all the more to Him, and rejected the longing for what is not. Intercede for us, that we too may attain that divine longing, O hierophant Basil."
 
 meVE.AposGlory.poet = poets_en_US_goadedes.po.Vyzantiou
 meVE.AposGlory.mode = miscellanea_en_US_goadedes.misc.Mode6
 meVE.AposGlory.melody = ""
-meVE.AposGlory.incipit = "…"
-meVE.AposGlory.text = ""
+meVE.AposGlory.incipit = "From heaven you received…"
+meVE.AposGlory.text = "From heaven you received the grace to perform miracles, and with sound doctrine you exposed the error of idolatry, O all-blessed Basil. You are the glory and foundation of hierarchs, and a model of teaching for all the fathers. Since you have confidence before Christ, entreat Him to save our souls."
 
 meVE.AposBoth.poet = poets_en_US_goadedes.po.Anatoliou
 meVE.AposBoth.mode = miscellanea_en_US_goadedes.misc.Mode8
