@@ -56,8 +56,8 @@ meVE.Stichera05.text = "O father Basil, as you are now in heaven, * you live in 
 meVE.SticGlory.poet = poets_en_US_goadedes.po.Anatoliou
 meVE.SticGlory.mode = miscellanea_en_US_goadedes.misc.Mode8
 meVE.SticGlory.melody = ""
-meVE.SticGlory.incipit = "…"
-meVE.SticGlory.text = ""
+meVE.SticGlory.incipit = "As a lover of wisdom…"
+meVE.SticGlory.text = "As a lover of wisdom preferring life with God over everything else, to the world you aptly bequeathed the contemplation of death, O devout Father. Ridding yourself of the passions of the flesh, through your efforts of self-control, and preserving your soul’s dignity unenslaved, through your study of the divine Law, with virtue in abundance, to the spirit you submitted every aspect of the mind that is set on the flesh. Hating the flesh, the world, and the ruler of the world, you are now in the presence of Christ. Therefore, ask Him to grant to our souls the great mercy."
 
 meVE.SticBoth.poet = poets_en_US_goadedes.po.Anatoliou
 meVE.SticBoth.mode = miscellanea_en_US_goadedes.misc.Mode8
@@ -68,20 +68,20 @@ meVE.SticBoth.text = me.m01.d01_en_US_goadedes.meVE.Stichera01.text
 meVE.Lity1.poet = poets_en_US_goadedes.po.Germanou
 meVE.Lity1.mode = miscellanea_en_US_goadedes.misc.Mode3
 meVE.Lity1.melody = ""
-meVE.Lity1.incipit = "…"
-meVE.Lity1.text = ""
+meVE.Lity1.incipit = "You had Christ…"
+meVE.Lity1.text = "You had Christ, the source of life, dwelling within your soul, because you were living a life of purity, O hierophant Basil; and thus you poured out rivers of Orthodox doctrines into the world. The Church’s faithful people, watered by them, offer to the Lord the fruit of lips that acknowledge the gift, as He glorifies your memory throughout the ages."
 
 meVE.Lity2.poet = poets_en_US_goadedes.po.Germanou
 meVE.Lity2.mode = miscellanea_en_US_goadedes.misc.Mode3
 meVE.Lity2.melody = ""
-meVE.Lity2.incipit = "…"
-meVE.Lity2.text = ""
+meVE.Lity2.incipit = "The fragrant oil…"
+meVE.Lity2.text = "The fragrant oil of grace that was poured out on you anointed you, for the priestly service of the Gospel of the kingdom of heaven, revealing God, O Basil. For you became the aroma of Christ, and you filled the world with the fragrance of the knowledge of Him. As we your servants honor you, receive our voices favorably, and ask the Lord to grant us the great mercy."
 
 meVE.Lity3.poet = poets_en_US_goadedes.po.Vyzantos
 meVE.Lity3.mode = miscellanea_en_US_goadedes.misc.Mode3
 meVE.Lity3.melody = ""
-meVE.Lity3.incipit = "…"
-meVE.Lity3.text = ""
+meVE.Lity3.incipit = "Wearing your vestments…"
+meVE.Lity3.text = "Wearing your vestments, you appeared before the judicial court, risking your life for the Faith, O Basil, champion of the Trinity. As you displayed the endurance of an athlete, you put to shame the anger of the prefect, who had been emboldened by the heretics’ predominance. When he threatened you with disembowelment, you declared that you preferred it. And thus you became a Martyr by intent, and you were awarded the crown of victory by Christ, who possesses the great mercy."
 
 meVE.LityGlory.poet = poets_en_US_goadedes.po.Vyzantiou
 meVE.LityGlory.mode = miscellanea_en_US_goadedes.misc.Mode6
@@ -92,20 +92,20 @@ meVE.LityGlory.text = ""
 meVE.LityBoth.poet = poets_en_US_goadedes.po.Anatoliou
 meVE.LityBoth.mode = miscellanea_en_US_goadedes.misc.Mode8
 meVE.LityBoth.melody = ""
-meVE.LityBoth.incipit = "…"
-meVE.LityBoth.text = ""
+meVE.LityBoth.incipit = me.m01.d01_en_US_goadedes.meVE.Stichera01.incipit
+meVE.LityBoth.text = me.m01.d01_en_US_goadedes.meVE.Stichera01.text
 
 meVE.Aposticha1.poet = poets_en_US_goadedes.po.Vyzantos
 meVE.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode1
 meVE.Aposticha1.melody = ""
-meVE.Aposticha1.incipit = "…"
-meVE.Aposticha1.text = ""
+meVE.Aposticha1.incipit = "O divine and sacred…"
+meVE.Aposticha1.text = "O divine and sacred honeybee of the Church of Christ, all-blessed Basil! Arming yourself with the stinger of godly longing, you stung the blasphemous heresies that are hated by God; and in the souls of the faithful you laid up as treasure the sweetness of Orthodoxy. And now, going through the divine meadows of immortal pasture, also remember us, as you are in the presence of the consubstantial Trinity."
 
 meVE.Aposticha2.poet = poets_en_US_goadedes.po.VasileiouMonachou
 meVE.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode1
 meVE.Aposticha2.melody = ""
-meVE.Aposticha2.incipit = "…"
-meVE.Aposticha2.text = ""
+meVE.Aposticha2.incipit = "Our father Basil…"
+meVE.Aposticha2.text = "Our father Basil, you modeled yourself on the virtues of all the Saints: the gentleness of Moses; the zeal of Elijah; Peter’s confession; John’s theology. Like Paul you always said, “Who is weak, and I am not weak? Who is made to stumble, and I am not indignant?” And now that you are in their company, pray for the salvation of our souls."
 
 meVE.Aposticha3.poet = poets_en_US_goadedes.po.IoannouMonachou
 meVE.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode2
