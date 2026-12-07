@@ -64,26 +64,26 @@ meVE.SticGlory.text = "Christ, the truth, comes to the Jordan, to be baptized by
 meVE.Aposticha1.poet = poets_en_US_goadedes.po.IoannouMonachou
 meVE.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode1
 meVE.Aposticha1.melody = ""
-meVE.Aposticha1.incipit = "…"
-meVE.Aposticha1.text = ""
+meVE.Aposticha1.incipit = "Splendid was the previous…"
+meVE.Aposticha1.text = "Splendid was the previous holiday, O Savior, and all the more splendid is the feast now approaching. The former had an Angel proclaiming the good news; this one sees the Forerunner preparing the way for You. At the former, blood was shed, and Bethlehem, bereft of her children, lamented; at this one, waters are blessed, and many children are born of the Font. Then it was a Star that signaled to the Magi; now it is the Father that presents You to the world. O Lord, incarnate, and visibly coming again, glory to You!"
 
 meVE.Aposticha2.poet = poets_en_US_goadedes.po.AndreouIerosolymitou
 meVE.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode2
 meVE.Aposticha2.melody = ""
-meVE.Aposticha2.incipit = "…"
-meVE.Aposticha2.text = ""
+meVE.Aposticha2.incipit = "Again my Jesus…"
+meVE.Aposticha2.text = "Again my Jesus is purified, this time in the Jordan, or rather He purges our sins. For He truly comes to baptism, wishing to wash away the record against Adam. And He says to John, “O Baptist, come and minister in the summary of the new mystery. Come, without hesitation, stretch out your hand and touch the head of Him who crushed the dragon’s head and opened Paradise, which long ago was closed by the transgression of eating from the tree, through the serpent’s beguilement.”"
 
 meVE.Aposticha3.poet = poets_en_US_goadedes.po.AndreouIerosolymitou
 meVE.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode3
 meVE.Aposticha3.melody = ""
-meVE.Aposticha3.incipit = "…"
-meVE.Aposticha3.text = ""
+meVE.Aposticha3.incipit = "Joyful was the previous…"
+meVE.Aposticha3.text = "Joyful was the previous Feast, and glorious is the present day. At the former, the Magi adored the Savior; at this one, the Master was baptized by the servant who was called. At that one, there were shepherds in the field who saw and were amazed; at this one, the voice of the Father proclaimed the only-begotten Son."
 
 meVE.AposGlory.poet = poets_en_US_goadedes.po.AndreouIerosolymitou
 meVE.AposGlory.mode = miscellanea_en_US_goadedes.misc.Mode3
 meVE.AposGlory.melody = ""
-meVE.AposGlory.incipit = "…"
-meVE.AposGlory.text = ""
+meVE.AposGlory.incipit = "Come, all you faithful…"
+meVE.AposGlory.text = "Come, all you faithful, let us leave Judea and cross the wilderness of the Jordan, and there let us see Him who appeared in the flesh for our sake, asking to be baptized today in the waters of the Jordan, and the Baptist declining and saying in fear, “I dare not lay my hand of clay on the Fire. The Jordan and the sea once fled and turned back, O Savior; and I, how shall I lay my hand on Your head, at which the Seraphim tremble? The Jordan divided when it received Elijah’s mantle through Elisha; so if it sees You naked in the river, how will it not sink into a deep chasm? And if it is wholly set ablaze by You, how will it not scorch me?” Then the Jordan cries out to John, “Why, O Baptist, do you hesitate to baptize my Lord? Why do you prevent the purification of the many? He appeared to sanctify all creation; so let Him sanctify me and water everywhere.”"
 
 meVE.Apolytikion1.mode = miscellanea_en_US_goadedes.misc.Mode4
 meVE.Apolytikion1.greekmelody = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.greekname
@@ -820,20 +820,20 @@ meMA.MM.Lauds1234as5678.text = properties_en_US_goadedes.media.key
 meMA.Aposticha1.poet = poets_en_US_goadedes.po.Germanou
 meMA.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode6
 meMA.Aposticha1.melody = ""
-meMA.Aposticha1.incipit = "…"
-meMA.Aposticha1.text = ""
+meMA.Aposticha1.incipit = "Brighter than the sun…"
+meMA.Aposticha1.text = "Brighter than the sun was the previous feast of the Nativity of Christ; the approaching feast of His divine Epiphany also promises to be splendid and luminous. At the former, shepherds gave glory along with the angels and worshiped God, who became human; at this one, John touched the Master with his right hand and said with trembling, “Sanctify me and the waters, O Lord, who alone have the great mercy.”"
 
 meMA.Aposticha2.poet = poets_en_US_goadedes.po.Germanou
 meMA.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode6
 meMA.Aposticha2.melody = ""
-meMA.Aposticha2.incipit = "…"
-meMA.Aposticha2.text = ""
+meMA.Aposticha2.incipit = "Prepare yourself…"
+meMA.Aposticha2.text = "Prepare yourself, O River Jordan; for behold, Christ God is coming to be baptized by John, that in your waters He may crush the invisible heads of the dragons by His divinity. Rejoice, O wilderness of the Jordan; you mountains, leap with gladness; for the eternal Life has come to call back Adam. O Forerunner John, the voice of one crying, cry out, “Prepare the ways of the Lord, and make His paths straight.”"
 
 meMA.Aposticha3.poet = poets_en_US_goadedes.po.Germanou
 meMA.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode6
 meMA.Aposticha3.melody = ""
-meMA.Aposticha3.incipit = "…"
-meMA.Aposticha3.text = ""
+meMA.Aposticha3.incipit = "Let the wilderness…"
+meMA.Aposticha3.text = "Let the wilderness of the Jordan rejoice and blossom like a lily; for the voice of one crying was heard in it, “Prepare the way of the Lord.” For He who weighed the mountains on a scale and the valleys in a balance, God who fills all things, is baptized by a servant; the Giver of richest gifts has begun to be poor. Eve once heard, “You shall bring forth children in pain”; but now the Virgin has heard, “O Maiden full of grace, rejoice! The Lord who has the great mercy is with you.”"
 
 meMA.AposGlory.poet = poets_en_US_goadedes.po.Anatoliou
 meMA.AposGlory.mode = miscellanea_en_US_goadedes.misc.Mode8
