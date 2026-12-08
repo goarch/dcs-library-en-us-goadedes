@@ -60,8 +60,8 @@ meVE.Stichera06.text = ""
 meVE.SticGlory.poet = poets_en_US_goadedes.po.Vyzantiou
 meVE.SticGlory.mode = miscellanea_en_US_goadedes.misc.Mode6
 meVE.SticGlory.melody = ""
-meVE.SticGlory.incipit = "…"
-meVE.SticGlory.text = ""
+meVE.SticGlory.incipit = "O incarnate lamp…"
+meVE.SticGlory.text = "O incarnate lamp, Forerunner of the Savior, offspring of one who was barren, and friend of Him born of a Virgin, you worshipped Him by leaping in the womb, and you baptized Him in the waters of the Jordan. We entreat you, O Prophet, to intercede with Him, that we may escape the coming storms."
 
 meVE.SticBoth.poet = poets_en_US_goadedes.po.Theofanous
 meVE.SticBoth.mode = miscellanea_en_US_goadedes.misc.Mode6
@@ -88,8 +88,8 @@ meVE.Aposticha3.text = "John replied to Jesus, “No one born on earth ever saw 
 meVE.AposGlory.poet = poets_en_US_goadedes.po.Vyzantos
 meVE.AposGlory.mode = miscellanea_en_US_goadedes.misc.Mode4
 meVE.AposGlory.melody = ""
-meVE.AposGlory.incipit = "…"
-meVE.AposGlory.text = ""
+meVE.AposGlory.incipit = "O blessed Forerunner…"
+meVE.AposGlory.text = "O blessed Forerunner, as the lover of the Spirit, and the God-inspired harbinger of grace, to the human race you publicly announced the saving plan of the King, who radiantly arose from a pure mother, for the restoration of humanity, which you lead away from the doom and gloom of sin, guiding the hearts of those baptized in repentance to take hold of eternal life."
 
 meVE.AposBoth.poet = poets_en_US_goadedes.po.KosmaMonachou
 meVE.AposBoth.mode = miscellanea_en_US_goadedes.misc.Mode4
