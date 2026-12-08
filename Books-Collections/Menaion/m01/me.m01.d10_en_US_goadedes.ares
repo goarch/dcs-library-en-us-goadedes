@@ -590,8 +590,8 @@ meMA.Aposticha2.text = "Joyfully, people all, * draw water of divine life * from
 
 meMA.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode2
 meMA.Aposticha3.melody = he.a.m2_en_US_goadedes.heAU.OikosTouEfratha.name
-meMA.Aposticha3.incipit = me.m01.d08_en_US_goadedes.meMA.AposGlory.incipit
-meMA.Aposticha3.text = me.m01.d08_en_US_goadedes.meMA.AposGlory.text
+meMA.Aposticha3.incipit = "Everyone, celebrate…"
+meMA.Aposticha3.text = "Everyone, celebrate! * For our illumination * has come, and grace is shining, * redemption has arrived, and illumined is the universe."
 
 meMA.AposGlory.poet = poets_en_US_goadedes.po.Anatoliou
 meMA.AposGlory.mode = miscellanea_en_US_goadedes.misc.Mode1
