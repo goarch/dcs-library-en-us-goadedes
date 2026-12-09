@@ -60,8 +60,8 @@ meVE.Stichera06.text = ""
 meVE.SticGlory.poet = poets_en_US_goadedes.po.KosmaAgiopolitou
 meVE.SticGlory.mode = miscellanea_en_US_goadedes.misc.Mode5
 meVE.SticGlory.melody = ""
-meVE.SticGlory.incipit = "…"
-meVE.SticGlory.text = ""
+meVE.SticGlory.incipit = "When all earthly…"
+meVE.SticGlory.text = "When all earthly creation saw You, the Creator, naked in the waters, asking for baptism, it reacted with fear and astonishment. Trembling constrained the Forerunner, and he did not presume to touch You. The sea fled; the Jordan reined in its current; the mountains leaped as they beheld You; and the angelic powers were amazed and said, “O what a wonder! The Savior is unclothing himself, for He wills to refashion humanity and clothe it with salvation.”"
 
 meVE.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode6
 meVE.Aposticha1.greekmelody = he.a.m6_en_US_goadedes.heAU.AiAngelikai.greekname
@@ -341,14 +341,14 @@ meMA.Ode9H.incipit = he.h.m2_en_US_goadedes.heHE.TonEkTheouTheonLogon.incipit
 meMA.Ode9H.text = he.h.m2_en_US_goadedes.heHE.TonEkTheouTheonLogon.text
 
 meMA.Exaposteilarion1.mode = miscellanea_en_US_goadedes.misc.Mode3
-meMA.Exaposteilarion1.greekmelody = he.a.m3_en_US_goadedes.heAU.EpefaniOSotir.greekname
-meMA.Exaposteilarion1.melody = he.a.m3_en_US_goadedes.heAU.EpefaniOSotir.name
+meMA.Exaposteilarion1.greekmelody = he.a.m3_en_US_goadedes.heAU.EpeskepsatoImas.greekname
+meMA.Exaposteilarion1.melody = he.a.m3_en_US_goadedes.heAU.EpeskepsatoImas.name
 meMA.Exaposteilarion1.incipit = "…"
 meMA.Exaposteilarion1.text = ""
 
 meMA.Exaposteilarion2.mode = miscellanea_en_US_goadedes.misc.Mode3
-meMA.Exaposteilarion2.greekmelody = he.a.m3_en_US_goadedes.heAU.EpefaniOSotir.greekname
-meMA.Exaposteilarion2.melody = he.a.m3_en_US_goadedes.heAU.EpefaniOSotir.melody
+meMA.Exaposteilarion2.greekmelody = he.a.m3_en_US_goadedes.heAU.EpeskepsatoImas.greekname
+meMA.Exaposteilarion2.melody = he.a.m3_en_US_goadedes.heAU.EpeskepsatoImas.melody
 meMA.Exaposteilarion2.incipit = he.a.m3_en_US_goadedes.heAU.EpefaniOSotir.incipit
 meMA.Exaposteilarion2.text = he.a.m3_en_US_goadedes.heAU.EpefaniOSotir.text
 

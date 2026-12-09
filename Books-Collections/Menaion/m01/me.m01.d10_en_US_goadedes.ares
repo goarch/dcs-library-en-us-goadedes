@@ -60,8 +60,8 @@ meVE.Stichera06.text = ""
 meVE.SticGlory.poet = poets_en_US_goadedes.po.Anatoliou
 meVE.SticGlory.mode = miscellanea_en_US_goadedes.misc.Mode4
 meVE.SticGlory.melody = ""
-meVE.SticGlory.incipit = "…"
-meVE.SticGlory.text = ""
+meVE.SticGlory.incipit = "You were illustrious…"
+meVE.SticGlory.text = "You were illustrious in both action and speech, for you had burnished your word of wisdom with boundless virtue, O Gregory of Nyssa. Possessing spiritual knowledge, with all wisdom and in your divinely eloquent voice you explained that the Trinity is one God, and this enriched and delighted the people. Then, fighting against foreign heresies by preaching Orthodox doctrines, you established the predominance of the Faith far and wide. As you are near Christ now with the bodiless ministers, ask Him to grant our souls peace and the great mercy."
 
 meVE.SticBoth.poet = poets_en_US_goadedes.po.KosmaMonachou
 meVE.SticBoth.mode = miscellanea_en_US_goadedes.misc.Mode4
@@ -88,8 +88,8 @@ meVE.Aposticha3.text = "From heaven the divine * connatural Spirit shone forth, 
 meVE.AposGlory.poet = poets_en_US_goadedes.po.Anatoliou
 meVE.AposGlory.mode = miscellanea_en_US_goadedes.misc.Mode4
 meVE.AposGlory.melody = ""
-meVE.AposGlory.incipit = "…"
-meVE.AposGlory.text = ""
+meVE.AposGlory.incipit = "You lived a godly…"
+meVE.AposGlory.text = "You lived a godly life, burnishing your action with contemplation, O God-revealer Gregory. For you loved wisdom with divine eros, and from the Spirit’s mouth you were enriched with grace. You continue to delight the Church of God with divine insights, as the sweetness of your words drips like honey from the comb. And so, dwelling in the heavenly courts with the hierarchs, unceasingly intercede for us who are observing your memory."
 
 meVE.AposBoth.poet = poets_en_US_goadedes.po.KosmaMonachou
 meVE.AposBoth.mode = miscellanea_en_US_goadedes.misc.Mode4
@@ -596,8 +596,8 @@ meMA.Aposticha3.text = "Everyone, celebrate! * For our illumination * has come, 
 meMA.AposGlory.poet = poets_en_US_goadedes.po.Anatoliou
 meMA.AposGlory.mode = miscellanea_en_US_goadedes.misc.Mode1
 meMA.AposGlory.melody = ""
-meMA.AposGlory.incipit = "…"
-meMA.AposGlory.text = ""
+meMA.AposGlory.incipit = "O valiant fighter…"
+meMA.AposGlory.text = "O valiant fighter for the Orthodox Faith, long ago you shared in hardship as a good soldier of Christ God, and pleased the One who enlisted you. So now also, fight the good fight for the Church, and keep unshaken her foundation laid with your doctrines, O Gregory."
 
 meMA.AposBoth.poet = poets_en_US_goadedes.po.GermanouPatriarchou
 meMA.AposBoth.mode = miscellanea_en_US_goadedes.misc.Mode1
