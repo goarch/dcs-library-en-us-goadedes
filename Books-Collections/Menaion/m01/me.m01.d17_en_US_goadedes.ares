@@ -45,8 +45,8 @@ meSV.SticGlory.text = ""
 
 meSV.SticBoth.mode = miscellanea_en_US_goadedes.misc.Mode2
 meSV.SticBoth.melody = ""
-meSV.SticBoth.incipit = "…"
-meSV.SticBoth.text = ""
+meSV.SticBoth.incipit = oc.m2.d2_en_US_goadedes.ocVE.AposTheotokion.incipit
+meSV.SticBoth.text = oc.m2.d2_en_US_goadedes.ocVE.AposTheotokion.text
 
 meSV.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode2
 meSV.Aposticha1.melody = he.a.m2_en_US_goadedes.heAU.OikosTouEfratha.name
@@ -106,18 +106,18 @@ meVE.SticTheotokion.text = oc.m6.d1_en_US_goadedes.ocVE.SticTheotokion.text
 meVE.Lity1.poet = poets_en_US_goadedes.po.Stouditou
 meVE.Lity1.mode = miscellanea_en_US_goadedes.misc.Mode2
 meVE.Lity1.melody = ""
-meVE.Lity1.incipit = "…"
-meVE.Lity1.text = ""
+meVE.Lity1.incipit = "When you established…"
+meVE.Lity1.text = "When you established an ascetic training ground on earth, O devout St. Anthony, you extinguished every assault of the passions in the stream of your tears. Your God-inspired life was recognized by all as a divine and holy ladder leading to heaven. In your life, you produced the fruits of godliness, by which you cure the passions’ illnesses of us who faithfully salute you and sing: “Rejoice, O golden star of the East, guiding light and shepherd of monks! Rejoice, renowned and truest child of the desert, unwavering support of the Church! Rejoice, unerring guide of those who have erred and gone astray! Rejoice, our pious pride and joy, and Christendom’s bright celebrity!”"
 
 meVE.Lity2.mode = miscellanea_en_US_goadedes.misc.Mode2
 meVE.Lity2.melody = ""
-meVE.Lity2.incipit = "…"
-meVE.Lity2.text = ""
+meVE.Lity2.incipit = "Let us honor Anthony…"
+meVE.Lity2.text = "Let us honor Anthony, that angel on earth and man of God in the heavens. He modeled order in the world, delighting it with blessings and virtue, and thus he is the pride and joy of ascetics. He was planted in the house of God, and flourished righteously, and like a cedar in the desert; he multiplied the flock of Christ with rational sheep, in holiness and righteousness."
 
 meVE.Lity3.mode = miscellanea_en_US_goadedes.misc.Mode2
 meVE.Lity3.melody = ""
-meVE.Lity3.incipit = "…"
-meVE.Lity3.text = ""
+meVE.Lity3.incipit = "Devout Father…"
+meVE.Lity3.text = "Devout Father, from early childhood you diligently practiced virtue, and thus you became an instrument of the Holy Spirit. Receiving from Him the power to work miracles, you persuaded others to dismiss all fleeting delights. Now, as you are more clearly illumined by the divine light, illumine also our minds, O Anthony, our Father."
 
 meVE.Lity4.poet = poets_en_US_goadedes.po.Anatoliou
 meVE.Lity4.mode = miscellanea_en_US_goadedes.misc.Mode3
