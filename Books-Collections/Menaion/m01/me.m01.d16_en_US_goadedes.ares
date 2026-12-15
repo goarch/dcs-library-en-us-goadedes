@@ -666,8 +666,8 @@ meMA.Lauds3.text = ""
 
 meMA.LaudsGlory.mode = miscellanea_en_US_goadedes.misc.Mode4
 meMA.LaudsGlory.melody = ""
-meMA.LaudsGlory.incipit = "…"
-meMA.LaudsGlory.text = ""
+meMA.LaudsGlory.incipit = me.m06.d29_en_US_goadedes.meVE.SticGlory.incipit
+meMA.LaudsGlory.text = me.m06.d29_en_US_goadedes.meVE.SticGlory.text
 
 meMA.LaudsTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode4
 meMA.LaudsTheotokion.greekmelody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.greekname
@@ -698,8 +698,8 @@ meMA.AposTheotokion.text = oc.m4.d4_en_US_goadedes.ocVE.Stichera6.text
 meMA.AposStavrotheotokion.mode = miscellanea_en_US_goadedes.misc.Mode4
 meMA.AposStavrotheotokion.greekmelody = he.a.m4_en_US_goadedes.heAU.EdokasSimeiosin.greekname
 meMA.AposStavrotheotokion.melody = he.a.m4_en_US_goadedes.heAU.EdokasSimeiosin.name
-meMA.AposStavrotheotokion.incipit = oc.m4.d4_en_US_goadedes.ocVE.SticTheotokion.incipit
-meMA.AposStavrotheotokion.text = oc.m4.d4_en_US_goadedes.ocVE.SticTheotokion.text
+meMA.AposStavrotheotokion.incipit = "As the all-pure…"
+meMA.AposStavrotheotokion.text = "As the all-pure Lady saw her only Son being put to death, * who as Christ put the crafty one * to death, she cried out with pain; weeping she extolled Him, * born of her own body; * and as she marveled and admired * His great forbearance, she cried aloud and said, * “Do not forget Your servant, O my dearst Son, for I long for You. * Tarry not to come back to me, * O benevolent Lord my God.”"
 
 meLI.Kontakion1.mode = me.m01.d16_en_US_goadedes.meMA.Kontakion1.mode
 meLI.Kontakion1.greekmelody = me.m01.d16_en_US_goadedes.meMA.Kontakion1.greekmelody
