@@ -42,8 +42,8 @@ meVE.Stichera03.text = "You denied Him when He was judged; * you extolled Him wh
 meVE.SticGlory.poet = poets_en_US_goadedes.po.Vyzantos
 meVE.SticGlory.mode = miscellanea_en_US_goadedes.misc.Mode6
 meVE.SticGlory.melody = ""
-meVE.SticGlory.incipit = "…"
-meVE.SticGlory.text = ""
+meVE.SticGlory.incipit = "Today, the Church’s foundation…"
+meVE.SticGlory.text = "Today, the Church’s foundation, Peter, the rock of faith, offers us his precious Chain, for the health of our souls. Everyone, come and let us celebrate it, and salute him with songs of praise: “Rejoice, O ardent champion of the Faith! With ardent heart and abounding boldness, you confessed that Christ is the Son of God. Rejoice, O exultation of Christendom, and holder of the keys to the kingdom of heaven! As you are near the throne of God, the King of all, interceding for us who have stumbled, obtain His grace for us, who with longing honor you, and also long to venerate your precious Chain.”"
 
 meVE.SticStavrotheotokion.mode = miscellanea_en_US_goadedes.misc.Mode6
 meVE.SticStavrotheotokion.greekmelody = he.a.m6_en_US_goadedes.heAU.TriimerosAnestis.greekname
@@ -69,8 +69,8 @@ meVE.Aposticha3.text = ""
 
 meVE.AposGlory.mode = miscellanea_en_US_goadedes.misc.Mode6
 meVE.AposGlory.melody = ""
-meVE.AposGlory.incipit = "…"
-meVE.AposGlory.text = ""
+meVE.AposGlory.incipit = "Once again…"
+meVE.AposGlory.text = "Once again our ardent protector, Peter, the rock of faith, has brought us to church for a spiritual feast. Everyone, come and let us celebrate his precious Chain, and so receive the rich rewards: healing from illness, comfort in affliction, and calm in turmoil. And let us entreat the Lord who glorified him: “O Christ, by his supplications save our souls.”"
 
 meVE.AposTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode6
 meVE.AposTheotokion.greekmelody = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.greekname
