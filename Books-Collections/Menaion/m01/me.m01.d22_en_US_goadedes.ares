@@ -75,8 +75,8 @@ meVE.SticStavrotheotokion.text = oc.m8.d4_en_US_goadedes.ocVE.SticTheotokion.tex
 
 meVE.Aposticha4.mode = miscellanea_en_US_goadedes.misc.Mode1
 meVE.Aposticha4.melody = ""
-meVE.Aposticha4.incipit = "…"
-meVE.Aposticha4.text = ""
+meVE.Aposticha4.incipit = "Come, O people…"
+meVE.Aposticha4.text = "Come, O people, let us extol that Apostle and guiding light of the faithful, Timothy, illustrious in preaching the Gospel, and let us salute him and say: “Rejoice, O delightful offspring of the Faith and adopted son of Saint Paul! Rejoice, O venerable model of the virtues and knowledgeable mouthpiece of the Logos! Rejoice, O paragon of faith and mainstay of the Church!”"
 
 meVE.AposGlory.mode = miscellanea_en_US_goadedes.misc.Mode2
 meVE.AposGlory.melody = ""
@@ -494,8 +494,8 @@ meMA.Aposticha4.text = ""
 meMA.AposGlory.poet = poets_en_US_goadedes.po.Stouditou
 meMA.AposGlory.mode = miscellanea_en_US_goadedes.misc.Mode5
 meMA.AposGlory.melody = ""
-meMA.AposGlory.incipit = "…"
-meMA.AposGlory.text = ""
+meMA.AposGlory.incipit = "O devout father…"
+meMA.AposGlory.text = "O devout father, when by the power of the Cross you toppled all the deception of Babylon, you defeated the invisible Medes and Chaldeans. You were not seduced by comforts and pleasures, nor were you frightened by the fire of trials. Therefore, Christ our God awarded you the crown of victory. And now, as you are near Him with the angels, entreat the Lord to grant peace to the world and the great mercy to our souls."
 
 meMA.AposTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode5
 meMA.AposTheotokion.greekmelody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.greekname

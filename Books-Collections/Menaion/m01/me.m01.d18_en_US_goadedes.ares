@@ -58,8 +58,8 @@ meVE.Stichera06.text = "Father Cyril, you chased away from the Church the noetic
 meVE.SticGlory.poet = poets_en_US_goadedes.po.KyrillouPatriarchou
 meVE.SticGlory.mode = miscellanea_en_US_goadedes.misc.Mode6
 meVE.SticGlory.melody = ""
-meVE.SticGlory.incipit = "…"
-meVE.SticGlory.text = ""
+meVE.SticGlory.incipit = "Let us who have come…"
+meVE.SticGlory.text = "Let us who have come to church and are fond of her celebrations praise those leaders of hierarchs, eminent patriarchs, glowing luminaries of Christendom, and revealers of the mind of Christ, and with spiritual songs let us salute them: “Rejoice, O wise Athanasius, whose name means immortality. Your God-inspired doctrines were like a sling, by which you drove out from the flock of Christ the heretic Arius, who was like a wolf. Rejoice, all-blessed Cyril, O luminous star and champion of the Ever-virgin Mary! With a stentorian voice, you resoundingly proclaimed at the holy Council of Ephesus that she is truly Theotokos, and you destroyed the erroneous arguments of Nestorius. Rejoice, springs of theology, both of you, ever-flowing rivers of divine wisdom, and fountains of the knowledge of God. O thrice-blessed Fathers, never cease to intercede with Christ, for us who with faith and love observe the solemn and sacred feast of your memory.”"
 
 meVE.SticTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode6
 meVE.SticTheotokion.melody = ""

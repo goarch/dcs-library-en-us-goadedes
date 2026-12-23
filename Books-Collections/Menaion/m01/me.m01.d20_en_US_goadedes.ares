@@ -45,8 +45,8 @@ meSV.SticGlory.text = ""
 
 meSV.SticBoth.mode = miscellanea_en_US_goadedes.misc.Mode2
 meSV.SticBoth.melody = ""
-meSV.SticBoth.incipit = "…"
-meSV.SticBoth.text = ""
+meSV.SticBoth.incipit = oc.m2.d2_en_US_goadedes.ocMA.Kathisma23.incipit
+meSV.SticBoth.text = oc.m2.d2_en_US_goadedes.ocMA.Kathisma23.text
 
 meSV.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode2
 meSV.Aposticha1.melody = he.a.m2_en_US_goadedes.heAU.OikosTouEfratha.name
@@ -103,8 +103,8 @@ meVE.Stichera06.text = "As you excelled in the active life and also * contemplat
 meVE.SticGlory.poet = poets_en_US_goadedes.po.TheodorouTouStouditou
 meVE.SticGlory.mode = miscellanea_en_US_goadedes.misc.Mode3
 meVE.SticGlory.melody = ""
-meVE.SticGlory.incipit = "…"
-meVE.SticGlory.text = ""
+meVE.SticGlory.incipit = "Dedicated to God…"
+meVE.SticGlory.text = "Dedicated to God from your mother’s womb, like the Prophet Samuel, O father Euthymius, to the faithful you brought the gladness that your name declares. For monastics you became a foundation and support, and for the Holy Spirit, a spotless dwelling. Ask the Lord to grant the great mercy to us who honor you."
 
 meVE.SticTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode3
 meVE.SticTheotokion.melody = ""
