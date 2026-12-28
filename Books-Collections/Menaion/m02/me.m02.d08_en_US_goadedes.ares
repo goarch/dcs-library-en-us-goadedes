@@ -68,18 +68,18 @@ meVE.SticBoth.melody = ""
 meVE.SticBoth.incipit = me.m02.d02_en_US_goadedes.meVE.LityBoth.incipit
 meVE.SticBoth.text = me.m02.d02_en_US_goadedes.meVE.LityBoth.text
 
-meVE.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode5
+meVE.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode6
 meVE.Aposticha1.greekmelody = he.a.m6_en_US_goadedes.heAU.TriimerosAnestis.greekname
 meVE.Aposticha1.melody = he.a.m6_en_US_goadedes.heAU.TriimerosAnestis.name
 meVE.Aposticha1.incipit = me.m02.d03_en_US_goadedes.meMA.Aposticha1.incipit
 meVE.Aposticha1.text = me.m02.d03_en_US_goadedes.meMA.Aposticha1.text
 
-meVE.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode5
+meVE.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode6
 meVE.Aposticha2.melody = he.a.m6_en_US_goadedes.heAU.TriimerosAnestis.name
 meVE.Aposticha2.incipit = me.m02.d03_en_US_goadedes.meMA.Aposticha2.incipit
 meVE.Aposticha2.text = me.m02.d03_en_US_goadedes.meMA.Aposticha2.text
 
-meVE.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode5
+meVE.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode6
 meVE.Aposticha3.melody = he.a.m6_en_US_goadedes.heAU.TriimerosAnestis.name
 meVE.Aposticha3.incipit = me.m02.d03_en_US_goadedes.meMA.Aposticha3.incipit
 meVE.Aposticha3.text = me.m02.d03_en_US_goadedes.meMA.Aposticha3.text

@@ -72,8 +72,8 @@ meVE.AposTheotokion.text = "The eyewitnesses of heavenly God * understood that y
 meVE.AposStavrotheotokion.mode = miscellanea_en_US_goadedes.misc.Mode2
 meVE.AposStavrotheotokion.greekmelody = he.a.m2_en_US_goadedes.heAU.OteEkTouXylou.greekname
 meVE.AposStavrotheotokion.melody = he.a.m2_en_US_goadedes.heAU.OteEkTouXylou.name
-meVE.AposStavrotheotokion.incipit = me.m02.d13_en_US_goadedes.meVE.SticStavrotheotokion.incipit
-meVE.AposStavrotheotokion.text = me.m02.d13_en_US_goadedes.meVE.SticStavrotheotokion.text
+meVE.AposStavrotheotokion.incipit = me.m02.d13_en_US_goadedes.meVE.SticStavrotheotokion2.incipit
+meVE.AposStavrotheotokion.text = me.m02.d13_en_US_goadedes.meVE.SticStavrotheotokion2.text
 
 meVE.Apolytikion1.mode = miscellanea_en_US_goadedes.misc.Mode2
 meVE.Apolytikion1.melody = ""
