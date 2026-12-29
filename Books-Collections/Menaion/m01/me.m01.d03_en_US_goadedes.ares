@@ -300,27 +300,27 @@ meMA.Ode1C1H.text = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.text
 meMA.Ode1C11.ode = miscellanea_en_US_goadedes.misc.Ode1
 meMA.Ode1C11.mode = miscellanea_en_US_goadedes.misc.Mode4
 meMA.Ode1C11.greekmelody = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.greekname
-meMA.Ode1C11.melody = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.name
+meMA.Ode1C11.melody = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.notmetered
 meMA.Ode1C11.incipit = "…"
-meMA.Ode1C11.text = ""
+meMA.Ode1C11.text = "O benevolent Lord, who by Your command have made the oceans and suspended the earth upon the waters, You come in humility to be baptized in the River Jordan, to wash away the stain of my passions."
 
 meMA.Ode1C12.ode = miscellanea_en_US_goadedes.misc.Ode1
 meMA.Ode1C12.mode = miscellanea_en_US_goadedes.misc.Mode4
-meMA.Ode1C12.melody = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.name
+meMA.Ode1C12.melody = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.notmetered
 meMA.Ode1C12.incipit = "…"
-meMA.Ode1C12.text = ""
+meMA.Ode1C12.text = "O Christ, you willingly became poor to make me rich, though I willingly became poor by yielding to wicked deeds. You who are sinless came, and you asked to be baptized in the waters of the Jordan."
 
 meMA.Ode1C13.ode = miscellanea_en_US_goadedes.misc.Ode1
 meMA.Ode1C13.mode = miscellanea_en_US_goadedes.misc.Mode4
-meMA.Ode1C13.melody = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.name
+meMA.Ode1C13.melody = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.notmetered
 meMA.Ode1C13.incipit = "…"
-meMA.Ode1C13.text = ""
+meMA.Ode1C13.text = "O benevolent Lord, You come to work a new birth for man, through water and the Spirit renewing the world grown old in sins. Therefore, we glorify Your Epiphany."
 
 meMA.Ode1C14.ode = miscellanea_en_US_goadedes.misc.Ode1
 meMA.Ode1C14.mode = miscellanea_en_US_goadedes.misc.Mode4
-meMA.Ode1C14.melody = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.name
+meMA.Ode1C14.melody = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.notmetered
 meMA.Ode1C14.incipit = "…"
-meMA.Ode1C14.text = ""
+meMA.Ode1C14.text = "Long ago, David sang sweetly moved by the divine Spirit: “What is it to you, O Sea, that you fled, and to you, O Jordan, that you turned back? You saw Christ standing naked within you."
 
 meMA.Ode1C21.ode = miscellanea_en_US_goadedes.misc.Ode1
 meMA.Ode1C21.mode = miscellanea_en_US_goadedes.misc.Mode8
@@ -388,21 +388,21 @@ meMA.Ode3C1H.text = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.text
 meMA.Ode3C11.ode = miscellanea_en_US_goadedes.misc.Ode3
 meMA.Ode3C11.mode = miscellanea_en_US_goadedes.misc.Mode4
 meMA.Ode3C11.greekmelody = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.greekname
-meMA.Ode3C11.melody = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.name
+meMA.Ode3C11.melody = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.notmetered
 meMA.Ode3C11.incipit = "…"
-meMA.Ode3C11.text = ""
+meMA.Ode3C11.text = "Rejoice, O thirsting wilderness, and all humanity! Behold, Christ, the living water, who refashions all, has appeared, watering you with grace to bear fruit."
 
 meMA.Ode3C12.ode = miscellanea_en_US_goadedes.misc.Ode3
 meMA.Ode3C12.mode = miscellanea_en_US_goadedes.misc.Mode4
-meMA.Ode3C12.melody = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.name
+meMA.Ode3C12.melody = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.notmetered
 meMA.Ode3C12.incipit = "…"
-meMA.Ode3C12.text = ""
+meMA.Ode3C12.text = "O compassionate Christ, You come to the waters, to seeking me who had willfully gone astray. When You went down into the water, You drowned my transgressions and led me up out of the deep of all wickedness."
 
 meMA.Ode3C13.ode = miscellanea_en_US_goadedes.misc.Ode3
 meMA.Ode3C13.mode = miscellanea_en_US_goadedes.misc.Mode4
-meMA.Ode3C13.melody = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.name
+meMA.Ode3C13.melody = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.notmetered
 meMA.Ode3C13.incipit = "…"
-meMA.Ode3C13.text = ""
+meMA.Ode3C13.text = "When the sun saw You naked, it hid its rays. You came to clothe me through Your Baptism with the garment of salvation, for I had been stripped naked by the deceit of the serpent."
 
 meMA.Ode3C21.ode = miscellanea_en_US_goadedes.misc.Ode3
 meMA.Ode3C21.mode = miscellanea_en_US_goadedes.misc.Mode8
@@ -483,27 +483,27 @@ meMA.Ode4C1H.text = he.h.m4_en_US_goadedes.heHE.TinAnexichniaston.text
 meMA.Ode4C11.ode = miscellanea_en_US_goadedes.misc.Ode4
 meMA.Ode4C11.mode = miscellanea_en_US_goadedes.misc.Mode4
 meMA.Ode4C11.greekmelody = he.h.m4_en_US_goadedes.heHE.TinAnexichniaston.greekname
-meMA.Ode4C11.melody = he.h.m4_en_US_goadedes.heHE.TinAnexichniaston.name
+meMA.Ode4C11.melody = he.h.m4_en_US_goadedes.heHE.TinAnexichniaston.notmetered
 meMA.Ode4C11.incipit = "…"
-meMA.Ode4C11.text = ""
+meMA.Ode4C11.text = "O Christ, heaven and the hosts of the Angels will be astonished, when they see You coming like a servant to Your own servant, asking to be baptized."
 
 meMA.Ode4C12.ode = miscellanea_en_US_goadedes.misc.Ode4
 meMA.Ode4C12.mode = miscellanea_en_US_goadedes.misc.Mode4
-meMA.Ode4C12.melody = he.h.m4_en_US_goadedes.heHE.TinAnexichniaston.name
+meMA.Ode4C12.melody = he.h.m4_en_US_goadedes.heHE.TinAnexichniaston.notmetered
 meMA.Ode4C12.incipit = "…"
-meMA.Ode4C12.text = ""
+meMA.Ode4C12.text = "O John, leap for joy. The Lord who redeems all people comes to bow humbly under your hand, so that He might raise me brought low, through divine Baptism."
 
 meMA.Ode4C13.ode = miscellanea_en_US_goadedes.misc.Ode4
 meMA.Ode4C13.mode = miscellanea_en_US_goadedes.misc.Mode4
-meMA.Ode4C13.melody = he.h.m4_en_US_goadedes.heHE.TinAnexichniaston.name
+meMA.Ode4C13.melody = he.h.m4_en_US_goadedes.heHE.TinAnexichniaston.notmetered
 meMA.Ode4C13.incipit = "…"
-meMA.Ode4C13.text = ""
+meMA.Ode4C13.text = "O benevolent Lord, You bowed the heavens and came down into the Virgin. And now You bow Your head before John, asking to be baptized. Glory to Your great compassion!"
 
 meMA.Ode4C14.ode = miscellanea_en_US_goadedes.misc.Ode4
 meMA.Ode4C14.mode = miscellanea_en_US_goadedes.misc.Mode4
-meMA.Ode4C14.melody = he.h.m4_en_US_goadedes.heHE.TinAnexichniaston.name
+meMA.Ode4C14.melody = he.h.m4_en_US_goadedes.heHE.TinAnexichniaston.notmetered
 meMA.Ode4C14.incipit = "…"
-meMA.Ode4C14.text = ""
+meMA.Ode4C14.text = "O Logos and Master, earnestly You come to be baptized, to loose the innumerable bands of my sins in the waters of the River Jordan. Glory to Your great compassion!"
 
 meMA.Ode4C21.ode = miscellanea_en_US_goadedes.misc.Ode4
 meMA.Ode4C21.mode = miscellanea_en_US_goadedes.misc.Mode8
@@ -565,21 +565,21 @@ meMA.Ode5C1H.text = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.text
 meMA.Ode5C11.ode = miscellanea_en_US_goadedes.misc.Ode5
 meMA.Ode5C11.mode = miscellanea_en_US_goadedes.misc.Mode4
 meMA.Ode5C11.greekmelody = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.greekname
-meMA.Ode5C11.melody = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.name
+meMA.Ode5C11.melody = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.notmetered
 meMA.Ode5C11.incipit = "…"
-meMA.Ode5C11.text = ""
+meMA.Ode5C11.text = "When humanity had fallen far from God, the Logos of God took pity and appeared as man. He makes humanity His own in a manner befitting God, through deifying Baptism, and leads it back up to the dignity of the original."
 
 meMA.Ode5C12.ode = miscellanea_en_US_goadedes.misc.Ode5
 meMA.Ode5C12.mode = miscellanea_en_US_goadedes.misc.Mode4
-meMA.Ode5C12.melody = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.name
+meMA.Ode5C12.melody = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.notmetered
 meMA.Ode5C12.incipit = "…"
-meMA.Ode5C12.text = ""
+meMA.Ode5C12.text = "O Giver of Life, You come to the River Jordan to make us alive again in its streams, for we were dead in sins. And now we faithfully glorify Your Epiphany and Your ineffable mercy."
 
 meMA.Ode5C13.ode = miscellanea_en_US_goadedes.misc.Ode5
 meMA.Ode5C13.mode = miscellanea_en_US_goadedes.misc.Mode4
-meMA.Ode5C13.melody = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.name
+meMA.Ode5C13.melody = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.notmetered
 meMA.Ode5C13.incipit = "…"
-meMA.Ode5C13.text = ""
+meMA.Ode5C13.text = "O Logos, everyone is amazed, considering Your formidable plan for our salvation. Wishing to refashion all things, You who cover yourself with light as with a garment, come to the river and step naked into its waters. "
 
 meMA.Ode5C21.ode = miscellanea_en_US_goadedes.misc.Ode5
 meMA.Ode5C21.mode = miscellanea_en_US_goadedes.misc.Mode8
@@ -635,21 +635,21 @@ meMA.Ode6C1H.text = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.text
 meMA.Ode6C11.ode = miscellanea_en_US_goadedes.misc.Ode6
 meMA.Ode6C11.mode = miscellanea_en_US_goadedes.misc.Mode4
 meMA.Ode6C11.greekmelody = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.greekname
-meMA.Ode6C11.melody = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.name
+meMA.Ode6C11.melody = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.notmetered
 meMA.Ode6C11.incipit = "…"
-meMA.Ode6C11.text = ""
+meMA.Ode6C11.text = "O people, who sat in the dark, be rejoice as you see the Light coming to you. Behold, the Lord has appeared, and He wraps Himself in the streams of the Jordan."
 
 meMA.Ode6C12.ode = miscellanea_en_US_goadedes.misc.Ode6
 meMA.Ode6C12.mode = miscellanea_en_US_goadedes.misc.Mode4
-meMA.Ode6C12.melody = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.name
+meMA.Ode6C12.melody = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.notmetered
 meMA.Ode6C12.incipit = "…"
-meMA.Ode6C12.text = ""
+meMA.Ode6C12.text = "O Savior, how can the Forerunner look at You, as You approach him and ask for divine Baptism? How can the River Jordan receive You, who are the river of forgiveness?"
 
 meMA.Ode6C13.ode = miscellanea_en_US_goadedes.misc.Ode6
 meMA.Ode6C13.mode = miscellanea_en_US_goadedes.misc.Mode4
-meMA.Ode6C13.melody = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.name
+meMA.Ode6C13.melody = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.notmetered
 meMA.Ode6C13.incipit = "…"
-meMA.Ode6C13.text = ""
+meMA.Ode6C13.text = "The Lord is coming to be baptized and to scatter the clouds in our hearts. So let the clouds be glad and rain down spiritual joy! "
 
 meMA.Ode6C21.ode = miscellanea_en_US_goadedes.misc.Ode6
 meMA.Ode6C21.mode = miscellanea_en_US_goadedes.misc.Mode8
@@ -724,21 +724,21 @@ meMA.Ode7C1H.text = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.text
 meMA.Ode7C11.ode = miscellanea_en_US_goadedes.misc.Ode7
 meMA.Ode7C11.mode = miscellanea_en_US_goadedes.misc.Mode4
 meMA.Ode7C11.greekmelody = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.greekname
-meMA.Ode7C11.melody = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.name
+meMA.Ode7C11.melody = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.notmetered
 meMA.Ode7C11.incipit = "…"
-meMA.Ode7C11.text = ""
+meMA.Ode7C11.text = "O Lord, when I was broken because of my offences and lying in the darkness of transgression, in Your goodness You took pity on me and had mercy on me, and You came to be baptized the waters of the Jordan."
 
 meMA.Ode7C12.ode = miscellanea_en_US_goadedes.misc.Ode7
 meMA.Ode7C12.mode = miscellanea_en_US_goadedes.misc.Mode4
-meMA.Ode7C12.melody = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.name
+meMA.Ode7C12.melody = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.notmetered
 meMA.Ode7C12.incipit = "…"
-meMA.Ode7C12.text = ""
+meMA.Ode7C12.text = "The order of the Angels cried aloud, “What is this strange spectacle? The same Lord who by His command made the lakes and rivers comes to be covered in the waters of the Jordan, in them renewing Adam.”"
 
 meMA.Ode7C13.ode = miscellanea_en_US_goadedes.misc.Ode7
 meMA.Ode7C13.mode = miscellanea_en_US_goadedes.misc.Mode4
-meMA.Ode7C13.melody = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.name
+meMA.Ode7C13.melody = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.notmetered
 meMA.Ode7C13.incipit = "…"
-meMA.Ode7C13.text = ""
+meMA.Ode7C13.text = "O Master, Your plan for our salvation is an ineffable height and an unfathomable depth, beyond all mental comprehension. Through water and the divine Spirit You do refashion humanity!"
 
 meMA.Ode7C21.ode = miscellanea_en_US_goadedes.misc.Ode7
 meMA.Ode7C21.mode = miscellanea_en_US_goadedes.misc.Mode8
@@ -794,27 +794,27 @@ meMA.Ode8C1H.text = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.text
 meMA.Ode8C11.ode = miscellanea_en_US_goadedes.misc.Ode8
 meMA.Ode8C11.mode = miscellanea_en_US_goadedes.misc.Mode4
 meMA.Ode8C11.greekmelody = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.greekname
-meMA.Ode8C11.melody = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.name
+meMA.Ode8C11.melody = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.notmetered
 meMA.Ode8C11.incipit = "…"
-meMA.Ode8C11.text = ""
+meMA.Ode8C11.text = "O blessed Christ, when you step into the waters and send Your blessing upon them, from on high the Father’s voice will bear witness that You are His consubstantial Son. And the Holy Spirit will proclaim to all that You are God incarnate."
 
 meMA.Ode8C12.ode = miscellanea_en_US_goadedes.misc.Ode8
 meMA.Ode8C12.mode = miscellanea_en_US_goadedes.misc.Mode4
-meMA.Ode8C12.melody = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.name
+meMA.Ode8C12.melody = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.notmetered
 meMA.Ode8C12.incipit = "…"
-meMA.Ode8C12.text = ""
+meMA.Ode8C12.text = "All creation, as you perceive the holy Epiphany of God, dance for joy! Sing praises, O Angels! Be glad, O sea! Leap for joy, O lakes and fountains! Mystically clap your hands in song, O rivers. For Christ has come, illumining us with blessings."
 
 meMA.Ode8C13.ode = miscellanea_en_US_goadedes.misc.Ode8
 meMA.Ode8C13.mode = miscellanea_en_US_goadedes.misc.Mode4
-meMA.Ode8C13.melody = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.name
+meMA.Ode8C13.melody = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.notmetered
 meMA.Ode8C13.incipit = "…"
-meMA.Ode8C13.text = ""
+meMA.Ode8C13.text = "Let us extol the Lord, who appeared in the waters, and in them refashioned our broken nature, and crushed the heads of the invisible enemies. And let us sing: “O you works, praise the Lord, and exalt Him beyond measure, unto all the ages."
 
 meMA.Ode8C1T.ode = miscellanea_en_US_goadedes.misc.Ode8
 meMA.Ode8C1T.mode = miscellanea_en_US_goadedes.misc.Mode4
-meMA.Ode8C1T.melody = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.name
+meMA.Ode8C1T.melody = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.notmetered
 meMA.Ode8C1T.incipit = "…"
-meMA.Ode8C1T.text = ""
+meMA.Ode8C1T.text = "What a miracle! Our God, the only Benefactor, who transcends all creation, is created and fashioned from the Mother of God, and by His will with a most marvelous fashioning He renews and refashions us through water and the Spirit!"
 
 meMA.Ode8C21.ode = miscellanea_en_US_goadedes.misc.Ode8
 meMA.Ode8C21.mode = miscellanea_en_US_goadedes.misc.Mode8
@@ -877,33 +877,33 @@ meMA.Ode9C1H.text = he.h.m4_en_US_goadedes.heHE.ApasGigenis.text
 meMA.Ode9C11.ode = miscellanea_en_US_goadedes.misc.Ode9
 meMA.Ode9C11.mode = miscellanea_en_US_goadedes.misc.Mode4
 meMA.Ode9C11.greekmelody = he.h.m4_en_US_goadedes.heHE.ApasGigenis.greekname
-meMA.Ode9C11.melody = he.h.m4_en_US_goadedes.heHE.ApasGigenis.name
+meMA.Ode9C11.melody = he.h.m4_en_US_goadedes.heHE.ApasGigenis.notmetered
 meMA.Ode9C11.incipit = "…"
-meMA.Ode9C11.text = ""
+meMA.Ode9C11.text = "Behold, the Lamb who takes away the offences of humanity has come to sojourn among us! He asks a servant for baptism, and He stands before him like a servant, seeking to free us, who had become enslaved to the destroyer and had lost our original beauty."
 
 meMA.Ode9C12.ode = miscellanea_en_US_goadedes.misc.Ode9
 meMA.Ode9C12.mode = miscellanea_en_US_goadedes.misc.Mode4
-meMA.Ode9C12.melody = he.h.m4_en_US_goadedes.heHE.ApasGigenis.name
+meMA.Ode9C12.melody = he.h.m4_en_US_goadedes.heHE.ApasGigenis.notmetered
 meMA.Ode9C12.incipit = "…"
-meMA.Ode9C12.text = ""
+meMA.Ode9C12.text = "God, in His goodness, appeared visibly in a body. He who wraps the heavens with clouds comes to be wrapped with the waters of the River Jordan. With joy, let us all now begin to celebrate the feast of Epiphany."
 
 meMA.Ode9C13.ode = miscellanea_en_US_goadedes.misc.Ode9
 meMA.Ode9C13.mode = miscellanea_en_US_goadedes.misc.Mode4
-meMA.Ode9C13.melody = he.h.m4_en_US_goadedes.heHE.ApasGigenis.name
+meMA.Ode9C13.melody = he.h.m4_en_US_goadedes.heHE.ApasGigenis.notmetered
 meMA.Ode9C13.incipit = "…"
-meMA.Ode9C13.text = ""
+meMA.Ode9C13.text = "O Jordan, leap for joy and prepare to receive Him who is the Water that springs up to everlasting life. O rivers, dance as you see the Torrent of Delight stepping into the river and drying up the pollution of evil."
 
 meMA.Ode9C14.ode = miscellanea_en_US_goadedes.misc.Ode9
 meMA.Ode9C14.mode = miscellanea_en_US_goadedes.misc.Mode4
-meMA.Ode9C14.melody = he.h.m4_en_US_goadedes.heHE.ApasGigenis.name
+meMA.Ode9C14.melody = he.h.m4_en_US_goadedes.heHE.ApasGigenis.notmetered
 meMA.Ode9C14.incipit = "…"
-meMA.Ode9C14.text = ""
+meMA.Ode9C14.text = "Christ the Lord, the very Sun of Righteousness, has come to bow His head before His servant and to be willingly baptized in the flesh. Indeed, the day of salvation has dawned on us, who for a long time were asleep in the night of the passions."
 
 meMA.Ode9C1T.ode = miscellanea_en_US_goadedes.misc.Ode9
 meMA.Ode9C1T.mode = miscellanea_en_US_goadedes.misc.Mode4
-meMA.Ode9C1T.melody = he.h.m4_en_US_goadedes.heHE.ApasGigenis.name
+meMA.Ode9C1T.melody = he.h.m4_en_US_goadedes.heHE.ApasGigenis.notmetered
 meMA.Ode9C1T.incipit = "…"
-meMA.Ode9C1T.text = ""
+meMA.Ode9C1T.text = "The Cherubim and all celestial beings tremble before your worshipful Son, who become like us incomprehensibly in His ineffable compassion, and was baptized in the flesh. We all joyfully now celebrate His divine Epiphany."
 
 meMA.Ode9C2H.ode = miscellanea_en_US_goadedes.misc.Ode9
 meMA.Ode9C2H.mode = miscellanea_en_US_goadedes.misc.Mode8
