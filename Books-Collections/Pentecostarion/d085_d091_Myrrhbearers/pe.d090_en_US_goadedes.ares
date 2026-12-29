@@ -14,18 +14,18 @@ peHO.note2 = ""
 peDA.dismissal = dismissals_en_US_goadedes.dis00.resurrection
 peDA.dismissal.incipit = dismissals_en_US_goadedes.dis00.resurrection.incipit
 
-peVE.Stichera01.mode = miscellanea_en_US_goadedes.misc.Mode8
+peVE.Stichera01.mode = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.mode
 peVE.Stichera01.greekmelody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.greekname
 peVE.Stichera01.melody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.name
 peVE.Stichera01.incipit = "When Christ had appeared…"
 peVE.Stichera01.text = "When Christ had appeared, you followed Him * and went wherever He went, * and you earnestly ministered * to Him with integrity, * O all-hon’rable women of God. * And when He died, you did not abandon Him, * but being Myrrh-bearers went to offer Him * ointments along with tears * full of pity; therefore we today observe * the all-sacred festival * of your memorial."
 
-peVE.Stichera02.mode = miscellanea_en_US_goadedes.misc.Mode8
+peVE.Stichera02.mode = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.mode
 peVE.Stichera02.melody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.name
 peVE.Stichera02.incipit = "You, O holy women…"
 peVE.Stichera02.text = "You, O holy women of the Lord, * wishing with longing to see * Life himself dead within the tomb, * came by night various times, * and you heard what the Angel said, * that Christ had risen, as He had said He would. * To His Disciples you told it eagerly; * and as you put away * the dejection from your soul, instead of tears * you, all-honored ones, were filled with inexpressible joy."
 
-peVE.Stichera03.mode = miscellanea_en_US_goadedes.misc.Mode8
+peVE.Stichera03.mode = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.mode
 peVE.Stichera03.melody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.name
 peVE.Stichera03.incipit = "As we the faithful celebrate…"
 peVE.Stichera03.text = "As we the faithful celebrate * your sacred feast on this day, * O Myrrh-bearers, we glorify * Him who glorifies you now, * yes, the Lord most benevolent. * All-honored women, importunately pray * to Him incessantly, that we may obtain * glory that never ends * and the brightness of the Saints; for you can speak * to Him freely at all times, * for you are blessed by God."
@@ -75,7 +75,7 @@ peMA.Kathisma1T.melody = ""
 peMA.Kathisma1T.incipit = oc.m2.d4_en_US_goadedes.ocMA.Kathisma13.incipit
 peMA.Kathisma1T.text = oc.m2.d4_en_US_goadedes.ocMA.Kathisma13.text
 
-peMA.Kathisma21.mode = miscellanea_en_US_goadedes.misc.Mode2
+peMA.Kathisma21.mode = he.a.m2_en_US_goadedes.heAU.TaAnoZiton.mode
 peMA.Kathisma21.greekmelody = he.a.m2_en_US_goadedes.heAU.TaAnoZiton.greekname
 peMA.Kathisma21.melody = he.a.m2_en_US_goadedes.heAU.TaAnoZiton.name
 peMA.Kathisma21.incipit = pe.d085_en_US_goadedes.peMA.Ode3Kathisma1.incipit
@@ -101,18 +101,18 @@ peMA.LaudsGlory.melody = miscellanea_en_US_goadedes.misc.Idiomelon
 peMA.LaudsGlory.incipit = pe.d085_en_US_goadedes.peVE.Lity1.incipit
 peMA.LaudsGlory.text = pe.d085_en_US_goadedes.peVE.Lity1.text
 
-peMA.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode2
+peMA.Aposticha1.mode = he.a.m2_en_US_goadedes.heAU.OteEkTouXylou.mode
 peMA.Aposticha1.greekmelody = he.a.m2_en_US_goadedes.heAU.OteEkTouXylou.greekname
 peMA.Aposticha1.melody = he.a.m2_en_US_goadedes.heAU.OteEkTouXylou.name
 peMA.Aposticha1.incipit = pe.d088_en_US_goadedes.peVE.Stichera01.incipit
 peMA.Aposticha1.text = pe.d088_en_US_goadedes.peVE.Stichera01.text
 
-peMA.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode2
+peMA.Aposticha2.mode = he.a.m2_en_US_goadedes.heAU.OteEkTouXylou.mode
 peMA.Aposticha2.melody = he.a.m2_en_US_goadedes.heAU.OteEkTouXylou.name
 peMA.Aposticha2.incipit = pe.d088_en_US_goadedes.peVE.Stichera02.incipit
 peMA.Aposticha2.text = pe.d088_en_US_goadedes.peVE.Stichera02.text
 
-peMA.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode2
+peMA.Aposticha3.mode = he.a.m2_en_US_goadedes.heAU.OteEkTouXylou.mode
 peMA.Aposticha3.melody = he.a.m2_en_US_goadedes.heAU.OteEkTouXylou.name
 peMA.Aposticha3.incipit = pe.d088_en_US_goadedes.peVE.Stichera03.incipit
 peMA.Aposticha3.text = pe.d088_en_US_goadedes.peVE.Stichera03.text

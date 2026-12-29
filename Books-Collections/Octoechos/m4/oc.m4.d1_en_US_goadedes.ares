@@ -15,17 +15,17 @@ ocSV.Dogmatic.melody = ""
 ocSV.Dogmatic.incipit = "…"
 ocSV.Dogmatic.text = ""
 
-ocSV.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocSV.Aposticha1.mode = he.a.m4_en_US_goadedes.heAU.OExYpsistouKlitheis.mode
 ocSV.Aposticha1.melody = he.a.m4_en_US_goadedes.heAU.OExYpsistouKlitheis.name
 ocSV.Aposticha1.incipit = "…"
 ocSV.Aposticha1.text = ""
 
-ocSV.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocSV.Aposticha2.mode = he.a.m4_en_US_goadedes.heAU.OExYpsistouKlitheis.mode
 ocSV.Aposticha2.melody = he.a.m4_en_US_goadedes.heAU.OExYpsistouKlitheis.name
 ocSV.Aposticha2.incipit = "Inside your womb…"
 ocSV.Aposticha2.text = "Inside your womb you were carrying the Maker * of the universe, when He was taking on our flesh * and was reforming humanity, which through the serpent * had disobeyed and fallen long ago. * You ineffably gave birth to the Word in the flesh, * you freed decrepit creation from death and destruction, * O blessed Virgin by giving birth to Him. * Now, O unwedded Bride, we sing in praise * of the grace that you have, O all-lauded one. * We implore you to save us from perdition by your mighty prayers."
 
-ocSV.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocSV.Aposticha3.mode = he.a.m4_en_US_goadedes.heAU.OExYpsistouKlitheis.mode
 ocSV.Aposticha3.melody = he.a.m4_en_US_goadedes.heAU.OExYpsistouKlitheis.name
 ocSV.Aposticha3.incipit = "We pray you, blot out…"
 ocSV.Aposticha3.text = "We pray you, blot out the sins and the transgressions * of us your unworthy servants, and thereby reveal * to all that great and abundant is your tender mercy * and that your goodness towards all is fathomless. * O all-blameless Virgin, as the Mother of our God, * you have been give authority over creation, * and by your power you do all that you will. * Clearly the Holy Spirit’s grace in you * works together with you and accomplishes * all the blessings and wonders * that you do for us, all-blessed one."
@@ -83,7 +83,7 @@ ocVE.SticTheotokion.melody = ""
 ocVE.SticTheotokion.incipit = "By you, O Lady…"
 ocVE.SticTheotokion.text = "By you, O Lady, the Prophet David became an ancestor of God. Long ago, he sang a Psalm to Him, who would do great things for you: “The Queen stood at Your right hand.” God chose you to be the mother who would engender Life. For it was His good pleasure to become human from you without father, so that He could refashion His image, which had become distorted by the passions, and so that He could find the lost sheep that had gone astray on the mountains, and carry it on His shoulders, and bring it to His Father, and reunite it with the heavenly hosts, as He willed, and so that He could save the world, O Theotokos, since He is Christ, and He has the great and rich mercy."
 
-ocVE.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocVE.Aposticha1.mode = he.a.m4_en_US_goadedes.heAU.KyrieAnelthonEnToStavro.mode
 ocVE.Aposticha1.greekmelody = he.a.m4_en_US_goadedes.heAU.KyrieAnelthonEnToStavro.greekname
 ocVE.Aposticha1.melody = he.a.m4_en_US_goadedes.heAU.KyrieAnelthonEnToStavro.melody
 ocVE.Aposticha1.incipit = he.a.m4_en_US_goadedes.heAU.KyrieAnelthonEnToStavro.incipit
@@ -174,13 +174,13 @@ ocMO.Ode3T.melody = he.h.m4_en_US_goadedes.heHE.OukEnSofia.notmetered
 ocMO.Ode3T.incipit = "Grounded in the wise teachings…"
 ocMO.Ode3T.text = "Grounded in the wise teachings of your Son, we glorify the single, thrice-radiant Godhead; and we call you blessed, O ever-virgin Mary."
 
-ocMO.Kathisma11.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocMO.Kathisma11.mode = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.mode
 ocMO.Kathisma11.greekmelody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.greekname
 ocMO.Kathisma11.melody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.name
 ocMO.Kathisma11.incipit = "O tri-solar, uncreated…"
 ocMO.Kathisma11.text = "O tri-solar, uncreated, consubstantial one God, * incomprehensible, in three hypostases, * Your servants implore You now. * Pity us and save us * from disaster and danger. * Merciful God, for us You are our only Lord and Savior, * O Master, and we pray to You: Have mercy on us."
 
-ocMO.Kathisma12.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocMO.Kathisma12.mode = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.mode
 ocMO.Kathisma12.melody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.name
 ocMO.Kathisma12.incipit = "O Virgin, your servants…"
 ocMO.Kathisma12.text = "O Virgin, your servants frequently succumb to despair, * because of the many tragedies, disasters, and woes * besetting us every day. * All-holy Theotokos, we rely on you solely * for hope and protection and salvation, O Lady. * And therefore with faith we properly pray you to rescue us."
@@ -260,13 +260,13 @@ ocMO.Ode6T.melody = he.h.m4_en_US_goadedes.heHE.EvoiseProtypon.notmetered
 ocMO.Ode6T.incipit = "The humane Son of God…"
 ocMO.Ode6T.text = "The humane Son of God was pleased to be conformed to our nature from a Virgin, and He made people partakers of divine glory."
 
-ocMO.Kathisma21.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocMO.Kathisma21.mode = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.mode
 ocMO.Kathisma21.greekmelody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.greekname
 ocMO.Kathisma21.melody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.name
 ocMO.Kathisma21.incipit = "The Father is unbegotten…"
 ocMO.Kathisma21.text = "The Father is unbegotten, and begotten is the Son; * the all-holy Spirit from the Father only proceeds. * And thus we proclaim our faith. * Singular is the Godhead, and beginningless the Kingdom, * which we adore and glorify in unison, saying, * “O consubstantial Trinity, save us, for You are our God!”"
 
-ocMO.Kathisma22.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocMO.Kathisma22.mode = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.mode
 ocMO.Kathisma22.melody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.name
 ocMO.Kathisma22.incipit = "O Virgin, your Son is God…"
 ocMO.Kathisma22.text = "O Virgin, your Son is God and man. In flesh within time * you bore Him supernaturally. He is pre-eternal God, * existing beyond all time. * Therefore we all confess it, truly and properly speaking, * that you are Theotokos. And we earnestly pray you * to count us worthy of the glory that never ends."
@@ -335,31 +335,31 @@ ocMA.Kathisma11.melody = ""
 ocMA.Kathisma11.incipit = "Looking up at the entrance…"
 ocMA.Kathisma11.text = "Looking up at the entrance to the sepulcher, then unable to endure the Angel’s radiance, the Myrrh-bearing Women were frightened; and perplexed they said, “Has He been stolen, who opened Paradise to the Robber? Has He arisen, who before His Passion announced His rising?” Indeed, Christ God has truly risen, granting life and resurrection to those in the netherworld."
 
-ocMA.Kathisma12.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocMA.Kathisma12.mode = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.mode
 ocMA.Kathisma12.greekmelody = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.greekname
 ocMA.Kathisma12.melody = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.name
 ocMA.Kathisma12.incipit = "By Your voluntary will…"
 ocMA.Kathisma12.text = "By Your voluntary will, O Savior, You endured the Cross, * In a new tomb mortal men buried Your body, O Lord, * who by a word had created the universe. * Death, the ancient foe, was restrained by You * and forcefully deprived of the spoils it had. * And all the souls in Hades sang and glorified * Your resurrection, which gave them life, * “Christ the Giver of Life has risen! * And He abides forever!”"
 
-ocMA.Kathisma13.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocMA.Kathisma13.mode = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.mode
 ocMA.Kathisma13.greekmelody = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.greekname
 ocMA.Kathisma13.melody = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.melody
 ocMA.Kathisma13.incipit = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.incipit
 ocMA.Kathisma13.text = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.text
 
-ocMA.Kathisma21.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocMA.Kathisma21.mode = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.mode
 ocMA.Kathisma21.greekmelody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.greekname
 ocMA.Kathisma21.melody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.name
 ocMA.Kathisma21.incipit = "You rose, as immortal…"
 ocMA.Kathisma21.text = "You rose, as immortal Savior, from the netherworld, * and with yourself You also raised Your world by Your resurrection, O Christ our God. * Mightily You shattered the power of death, O Master. * Merciful Lord, You showed to all the resurrection. * Therefore we glorify You, only benevolent God."
 
-ocMA.Kathisma22.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocMA.Kathisma22.mode = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.mode
 ocMA.Kathisma22.greekmelody = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.greekname
 ocMA.Kathisma22.melody = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.name
 ocMA.Kathisma22.incipit = "From exalted heights…"
 ocMA.Kathisma22.text = "From exalted heights above Gabriel came down to earth; * and he sat upon the rock wherein the Rock of life had lain. * Arrayed in white, he cried out to the weeping women, * “Women, even though you are emotional, * You no longer need to lament and mourn. * No more weeping, for the One you are seeking * has truly risen, so be of good cheer. * And go and tell it to His Apostles, * that the Lord has truly risen.”"
 
-ocMA.Kathisma23.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocMA.Kathisma23.mode = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.mode
 ocMA.Kathisma23.greekmelody = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.greekname
 ocMA.Kathisma23.melody = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.name
 ocMA.Kathisma23.incipit = "O pure Virgin…"
@@ -756,7 +756,7 @@ ocMA.OdeS6C32.melody = he.h.m4_en_US_goadedes.heHE.IlthonEisTaVathi.name
 ocMA.OdeS6C32.incipit = "…"
 ocMA.OdeS6C32.text = ""
 
-ocMA.Kontakion.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocMA.Kontakion.mode = he.a.m4_en_US_goadedes.heAU.EpefanisSimeron.mode
 ocMA.Kontakion.melody = he.a.m4_en_US_goadedes.heAU.EpefanisSimeron.name
 ocMA.Kontakion.incipit = "He who saved…"
 ocMA.Kontakion.text = "He who saved and rescued me has resurrected from the tomb and bonds of death those born on earth, for He is God. He smashed the gates of the netherworld, and on the third day, He rose, as the Lord of all."

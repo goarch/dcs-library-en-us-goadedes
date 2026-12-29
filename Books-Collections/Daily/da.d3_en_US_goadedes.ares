@@ -30,13 +30,13 @@ daMA.Photagogic1Beginning.text = ""
 daMA.Photagogic2Beginning.text = prayers_en_US_goadedes.pr.photagogic_begin_Saints.text
 daMA.Photagogic3Beginning.text = prayers_en_US_goadedes.pr.photagogic_begin_Theotokos.text
 
-daMA.Exaposteilarion1.mode = miscellanea_en_US_goadedes.misc.Mode3
+daMA.Exaposteilarion1.mode = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.mode
 daMA.Exaposteilarion1.greekmelody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.greekname
 daMA.Exaposteilarion1.melody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.name
 daMA.Exaposteilarion1.incipit = "…"
 daMA.Exaposteilarion1.text = ""
 
-daMA.ExapTheotokion1.mode = miscellanea_en_US_goadedes.misc.Mode3
+daMA.ExapTheotokion1.mode = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.mode
 daMA.ExapTheotokion1.greekmelody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.greekname
 daMA.ExapTheotokion1.melody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.name
 daMA.ExapTheotokion1.incipit = "…"

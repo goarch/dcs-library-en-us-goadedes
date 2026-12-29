@@ -15,17 +15,17 @@ ocSV.Dogmatic.melody = ""
 ocSV.Dogmatic.incipit = "…"
 ocSV.Dogmatic.text = ""
 
-ocSV.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocSV.Aposticha1.mode = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.mode
 ocSV.Aposticha1.melody = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.name
 ocSV.Aposticha1.incipit = "…"
 ocSV.Aposticha1.text = ""
 
-ocSV.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocSV.Aposticha2.mode = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.mode
 ocSV.Aposticha2.melody = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.name
 ocSV.Aposticha2.incipit = "…"
 ocSV.Aposticha2.text = ""
 
-ocSV.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocSV.Aposticha3.mode = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.mode
 ocSV.Aposticha3.melody = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.name
 ocSV.Aposticha3.incipit = "…"
 ocSV.Aposticha3.text = ""
@@ -108,7 +108,7 @@ ocVE.AposTheotokion.melody = ""
 ocVE.AposTheotokion.incipit = "My Creator and Redeemer…"
 ocVE.AposTheotokion.text = "My Creator and Redeemer, Christ the Lord, clothed himself in me and was born from your womb, and He freed Adam from the ancient curse. And now, O all-pure one, we address you as the truly virgin Mother of God, and unceasingly we sing to you the Angel’s salutation: O Lady, Rejoice! You are our defense and protection and salvation of our souls."
 
-ocVE.Apolytikion.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocVE.Apolytikion.mode = he.a.m6_en_US_goadedes.heAU.AngelikaiDynameis.mode
 ocVE.Apolytikion.greekmelody = he.a.m6_en_US_goadedes.heAU.AngelikaiDynameis.greekname
 ocVE.Apolytikion.melody = he.a.m6_en_US_goadedes.heAU.AngelikaiDynameis.melody
 ocVE.Apolytikion.incipit = he.a.m6_en_US_goadedes.heAU.AngelikaiDynameis.incipit
@@ -174,13 +174,13 @@ ocMO.Ode3T.melody = he.h.m8_en_US_goadedes.heHE.OukEstinAgios.notmetered
 ocMO.Ode3T.incipit = "O pure Virgin, my God became man…"
 ocMO.Ode3T.text = "O pure Virgin, my God became man by nature in your womb. He arrested the spread of corruption, and He alone freed our first ancestors from the ancient guilty verdict."
 
-ocMO.Kathisma11.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocMO.Kathisma11.mode = he.a.m6_en_US_goadedes.heAU.TinYperImon.mode
 ocMO.Kathisma11.greekmelody = he.a.m6_en_US_goadedes.heAU.TinYperImon.greekname
 ocMO.Kathisma11.melody = he.a.m6_en_US_goadedes.heAU.TinYperImon.name
 ocMO.Kathisma11.incipit = "Master, Lord and God…"
 ocMO.Kathisma11.text = "Master, Lord and God, we entreat, look down from heaven, * and behold our lowliness, in Your great compassion; * and have mercy, O all-good One, in Your benevolence. * There is no one else from whom we hope * to obtain the forgiveness of * all the sins we are guilty of. * So please be with us, O God, and against us is none."
 
-ocMO.Kathisma12.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocMO.Kathisma12.mode = he.a.m6_en_US_goadedes.heAU.TinYperImon.mode
 ocMO.Kathisma12.melody = he.a.m6_en_US_goadedes.heAU.TinYperImon.name
 ocMO.Kathisma12.incipit = "Lady, good and pure…"
 ocMO.Kathisma12.text = "Lady, good and pure, we entreat, look down from heaven, * and behold our many wounds and the pain we suffer; * and have mercy, holy Virgin all-immaculate. * Cure the searing of our consciences * with your mercy like refreshing dew. * We your servants long to hear you say * that you are with us, and thus against us there is none."
@@ -254,13 +254,13 @@ ocMO.Ode6T.melody = he.h.m6_en_US_goadedes.heHE.TouViouTinThalassan.notmetered
 ocMO.Ode6T.incipit = "O Ever-Virgin…"
 ocMO.Ode6T.text = "O Ever-Virgin, the Lord who upholds all things clearly dwelt in you, and He taught humanity to worship one thrice-radiant essence of the Godhead."
 
-ocMO.Kathisma21.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocMO.Kathisma21.mode = he.a.m6_en_US_goadedes.heAU.TinYperImon.mode
 ocMO.Kathisma21.greekmelody = he.a.m6_en_US_goadedes.heAU.TinYperImon.greekname
 ocMO.Kathisma21.melody = he.a.m6_en_US_goadedes.heAU.TinYperImon.name
 ocMO.Kathisma21.incipit = "We entreat You, Father…"
 ocMO.Kathisma21.text = "We entreat You, Father and Son and Holy Spirit, * look upon us who, though clay, join the fiery angels, * as we worship You with faith and as we glorify * Your dominion, O merciful Lord. * e know no other God but You. * We extol You, and we long to hear * You tell us, “I am with you, and against you is none.”"
 
-ocMO.Kathisma22.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocMO.Kathisma22.mode = he.a.m6_en_US_goadedes.heAU.TinYperImon.mode
 ocMO.Kathisma22.melody = he.a.m6_en_US_goadedes.heAU.TinYperImon.name
 ocMO.Kathisma22.incipit = "Look at us, we pray…"
 ocMO.Kathisma22.text = "Look at us, we pray you, all-lauded Theotokos. * Shine into our darkened hearts God’s illumination, * and enlighten us, your flock, O all-immaculate. * We know that you can do anything * you will, as the Mother of your own * Creator. And we long to hear * you tell us, “I am with you, and against you is none.”"
@@ -763,7 +763,7 @@ ocMA.OdeS6C33.melody = he.h.m6_en_US_goadedes.heHE.TouViouTinThalassan.name
 ocMA.OdeS6C33.incipit = "…"
 ocMA.OdeS6C33.text = ""
 
-ocMA.Kontakion.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocMA.Kontakion.mode = he.a.m6_en_US_goadedes.heAU.TinYperImon.mode
 ocMA.Kontakion.melody = he.a.m6_en_US_goadedes.heAU.TinYperImon.name
 ocMA.Kontakion.incipit = "Christ God, the Giver of Life…"
 ocMA.Kontakion.text = "Christ God, the Giver of Life, resurrected all who had ever died, from the dismal caverns, with His vivifying hand, and He granted resurrection to our mortal human nature. For He is the Savior of all, the resurrection and the life, and God of the universe."
@@ -1033,42 +1033,42 @@ ocMA.ApolTheotokion.melody = ""
 ocMA.ApolTheotokion.incipit = ho.ho03_en_US_goadedes.hoMA.SunTroparion2.incipit
 ocMA.ApolTheotokion.text = ho.ho03_en_US_goadedes.hoMA.SunTroparion2.text
 
-ocLI.Beatitudes1.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocLI.Beatitudes1.mode = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.mode
 ocLI.Beatitudes1.melody = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.name
 ocLI.Beatitudes1.incipit = "…"
 ocLI.Beatitudes1.text = ""
 
-ocLI.Beatitudes2.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocLI.Beatitudes2.mode = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.mode
 ocLI.Beatitudes2.melody = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.name
 ocLI.Beatitudes2.incipit = "…"
 ocLI.Beatitudes2.text = ""
 
-ocLI.Beatitudes3.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocLI.Beatitudes3.mode = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.mode
 ocLI.Beatitudes3.melody = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.name
 ocLI.Beatitudes3.incipit = "…"
 ocLI.Beatitudes3.text = ""
 
-ocLI.Beatitudes4.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocLI.Beatitudes4.mode = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.mode
 ocLI.Beatitudes4.melody = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.name
 ocLI.Beatitudes4.incipit = "…"
 ocLI.Beatitudes4.text = ""
 
-ocLI.Beatitudes5.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocLI.Beatitudes5.mode = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.mode
 ocLI.Beatitudes5.melody = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.name
 ocLI.Beatitudes5.incipit = "…"
 ocLI.Beatitudes5.text = ""
 
-ocLI.Beatitudes6.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocLI.Beatitudes6.mode = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.mode
 ocLI.Beatitudes6.melody = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.name
 ocLI.Beatitudes6.incipit = "…"
 ocLI.Beatitudes6.text = ""
 
-ocLI.BeatitudesTr.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocLI.BeatitudesTr.mode = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.mode
 ocLI.BeatitudesTr.melody = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.name
 ocLI.BeatitudesTr.incipit = "…"
 ocLI.BeatitudesTr.text = ""
 
-ocLI.BeatitudesT.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocLI.BeatitudesT.mode = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.mode
 ocLI.BeatitudesT.melody = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.name
 ocLI.BeatitudesT.incipit = "…"
 ocLI.BeatitudesT.text = ""

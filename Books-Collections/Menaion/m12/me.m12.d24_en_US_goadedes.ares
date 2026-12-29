@@ -24,34 +24,34 @@ meHO.commemorations = ""
 meHO.note1 = ""
 meHO.note2 = ""
 
-meVE.Stichera01.mode = miscellanea_en_US_goadedes.misc.Mode4
+meVE.Stichera01.mode = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.mode
 meVE.Stichera01.greekmelody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.greekname
 meVE.Stichera01.melody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.name
 meVE.Stichera01.incipit = "Sound the cymbals…"
 meVE.Stichera01.text = "Sound the cymbals and celebrate, * and in jubilance sing our hymns; * for the day of Christ God’s Nativity is near. * That which the Prophets proclaimed before has verily come to pass. * He whom they said would appear * in the flesh to humanity * comes forth from the womb * and is laid by His mother in the manger in the Grotto as an infant * and as a babe wrapped in swaddling clothes."
 
-meVE.Stichera02.mode = miscellanea_en_US_goadedes.misc.Mode4
+meVE.Stichera02.mode = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.mode
 meVE.Stichera02.melody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.name
 meVE.Stichera02.incipit = "With attention and honesty…"
 meVE.Stichera02.text = "With attention and honesty, * let us sing our pre-festal hymns, * in anticipation of Christ’s Nativity. * He who is equal in honor to the Father and Spirit has * put our nature on himself, * in His mercy and tender love; * and He will be born * in the city of Bethlehem. And Shepherds join the Angels in extolling * His most ineffable childbirth."
 
-meVE.Stichera03.mode = miscellanea_en_US_goadedes.misc.Mode4
+meVE.Stichera03.mode = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.mode
 meVE.Stichera03.melody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.name
 meVE.Stichera03.incipit = "As the Virgin experienced…"
 meVE.Stichera03.text = "As the Virgin experienced * her conception and childbirth, * both incomprehensible and ineffable, * she was amazed and she cried aloud with gladness and tears of joy, * “Shall I offer You my breast, * or extol You, the One feeds all the universe? * O my Son and my God, which appellation shall I use when I address You, * the Lord of all and unnameable?”"
 
-meVE.Stichera04.mode = miscellanea_en_US_goadedes.misc.Mode2
+meVE.Stichera04.mode = he.a.m2_en_US_goadedes.heAU.OteEkTouXylou.mode
 meVE.Stichera04.greekmelody = he.a.m2_en_US_goadedes.heAU.OteEkTouXylou.greekname
 meVE.Stichera04.melody = he.a.m2_en_US_goadedes.heAU.OteEkTouXylou.name
 meVE.Stichera04.incipit = "When you, who were…"
 meVE.Stichera04.text = "When you, who were foreknown by divine * providence, went outside the city into the countryside, * wisely you renounced all pleasures and delights of the world. * When you heard the delightful sound of Psalms and divine hymns, * you became illumined with the light of knowledge of God. * Martyr, you conceived fear and brought forth * the divine Spirit of salvation * for your faithful servants who had gone with you."
 
-meVE.Stichera05.mode = miscellanea_en_US_goadedes.misc.Mode2
+meVE.Stichera05.mode = he.a.m2_en_US_goadedes.heAU.OteEkTouXylou.mode
 meVE.Stichera05.melody = he.a.m2_en_US_goadedes.heAU.OteEkTouXylou.name
 meVE.Stichera05.incipit = "Martyr, you became…"
 meVE.Stichera05.text = "Martyr, you became the bride of Christ. * You enthusiastically offered your loyal servants to Him * as a living dowry that you brought with you, O Saint. * Imitating your steadfastness, Eugenia, they clearly * glowed with the illumination of divine grace and faith. * Practicing all manner of virtue, * truly they became godly-minded * Martyrs who proclaimed the truth of God to all."
 
-meVE.Stichera06.mode = miscellanea_en_US_goadedes.misc.Mode2
+meVE.Stichera06.mode = he.a.m2_en_US_goadedes.heAU.OteEkTouXylou.mode
 meVE.Stichera06.melody = he.a.m2_en_US_goadedes.heAU.OteEkTouXylou.name
 meVE.Stichera06.incipit = "You were clearly…"
 meVE.Stichera06.text = "You were clearly glowing with the grace * of the Holy Spirit, Eugenia. By words of wisdom you caught * in your net many young women and you brought them to Christ, * and you showed them the higher way that leads to perfection, * convincing them to be adorned with blood of martyrdom. * Now you celebrate all together, * for you found the One whom you longed for, * O all-lauded Martyr, and the true delight."
@@ -81,14 +81,14 @@ meVE.AposGlory.melody = ""
 meVE.AposGlory.incipit = me.m12.d06_en_US_goadedes.meVE.SticBoth.incipit
 meVE.AposGlory.text = me.m12.d06_en_US_goadedes.meVE.SticBoth.text
 
-meVE.Apolytikion1.mode = miscellanea_en_US_goadedes.misc.Mode4
+meVE.Apolytikion1.mode = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.mode
 meVE.Apolytikion1.greekmelody = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.greekname
 meVE.Apolytikion1.melody = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.name
 meVE.Apolytikion1.incipit = "…"
 meVE.Apolytikion1.text = ""
 
 meVE.Apolytikion2ger.poet = poets_en_US_goadedes.po.Gerasimou
-meVE.Apolytikion2ger.mode = miscellanea_en_US_goadedes.misc.Mode3
+meVE.Apolytikion2ger.mode = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.mode
 meVE.Apolytikion2ger.greekmelody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.greekname
 meVE.Apolytikion2ger.melody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.name
 meVE.Apolytikion2ger.incipit = "…"
@@ -99,98 +99,98 @@ meCO.C1.acrostic.notice1 = ""
 meCO.C1.title = titles_en_US_goadedes.ti.CanonForefeast
 meCO.C1.verse = prayers_en_US_goadedes.pr.verse_God.text
 
-meCO.Ode1C1H.ode = miscellanea_en_US_goadedes.misc.Ode1
-meCO.Ode1C1H.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode1C1H.ode = he.h.m6_en_US_goadedes.heHE.KymatiThalassis.ode
+meCO.Ode1C1H.mode = he.h.m6_en_US_goadedes.heHE.KymatiThalassis.mode
 meCO.Ode1C1H.melody = he.h.m6_en_US_goadedes.heHE.KymatiThalassis.name
 meCO.Ode1C1H.incipit = "…"
 meCO.Ode1C1H.text = ""
 
-meCO.Ode1C11.ode = miscellanea_en_US_goadedes.misc.Ode1
-meCO.Ode1C11.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode1C11.ode = he.h.m6_en_US_goadedes.heHE.KymatiThalassis.ode
+meCO.Ode1C11.mode = he.h.m6_en_US_goadedes.heHE.KymatiThalassis.mode
 meCO.Ode1C11.melody = he.h.m6_en_US_goadedes.heHE.KymatiThalassis.name
 meCO.Ode1C11.incipit = "…"
 meCO.Ode1C11.text = ""
 
-meCO.Ode1C12.ode = miscellanea_en_US_goadedes.misc.Ode1
-meCO.Ode1C12.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode1C12.ode = he.h.m6_en_US_goadedes.heHE.KymatiThalassis.ode
+meCO.Ode1C12.mode = he.h.m6_en_US_goadedes.heHE.KymatiThalassis.mode
 meCO.Ode1C12.melody = he.h.m6_en_US_goadedes.heHE.KymatiThalassis.name
 meCO.Ode1C12.incipit = "…"
 meCO.Ode1C12.text = ""
 
-meCO.Ode1C13.ode = miscellanea_en_US_goadedes.misc.Ode1
-meCO.Ode1C13.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode1C13.ode = he.h.m6_en_US_goadedes.heHE.KymatiThalassis.ode
+meCO.Ode1C13.mode = he.h.m6_en_US_goadedes.heHE.KymatiThalassis.mode
 meCO.Ode1C13.melody = he.h.m6_en_US_goadedes.heHE.KymatiThalassis.name
 meCO.Ode1C13.incipit = "…"
 meCO.Ode1C13.text = ""
 
-meCO.Ode3C1H.ode = miscellanea_en_US_goadedes.misc.Ode3
-meCO.Ode3C1H.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode3C1H.ode = he.h.m6_en_US_goadedes.heHE.SeTonEpiYdaton.ode
+meCO.Ode3C1H.mode = he.h.m6_en_US_goadedes.heHE.SeTonEpiYdaton.mode
 meCO.Ode3C1H.melody = he.h.m6_en_US_goadedes.heHE.SeTonEpiYdaton.name
 meCO.Ode3C1H.incipit = "…"
 meCO.Ode3C1H.text = ""
 
-meCO.Ode3C11.ode = miscellanea_en_US_goadedes.misc.Ode3
-meCO.Ode3C11.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode3C11.ode = he.h.m6_en_US_goadedes.heHE.SeTonEpiYdaton.ode
+meCO.Ode3C11.mode = he.h.m6_en_US_goadedes.heHE.SeTonEpiYdaton.mode
 meCO.Ode3C11.melody = he.h.m6_en_US_goadedes.heHE.SeTonEpiYdaton.name
 meCO.Ode3C11.incipit = "…"
 meCO.Ode3C11.text = ""
 
-meCO.Ode3C12.ode = miscellanea_en_US_goadedes.misc.Ode3
-meCO.Ode3C12.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode3C12.ode = he.h.m6_en_US_goadedes.heHE.SeTonEpiYdaton.ode
+meCO.Ode3C12.mode = he.h.m6_en_US_goadedes.heHE.SeTonEpiYdaton.mode
 meCO.Ode3C12.melody = he.h.m6_en_US_goadedes.heHE.SeTonEpiYdaton.name
 meCO.Ode3C12.incipit = "…"
 meCO.Ode3C12.text = ""
 
-meCO.Ode3C13.ode = miscellanea_en_US_goadedes.misc.Ode3
-meCO.Ode3C13.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode3C13.ode = he.h.m6_en_US_goadedes.heHE.SeTonEpiYdaton.ode
+meCO.Ode3C13.mode = he.h.m6_en_US_goadedes.heHE.SeTonEpiYdaton.mode
 meCO.Ode3C13.melody = he.h.m6_en_US_goadedes.heHE.SeTonEpiYdaton.name
 meCO.Ode3C13.incipit = "…"
 meCO.Ode3C13.text = ""
 
-meCO.Ode4C1H.ode = miscellanea_en_US_goadedes.misc.Ode4
-meCO.Ode4C1H.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode4C1H.ode = he.h.m2_en_US_goadedes.heHE.TinEkParthenou.ode
+meCO.Ode4C1H.mode = he.h.m2_en_US_goadedes.heHE.TinEkParthenou.mode
 meCO.Ode4C1H.melody = he.h.m2_en_US_goadedes.heHE.TinEkParthenou.name
 meCO.Ode4C1H.incipit = "…"
 meCO.Ode4C1H.text = ""
 
-meCO.Ode4C11.ode = miscellanea_en_US_goadedes.misc.Ode4
-meCO.Ode4C11.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode4C11.ode = he.h.m2_en_US_goadedes.heHE.TinEkParthenou.ode
+meCO.Ode4C11.mode = he.h.m2_en_US_goadedes.heHE.TinEkParthenou.mode
 meCO.Ode4C11.melody = he.h.m2_en_US_goadedes.heHE.TinEkParthenou.name
 meCO.Ode4C11.incipit = "…"
 meCO.Ode4C11.text = ""
 
-meCO.Ode4C12.ode = miscellanea_en_US_goadedes.misc.Ode4
-meCO.Ode4C12.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode4C12.ode = he.h.m2_en_US_goadedes.heHE.TinEkParthenou.ode
+meCO.Ode4C12.mode = he.h.m2_en_US_goadedes.heHE.TinEkParthenou.mode
 meCO.Ode4C12.melody = he.h.m2_en_US_goadedes.heHE.TinEkParthenou.name
 meCO.Ode4C12.incipit = "…"
 meCO.Ode4C12.text = ""
 
-meCO.Ode4C13.ode = miscellanea_en_US_goadedes.misc.Ode4
-meCO.Ode4C13.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode4C13.ode = he.h.m2_en_US_goadedes.heHE.TinEkParthenou.ode
+meCO.Ode4C13.mode = he.h.m2_en_US_goadedes.heHE.TinEkParthenou.mode
 meCO.Ode4C13.melody = he.h.m2_en_US_goadedes.heHE.TinEkParthenou.name
 meCO.Ode4C13.incipit = "…"
 meCO.Ode4C13.text = ""
 
-meCO.Ode5C1H.ode = miscellanea_en_US_goadedes.misc.Ode5
-meCO.Ode5C1H.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode5C1H.ode = he.h.m6_en_US_goadedes.heHE.ProsSeOrthrizo.ode
+meCO.Ode5C1H.mode = he.h.m6_en_US_goadedes.heHE.ProsSeOrthrizo.mode
 meCO.Ode5C1H.melody = he.h.m6_en_US_goadedes.heHE.ProsSeOrthrizo.name
 meCO.Ode5C1H.incipit = "…"
 meCO.Ode5C1H.text = ""
 
-meCO.Ode5C11.ode = miscellanea_en_US_goadedes.misc.Ode5
-meCO.Ode5C11.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode5C11.ode = he.h.m6_en_US_goadedes.heHE.ProsSeOrthrizo.ode
+meCO.Ode5C11.mode = he.h.m6_en_US_goadedes.heHE.ProsSeOrthrizo.mode
 meCO.Ode5C11.melody = he.h.m6_en_US_goadedes.heHE.ProsSeOrthrizo.name
 meCO.Ode5C11.incipit = "…"
 meCO.Ode5C11.text = ""
 
-meCO.Ode5C12.ode = miscellanea_en_US_goadedes.misc.Ode5
-meCO.Ode5C12.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode5C12.ode = he.h.m6_en_US_goadedes.heHE.ProsSeOrthrizo.ode
+meCO.Ode5C12.mode = he.h.m6_en_US_goadedes.heHE.ProsSeOrthrizo.mode
 meCO.Ode5C12.melody = he.h.m6_en_US_goadedes.heHE.ProsSeOrthrizo.name
 meCO.Ode5C12.incipit = "…"
 meCO.Ode5C12.text = ""
 
-meCO.Ode5C13.ode = miscellanea_en_US_goadedes.misc.Ode5
-meCO.Ode5C13.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode5C13.ode = he.h.m6_en_US_goadedes.heHE.ProsSeOrthrizo.ode
+meCO.Ode5C13.mode = he.h.m6_en_US_goadedes.heHE.ProsSeOrthrizo.mode
 meCO.Ode5C13.melody = he.h.m6_en_US_goadedes.heHE.ProsSeOrthrizo.name
 meCO.Ode5C13.incipit = "…"
 meCO.Ode5C13.text = ""
@@ -201,20 +201,20 @@ meCO.Ode6C1H.melody = he.h.m6_en_US_goadedes.heHE.AvyssosEschati.melody
 meCO.Ode6C1H.incipit = he.h.m6_en_US_goadedes.heHE.AvyssosEschati.incipit
 meCO.Ode6C1H.text = he.h.m6_en_US_goadedes.heHE.AvyssosEschati.text
 
-meCO.Ode6C11.ode = miscellanea_en_US_goadedes.misc.Ode6
-meCO.Ode6C11.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode6C11.ode = he.h.m6_en_US_goadedes.heHE.AvyssosEschati.ode
+meCO.Ode6C11.mode = he.h.m6_en_US_goadedes.heHE.AvyssosEschati.mode
 meCO.Ode6C11.melody = he.h.m6_en_US_goadedes.heHE.AvyssosEschati.name
 meCO.Ode6C11.incipit = "…"
 meCO.Ode6C11.text = ""
 
-meCO.Ode6C12.ode = miscellanea_en_US_goadedes.misc.Ode6
-meCO.Ode6C12.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode6C12.ode = he.h.m6_en_US_goadedes.heHE.AvyssosEschati.ode
+meCO.Ode6C12.mode = he.h.m6_en_US_goadedes.heHE.AvyssosEschati.mode
 meCO.Ode6C12.melody = he.h.m6_en_US_goadedes.heHE.AvyssosEschati.name
 meCO.Ode6C12.incipit = "…"
 meCO.Ode6C12.text = ""
 
-meCO.Ode6C13.ode = miscellanea_en_US_goadedes.misc.Ode6
-meCO.Ode6C13.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode6C13.ode = he.h.m6_en_US_goadedes.heHE.AvyssosEschati.ode
+meCO.Ode6C13.mode = he.h.m6_en_US_goadedes.heHE.AvyssosEschati.mode
 meCO.Ode6C13.melody = he.h.m6_en_US_goadedes.heHE.AvyssosEschati.name
 meCO.Ode6C13.incipit = "…"
 meCO.Ode6C13.text = ""
@@ -225,20 +225,20 @@ meCO.Ode7C1H.melody = he.h.m6_en_US_goadedes.heHE.OiPaidesEnVavyloni.melody
 meCO.Ode7C1H.incipit = he.h.m6_en_US_goadedes.heHE.OiPaidesEnVavyloni.incipit
 meCO.Ode7C1H.text = he.h.m6_en_US_goadedes.heHE.OiPaidesEnVavyloni.text
 
-meCO.Ode7C11.ode = miscellanea_en_US_goadedes.misc.Ode7
-meCO.Ode7C11.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode7C11.ode = he.h.m6_en_US_goadedes.heHE.OiPaidesEnVavyloni.ode
+meCO.Ode7C11.mode = he.h.m6_en_US_goadedes.heHE.OiPaidesEnVavyloni.mode
 meCO.Ode7C11.melody = he.h.m6_en_US_goadedes.heHE.OiPaidesEnVavyloni.name
 meCO.Ode7C11.incipit = "…"
 meCO.Ode7C11.text = ""
 
-meCO.Ode7C12.ode = miscellanea_en_US_goadedes.misc.Ode7
-meCO.Ode7C12.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode7C12.ode = he.h.m6_en_US_goadedes.heHE.OiPaidesEnVavyloni.ode
+meCO.Ode7C12.mode = he.h.m6_en_US_goadedes.heHE.OiPaidesEnVavyloni.mode
 meCO.Ode7C12.melody = he.h.m6_en_US_goadedes.heHE.OiPaidesEnVavyloni.name
 meCO.Ode7C12.incipit = "…"
 meCO.Ode7C12.text = ""
 
-meCO.Ode7C13.ode = miscellanea_en_US_goadedes.misc.Ode7
-meCO.Ode7C13.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode7C13.ode = he.h.m6_en_US_goadedes.heHE.OiPaidesEnVavyloni.ode
+meCO.Ode7C13.mode = he.h.m6_en_US_goadedes.heHE.OiPaidesEnVavyloni.mode
 meCO.Ode7C13.melody = he.h.m6_en_US_goadedes.heHE.OiPaidesEnVavyloni.name
 meCO.Ode7C13.incipit = "…"
 meCO.Ode7C13.text = ""
@@ -249,20 +249,20 @@ meCO.Ode8C1H.melody = he.h.m6_en_US_goadedes.heHE.NomonPatroon.melody
 meCO.Ode8C1H.incipit = he.h.m6_en_US_goadedes.heHE.NomonPatroon.incipit
 meCO.Ode8C1H.text = he.h.m6_en_US_goadedes.heHE.NomonPatroon.text
 
-meCO.Ode8C11.ode = miscellanea_en_US_goadedes.misc.Ode8
-meCO.Ode8C11.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode8C11.ode = he.h.m6_en_US_goadedes.heHE.NomonPatroon.ode
+meCO.Ode8C11.mode = he.h.m6_en_US_goadedes.heHE.NomonPatroon.mode
 meCO.Ode8C11.melody = he.h.m6_en_US_goadedes.heHE.NomonPatroon.name
 meCO.Ode8C11.incipit = "…"
 meCO.Ode8C11.text = ""
 
-meCO.Ode8C12.ode = miscellanea_en_US_goadedes.misc.Ode8
-meCO.Ode8C12.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode8C12.ode = he.h.m6_en_US_goadedes.heHE.NomonPatroon.ode
+meCO.Ode8C12.mode = he.h.m6_en_US_goadedes.heHE.NomonPatroon.mode
 meCO.Ode8C12.melody = he.h.m6_en_US_goadedes.heHE.NomonPatroon.name
 meCO.Ode8C12.incipit = "…"
 meCO.Ode8C12.text = ""
 
-meCO.Ode8C13.ode = miscellanea_en_US_goadedes.misc.Ode8
-meCO.Ode8C13.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode8C13.ode = he.h.m6_en_US_goadedes.heHE.NomonPatroon.ode
+meCO.Ode8C13.mode = he.h.m6_en_US_goadedes.heHE.NomonPatroon.mode
 meCO.Ode8C13.melody = he.h.m6_en_US_goadedes.heHE.NomonPatroon.name
 meCO.Ode8C13.incipit = "…"
 meCO.Ode8C13.text = ""
@@ -273,31 +273,31 @@ meCO.Ode9C1H.melody = he.h.m2_en_US_goadedes.heHE.AporeiPasaGlossa.melody
 meCO.Ode9C1H.incipit = he.h.m2_en_US_goadedes.heHE.AporeiPasaGlossa.incipit
 meCO.Ode9C1H.text = he.h.m2_en_US_goadedes.heHE.AporeiPasaGlossa.text
 
-meCO.Ode9C11.ode = miscellanea_en_US_goadedes.misc.Ode9
-meCO.Ode9C11.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode9C11.ode = he.h.m2_en_US_goadedes.heHE.AporeiPasaGlossa.ode
+meCO.Ode9C11.mode = he.h.m2_en_US_goadedes.heHE.AporeiPasaGlossa.mode
 meCO.Ode9C11.melody = he.h.m2_en_US_goadedes.heHE.AporeiPasaGlossa.name
 meCO.Ode9C11.incipit = "…"
 meCO.Ode9C11.text = ""
 
-meCO.Ode9C12.ode = miscellanea_en_US_goadedes.misc.Ode9
-meCO.Ode9C12.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode9C12.ode = he.h.m2_en_US_goadedes.heHE.AporeiPasaGlossa.ode
+meCO.Ode9C12.mode = he.h.m2_en_US_goadedes.heHE.AporeiPasaGlossa.mode
 meCO.Ode9C12.melody = he.h.m2_en_US_goadedes.heHE.AporeiPasaGlossa.name
 meCO.Ode9C12.incipit = "…"
 meCO.Ode9C12.text = ""
 
-meCO.Ode9C13.ode = miscellanea_en_US_goadedes.misc.Ode9
-meCO.Ode9C13.mode = miscellanea_en_US_goadedes.misc.Mode6
+meCO.Ode9C13.ode = he.h.m2_en_US_goadedes.heHE.AporeiPasaGlossa.ode
+meCO.Ode9C13.mode = he.h.m2_en_US_goadedes.heHE.AporeiPasaGlossa.mode
 meCO.Ode9C13.melody = he.h.m2_en_US_goadedes.heHE.AporeiPasaGlossa.name
 meCO.Ode9C13.incipit = "…"
 meCO.Ode9C13.text = ""
 
-meMA.Kathisma11.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Kathisma11.mode = he.a.m6_en_US_goadedes.heAU.AngelikaiDynameis.mode
 meMA.Kathisma11.greekmelody = he.a.m6_en_US_goadedes.heAU.AngelikaiDynameis.greekname
 meMA.Kathisma11.melody = he.a.m6_en_US_goadedes.heAU.AngelikaiDynameis.name
 meMA.Kathisma11.incipit = "…"
 meMA.Kathisma11.text = ""
 
-meMA.Kathisma21.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Kathisma21.mode = he.a.m8_en_US_goadedes.heAU.AvlonPoimenikon.mode
 meMA.Kathisma21.greekmelody = he.a.m8_en_US_goadedes.heAU.AvlonPoimenikon.greekname
 meMA.Kathisma21.melody = he.a.m8_en_US_goadedes.heAU.AvlonPoimenikon.name
 meMA.Kathisma21.incipit = he.a.m8_en_US_goadedes.heAU.AvlonPoimenikon.incipit
@@ -322,401 +322,401 @@ meMA.C3.poet = poets_en_US_goadedes.po.Theofanous
 meMA.C3.title = titles_en_US_goadedes.ti.CanonSaintW
 meMA.C3.verse = prayers_en_US_goadedes.pr.verse_SaintW.text
 
-meMA.Ode1C1H.ode = miscellanea_en_US_goadedes.misc.Ode1
-meMA.Ode1C1H.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode1C1H.ode = he.h.m6_en_US_goadedes.heHE.KymatiThalassis.ode
+meMA.Ode1C1H.mode = he.h.m6_en_US_goadedes.heHE.KymatiThalassis.mode
 meMA.Ode1C1H.greekmelody = he.h.m6_en_US_goadedes.heHE.KymatiThalassis.greekname
 meMA.Ode1C1H.melody = he.h.m6_en_US_goadedes.heHE.KymatiThalassis.name
 meMA.Ode1C1H.incipit = "…"
 meMA.Ode1C1H.text = ""
 
-meMA.Ode1C11.ode = miscellanea_en_US_goadedes.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode1C11.ode = he.h.m6_en_US_goadedes.heHE.KymatiThalassis.ode
+meMA.Ode1C11.mode = he.h.m6_en_US_goadedes.heHE.KymatiThalassis.mode
 meMA.Ode1C11.greekmelody = he.h.m6_en_US_goadedes.heHE.KymatiThalassis.greekname
 meMA.Ode1C11.melody = he.h.m6_en_US_goadedes.heHE.KymatiThalassis.name
 meMA.Ode1C11.incipit = "…"
 meMA.Ode1C11.text = ""
 
-meMA.Ode1C12.ode = miscellanea_en_US_goadedes.misc.Ode1
-meMA.Ode1C12.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode1C12.ode = he.h.m6_en_US_goadedes.heHE.KymatiThalassis.ode
+meMA.Ode1C12.mode = he.h.m6_en_US_goadedes.heHE.KymatiThalassis.mode
 meMA.Ode1C12.melody = he.h.m6_en_US_goadedes.heHE.KymatiThalassis.name
 meMA.Ode1C12.incipit = "…"
 meMA.Ode1C12.text = ""
 
-meMA.Ode1C13.ode = miscellanea_en_US_goadedes.misc.Ode1
-meMA.Ode1C13.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode1C13.ode = he.h.m6_en_US_goadedes.heHE.KymatiThalassis.ode
+meMA.Ode1C13.mode = he.h.m6_en_US_goadedes.heHE.KymatiThalassis.mode
 meMA.Ode1C13.melody = he.h.m6_en_US_goadedes.heHE.KymatiThalassis.name
 meMA.Ode1C13.incipit = "…"
 meMA.Ode1C13.text = ""
 
-meMA.Ode1C21.ode = miscellanea_en_US_goadedes.misc.Ode1
-meMA.Ode1C21.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode1C21.ode = he.h.m2_en_US_goadedes.heHE.EnVythoKatestrose.ode
+meMA.Ode1C21.mode = he.h.m2_en_US_goadedes.heHE.EnVythoKatestrose.mode
 meMA.Ode1C21.greekmelody = he.h.m2_en_US_goadedes.heHE.EnVythoKatestrose.greekname
 meMA.Ode1C21.melody = he.h.m2_en_US_goadedes.heHE.EnVythoKatestrose.name
 meMA.Ode1C21.incipit = "…"
 meMA.Ode1C21.text = ""
 
-meMA.Ode1C22.ode = miscellanea_en_US_goadedes.misc.Ode1
-meMA.Ode1C22.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode1C22.ode = he.h.m2_en_US_goadedes.heHE.EnVythoKatestrose.ode
+meMA.Ode1C22.mode = he.h.m2_en_US_goadedes.heHE.EnVythoKatestrose.mode
 meMA.Ode1C22.melody = he.h.m2_en_US_goadedes.heHE.EnVythoKatestrose.name
 meMA.Ode1C22.incipit = "…"
 meMA.Ode1C22.text = ""
 
-meMA.Ode1C23.ode = miscellanea_en_US_goadedes.misc.Ode1
-meMA.Ode1C23.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode1C23.ode = he.h.m2_en_US_goadedes.heHE.EnVythoKatestrose.ode
+meMA.Ode1C23.mode = he.h.m2_en_US_goadedes.heHE.EnVythoKatestrose.mode
 meMA.Ode1C23.melody = he.h.m2_en_US_goadedes.heHE.EnVythoKatestrose.name
 meMA.Ode1C23.incipit = "…"
 meMA.Ode1C23.text = ""
 
-meMA.Ode1C31.ode = miscellanea_en_US_goadedes.misc.Ode1
-meMA.Ode1C31.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode1C31.ode = he.h.m2_en_US_goadedes.heHE.EnVythoKatestrose.ode
+meMA.Ode1C31.mode = he.h.m2_en_US_goadedes.heHE.EnVythoKatestrose.mode
 meMA.Ode1C31.greekmelody = he.h.m2_en_US_goadedes.heHE.EnVythoKatestrose.greekname
 meMA.Ode1C31.melody = he.h.m2_en_US_goadedes.heHE.EnVythoKatestrose.name
 meMA.Ode1C31.incipit = "…"
 meMA.Ode1C31.text = ""
 
-meMA.Ode1C32.ode = miscellanea_en_US_goadedes.misc.Ode1
-meMA.Ode1C32.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode1C32.ode = he.h.m2_en_US_goadedes.heHE.EnVythoKatestrose.ode
+meMA.Ode1C32.mode = he.h.m2_en_US_goadedes.heHE.EnVythoKatestrose.mode
 meMA.Ode1C32.melody = he.h.m2_en_US_goadedes.heHE.EnVythoKatestrose.name
 meMA.Ode1C32.incipit = "…"
 meMA.Ode1C32.text = ""
 
-meMA.Ode1C33.ode = miscellanea_en_US_goadedes.misc.Ode1
-meMA.Ode1C33.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode1C33.ode = he.h.m2_en_US_goadedes.heHE.EnVythoKatestrose.ode
+meMA.Ode1C33.mode = he.h.m2_en_US_goadedes.heHE.EnVythoKatestrose.mode
 meMA.Ode1C33.melody = he.h.m2_en_US_goadedes.heHE.EnVythoKatestrose.name
 meMA.Ode1C33.incipit = "…"
 meMA.Ode1C33.text = ""
 
-meMA.Ode1C34.ode = miscellanea_en_US_goadedes.misc.Ode1
-meMA.Ode1C34.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode1C34.ode = he.h.m2_en_US_goadedes.heHE.EnVythoKatestrose.ode
+meMA.Ode1C34.mode = he.h.m2_en_US_goadedes.heHE.EnVythoKatestrose.mode
 meMA.Ode1C34.melody = he.h.m2_en_US_goadedes.heHE.EnVythoKatestrose.name
 meMA.Ode1C34.incipit = "…"
 meMA.Ode1C34.text = ""
 
-meMA.Ode1C3T.ode = miscellanea_en_US_goadedes.misc.Ode1
-meMA.Ode1C3T.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode1C3T.ode = he.h.m2_en_US_goadedes.heHE.EnVythoKatestrose.ode
+meMA.Ode1C3T.mode = he.h.m2_en_US_goadedes.heHE.EnVythoKatestrose.mode
 meMA.Ode1C3T.melody = he.h.m2_en_US_goadedes.heHE.EnVythoKatestrose.name
 meMA.Ode1C3T.incipit = "…"
 meMA.Ode1C3T.text = ""
 
-meMA.Ode3C1H.ode = miscellanea_en_US_goadedes.misc.Ode3
-meMA.Ode3C1H.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode3C1H.ode = he.h.m6_en_US_goadedes.heHE.SeTonEpiYdaton.ode
+meMA.Ode3C1H.mode = he.h.m6_en_US_goadedes.heHE.SeTonEpiYdaton.mode
 meMA.Ode3C1H.greekmelody = he.h.m6_en_US_goadedes.heHE.SeTonEpiYdaton.greekname
 meMA.Ode3C1H.melody = he.h.m6_en_US_goadedes.heHE.SeTonEpiYdaton.name
 meMA.Ode3C1H.incipit = "…"
 meMA.Ode3C1H.text = ""
 
-meMA.Ode3C11.ode = miscellanea_en_US_goadedes.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode3C11.ode = he.h.m6_en_US_goadedes.heHE.SeTonEpiYdaton.ode
+meMA.Ode3C11.mode = he.h.m6_en_US_goadedes.heHE.SeTonEpiYdaton.mode
 meMA.Ode3C11.greekmelody = he.h.m6_en_US_goadedes.heHE.SeTonEpiYdaton.greekname
 meMA.Ode3C11.melody = he.h.m6_en_US_goadedes.heHE.SeTonEpiYdaton.name
 meMA.Ode3C11.incipit = "…"
 meMA.Ode3C11.text = ""
 
-meMA.Ode3C12.ode = miscellanea_en_US_goadedes.misc.Ode3
-meMA.Ode3C12.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode3C12.ode = he.h.m6_en_US_goadedes.heHE.SeTonEpiYdaton.ode
+meMA.Ode3C12.mode = he.h.m6_en_US_goadedes.heHE.SeTonEpiYdaton.mode
 meMA.Ode3C12.melody = he.h.m6_en_US_goadedes.heHE.SeTonEpiYdaton.name
 meMA.Ode3C12.incipit = "…"
 meMA.Ode3C12.text = ""
 
-meMA.Ode3C13.ode = miscellanea_en_US_goadedes.misc.Ode3
-meMA.Ode3C13.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode3C13.ode = he.h.m6_en_US_goadedes.heHE.SeTonEpiYdaton.ode
+meMA.Ode3C13.mode = he.h.m6_en_US_goadedes.heHE.SeTonEpiYdaton.mode
 meMA.Ode3C13.melody = he.h.m6_en_US_goadedes.heHE.SeTonEpiYdaton.name
 meMA.Ode3C13.incipit = "…"
 meMA.Ode3C13.text = ""
 
-meMA.Ode3C21.ode = miscellanea_en_US_goadedes.misc.Ode3
-meMA.Ode3C21.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode3C21.ode = he.h.m2_en_US_goadedes.heHE.ExinthisenIErimos.ode
+meMA.Ode3C21.mode = he.h.m2_en_US_goadedes.heHE.ExinthisenIErimos.mode
 meMA.Ode3C21.greekmelody = he.h.m2_en_US_goadedes.heHE.ExinthisenIErimos.greekname
 meMA.Ode3C21.melody = he.h.m2_en_US_goadedes.heHE.ExinthisenIErimos.name
 meMA.Ode3C21.incipit = "…"
 meMA.Ode3C21.text = ""
 
-meMA.Ode3C22.ode = miscellanea_en_US_goadedes.misc.Ode3
-meMA.Ode3C22.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode3C22.ode = he.h.m2_en_US_goadedes.heHE.ExinthisenIErimos.ode
+meMA.Ode3C22.mode = he.h.m2_en_US_goadedes.heHE.ExinthisenIErimos.mode
 meMA.Ode3C22.melody = he.h.m2_en_US_goadedes.heHE.ExinthisenIErimos.name
 meMA.Ode3C22.incipit = "…"
 meMA.Ode3C22.text = ""
 
-meMA.Ode3C23.ode = miscellanea_en_US_goadedes.misc.Ode3
-meMA.Ode3C23.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode3C23.ode = he.h.m2_en_US_goadedes.heHE.ExinthisenIErimos.ode
+meMA.Ode3C23.mode = he.h.m2_en_US_goadedes.heHE.ExinthisenIErimos.mode
 meMA.Ode3C23.melody = he.h.m2_en_US_goadedes.heHE.ExinthisenIErimos.name
 meMA.Ode3C23.incipit = "…"
 meMA.Ode3C23.text = ""
 
-meMA.Ode3C31.ode = miscellanea_en_US_goadedes.misc.Ode3
-meMA.Ode3C31.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode3C31.ode = he.h.m2_en_US_goadedes.heHE.EnPetraMeTisPisteos.ode
+meMA.Ode3C31.mode = he.h.m2_en_US_goadedes.heHE.EnPetraMeTisPisteos.mode
 meMA.Ode3C31.greekmelody = he.h.m2_en_US_goadedes.heHE.EnPetraMeTisPisteos.greekname
 meMA.Ode3C31.melody = he.h.m2_en_US_goadedes.heHE.EnPetraMeTisPisteos.name
 meMA.Ode3C31.incipit = "…"
 meMA.Ode3C31.text = ""
 
-meMA.Ode3C32.ode = miscellanea_en_US_goadedes.misc.Ode3
-meMA.Ode3C32.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode3C32.ode = he.h.m2_en_US_goadedes.heHE.EnPetraMeTisPisteos.ode
+meMA.Ode3C32.mode = he.h.m2_en_US_goadedes.heHE.EnPetraMeTisPisteos.mode
 meMA.Ode3C32.melody = he.h.m2_en_US_goadedes.heHE.EnPetraMeTisPisteos.name
 meMA.Ode3C32.incipit = "…"
 meMA.Ode3C32.text = ""
 
-meMA.Ode3C33.ode = miscellanea_en_US_goadedes.misc.Ode3
-meMA.Ode3C33.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode3C33.ode = he.h.m2_en_US_goadedes.heHE.EnPetraMeTisPisteos.ode
+meMA.Ode3C33.mode = he.h.m2_en_US_goadedes.heHE.EnPetraMeTisPisteos.mode
 meMA.Ode3C33.melody = he.h.m2_en_US_goadedes.heHE.EnPetraMeTisPisteos.name
 meMA.Ode3C33.incipit = "…"
 meMA.Ode3C33.text = ""
 
-meMA.Ode3C3T.ode = miscellanea_en_US_goadedes.misc.Ode3
-meMA.Ode3C3T.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode3C3T.ode = he.h.m2_en_US_goadedes.heHE.EnPetraMeTisPisteos.ode
+meMA.Ode3C3T.mode = he.h.m2_en_US_goadedes.heHE.EnPetraMeTisPisteos.mode
 meMA.Ode3C3T.melody = he.h.m2_en_US_goadedes.heHE.EnPetraMeTisPisteos.name
 meMA.Ode3C3T.incipit = "…"
 meMA.Ode3C3T.text = ""
 
-meMA.Ode3H.ode = miscellanea_en_US_goadedes.misc.Ode3
-meMA.Ode3H.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode3H.ode = he.h.m2_en_US_goadedes.heHE.EnPetraMeTisPisteos.ode
+meMA.Ode3H.mode = he.h.m2_en_US_goadedes.heHE.EnPetraMeTisPisteos.mode
 meMA.Ode3H.greekmelody = he.h.m2_en_US_goadedes.heHE.EnPetraMeTisPisteos.greekname
 meMA.Ode3H.melody = he.h.m2_en_US_goadedes.heHE.EnPetraMeTisPisteos.melody
 meMA.Ode3H.incipit = he.h.m2_en_US_goadedes.heHE.EnPetraMeTisPisteos.incipit
 meMA.Ode3H.text = he.h.m2_en_US_goadedes.heHE.EnPetraMeTisPisteos.text
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_goadedes.misc.Mode1
+meMA.Ode3Kathisma1.mode = he.a.m1_en_US_goadedes.heAU.TonTafonSouSotir.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m1_en_US_goadedes.heAU.TonTafonSouSotir.greekname
 meMA.Ode3Kathisma1.melody = he.a.m1_en_US_goadedes.heAU.TonTafonSouSotir.name
 meMA.Ode3Kathisma1.incipit = "…"
 meMA.Ode3Kathisma1.text = ""
 
-meMA.Ode3Kathisma2.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode3Kathisma2.mode = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.mode
 meMA.Ode3Kathisma2.greekmelody = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.greekname
 meMA.Ode3Kathisma2.melody = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.name
 meMA.Ode3Kathisma2.incipit = "…"
 meMA.Ode3Kathisma2.text = ""
 
-meMA.Ode3Kathisma3.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode3Kathisma3.mode = he.a.m8_en_US_goadedes.heAU.ToProstachthen.mode
 meMA.Ode3Kathisma3.greekmelody = he.a.m8_en_US_goadedes.heAU.ToProstachthen.greekname
 meMA.Ode3Kathisma3.melody = he.a.m8_en_US_goadedes.heAU.ToProstachthen.name
 meMA.Ode3Kathisma3.incipit = "…"
 meMA.Ode3Kathisma3.text = ""
 
-meMA.Ode4C1H.ode = miscellanea_en_US_goadedes.misc.Ode4
-meMA.Ode4C1H.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode4C1H.ode = he.h.m2_en_US_goadedes.heHE.TinEkParthenou.ode
+meMA.Ode4C1H.mode = he.h.m2_en_US_goadedes.heHE.TinEkParthenou.mode
 meMA.Ode4C1H.greekmelody = he.h.m2_en_US_goadedes.heHE.TinEkParthenou.greekname
 meMA.Ode4C1H.melody = he.h.m2_en_US_goadedes.heHE.TinEkParthenou.name
 meMA.Ode4C1H.incipit = "…"
 meMA.Ode4C1H.text = ""
 
-meMA.Ode4C11.ode = miscellanea_en_US_goadedes.misc.Ode4
-meMA.Ode4C11.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode4C11.ode = he.h.m2_en_US_goadedes.heHE.TinEkParthenou.ode
+meMA.Ode4C11.mode = he.h.m2_en_US_goadedes.heHE.TinEkParthenou.mode
 meMA.Ode4C11.greekmelody = he.h.m2_en_US_goadedes.heHE.TinEkParthenou.greekname
 meMA.Ode4C11.melody = he.h.m2_en_US_goadedes.heHE.TinEkParthenou.name
 meMA.Ode4C11.incipit = "…"
 meMA.Ode4C11.text = ""
 
-meMA.Ode4C12.ode = miscellanea_en_US_goadedes.misc.Ode4
-meMA.Ode4C12.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode4C12.ode = he.h.m2_en_US_goadedes.heHE.TinEkParthenou.ode
+meMA.Ode4C12.mode = he.h.m2_en_US_goadedes.heHE.TinEkParthenou.mode
 meMA.Ode4C12.melody = he.h.m2_en_US_goadedes.heHE.TinEkParthenou.name
 meMA.Ode4C12.incipit = "…"
 meMA.Ode4C12.text = ""
 
-meMA.Ode4C13.ode = miscellanea_en_US_goadedes.misc.Ode4
-meMA.Ode4C13.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode4C13.ode = he.h.m2_en_US_goadedes.heHE.TinEkParthenou.ode
+meMA.Ode4C13.mode = he.h.m2_en_US_goadedes.heHE.TinEkParthenou.mode
 meMA.Ode4C13.melody = he.h.m2_en_US_goadedes.heHE.TinEkParthenou.name
 meMA.Ode4C13.incipit = "…"
 meMA.Ode4C13.text = ""
 
-meMA.Ode4C21.ode = miscellanea_en_US_goadedes.misc.Ode4
-meMA.Ode4C21.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode4C21.ode = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.ode
+meMA.Ode4C21.mode = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.mode
 meMA.Ode4C21.greekmelody = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.greekname
 meMA.Ode4C21.melody = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.name
 meMA.Ode4C21.incipit = "…"
 meMA.Ode4C21.text = ""
 
-meMA.Ode4C22.ode = miscellanea_en_US_goadedes.misc.Ode4
-meMA.Ode4C22.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode4C22.ode = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.ode
+meMA.Ode4C22.mode = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.mode
 meMA.Ode4C22.melody = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.name
 meMA.Ode4C22.incipit = "…"
 meMA.Ode4C22.text = ""
 
-meMA.Ode4C23.ode = miscellanea_en_US_goadedes.misc.Ode4
-meMA.Ode4C23.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode4C23.ode = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.ode
+meMA.Ode4C23.mode = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.mode
 meMA.Ode4C23.melody = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.name
 meMA.Ode4C23.incipit = "…"
 meMA.Ode4C23.text = ""
 
-meMA.Ode4C24.ode = miscellanea_en_US_goadedes.misc.Ode4
-meMA.Ode4C24.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode4C24.ode = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.ode
+meMA.Ode4C24.mode = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.mode
 meMA.Ode4C24.melody = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.name
 meMA.Ode4C24.incipit = "…"
 meMA.Ode4C24.text = ""
 
-meMA.Ode4C31.ode = miscellanea_en_US_goadedes.misc.Ode4
-meMA.Ode4C31.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode4C31.ode = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.ode
+meMA.Ode4C31.mode = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.mode
 meMA.Ode4C31.greekmelody = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.greekname
 meMA.Ode4C31.melody = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.name
 meMA.Ode4C31.incipit = "…"
 meMA.Ode4C31.text = ""
 
-meMA.Ode4C32.ode = miscellanea_en_US_goadedes.misc.Ode4
-meMA.Ode4C32.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode4C32.ode = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.ode
+meMA.Ode4C32.mode = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.mode
 meMA.Ode4C32.melody = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.name
 meMA.Ode4C32.incipit = "…"
 meMA.Ode4C32.text = ""
 
-meMA.Ode4C33.ode = miscellanea_en_US_goadedes.misc.Ode4
-meMA.Ode4C33.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode4C33.ode = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.ode
+meMA.Ode4C33.mode = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.mode
 meMA.Ode4C33.melody = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.name
 meMA.Ode4C33.incipit = "…"
 meMA.Ode4C33.text = ""
 
-meMA.Ode4C34.ode = miscellanea_en_US_goadedes.misc.Ode4
-meMA.Ode4C34.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode4C34.ode = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.ode
+meMA.Ode4C34.mode = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.mode
 meMA.Ode4C34.melody = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.name
 meMA.Ode4C34.incipit = "…"
 meMA.Ode4C34.text = ""
 
-meMA.Ode4C3T.ode = miscellanea_en_US_goadedes.misc.Ode4
-meMA.Ode4C3T.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode4C3T.ode = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.ode
+meMA.Ode4C3T.mode = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.mode
 meMA.Ode4C3T.melody = he.h.m2_en_US_goadedes.heHE.ElilythasEkParthenou.name
 meMA.Ode4C3T.incipit = "…"
 meMA.Ode4C3T.text = ""
 
-meMA.Ode5C1H.ode = miscellanea_en_US_goadedes.misc.Ode5
-meMA.Ode5C1H.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode5C1H.ode = he.h.m6_en_US_goadedes.heHE.TheofaneiasSouChriste.ode
+meMA.Ode5C1H.mode = he.h.m6_en_US_goadedes.heHE.TheofaneiasSouChriste.mode
 meMA.Ode5C1H.greekmelody = he.h.m6_en_US_goadedes.heHE.TheofaneiasSouChriste.greekname
 meMA.Ode5C1H.melody = he.h.m6_en_US_goadedes.heHE.TheofaneiasSouChriste.name
 meMA.Ode5C1H.incipit = "…"
 meMA.Ode5C1H.text = ""
 
-meMA.Ode5C11.ode = miscellanea_en_US_goadedes.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode5C11.ode = he.h.m6_en_US_goadedes.heHE.TheofaneiasSouChriste.ode
+meMA.Ode5C11.mode = he.h.m6_en_US_goadedes.heHE.TheofaneiasSouChriste.mode
 meMA.Ode5C11.greekmelody = he.h.m6_en_US_goadedes.heHE.TheofaneiasSouChriste.greekname
 meMA.Ode5C11.melody = he.h.m6_en_US_goadedes.heHE.TheofaneiasSouChriste.name
 meMA.Ode5C11.incipit = "…"
 meMA.Ode5C11.text = ""
 
-meMA.Ode5C12.ode = miscellanea_en_US_goadedes.misc.Ode5
-meMA.Ode5C12.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode5C12.ode = he.h.m6_en_US_goadedes.heHE.TheofaneiasSouChriste.ode
+meMA.Ode5C12.mode = he.h.m6_en_US_goadedes.heHE.TheofaneiasSouChriste.mode
 meMA.Ode5C12.melody = he.h.m6_en_US_goadedes.heHE.TheofaneiasSouChriste.name
 meMA.Ode5C12.incipit = "…"
 meMA.Ode5C12.text = ""
 
-meMA.Ode5C13.ode = miscellanea_en_US_goadedes.misc.Ode5
-meMA.Ode5C13.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode5C13.ode = he.h.m6_en_US_goadedes.heHE.TheofaneiasSouChriste.ode
+meMA.Ode5C13.mode = he.h.m6_en_US_goadedes.heHE.TheofaneiasSouChriste.mode
 meMA.Ode5C13.melody = he.h.m6_en_US_goadedes.heHE.TheofaneiasSouChriste.name
 meMA.Ode5C13.incipit = "…"
 meMA.Ode5C13.text = ""
 
-meMA.Ode5C21.ode = miscellanea_en_US_goadedes.misc.Ode5
-meMA.Ode5C21.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode5C21.ode = he.h.m2_en_US_goadedes.heHE.MesitisTheou.ode
+meMA.Ode5C21.mode = he.h.m2_en_US_goadedes.heHE.MesitisTheou.mode
 meMA.Ode5C21.greekmelody = he.h.m2_en_US_goadedes.heHE.MesitisTheou.greekname
 meMA.Ode5C21.melody = he.h.m2_en_US_goadedes.heHE.MesitisTheou.name
 meMA.Ode5C21.incipit = "…"
 meMA.Ode5C21.text = ""
 
-meMA.Ode5C22.ode = miscellanea_en_US_goadedes.misc.Ode5
-meMA.Ode5C22.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode5C22.ode = he.h.m2_en_US_goadedes.heHE.MesitisTheou.ode
+meMA.Ode5C22.mode = he.h.m2_en_US_goadedes.heHE.MesitisTheou.mode
 meMA.Ode5C22.melody = he.h.m2_en_US_goadedes.heHE.MesitisTheou.name
 meMA.Ode5C22.incipit = "…"
 meMA.Ode5C22.text = ""
 
-meMA.Ode5C23.ode = miscellanea_en_US_goadedes.misc.Ode5
-meMA.Ode5C23.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode5C23.ode = he.h.m2_en_US_goadedes.heHE.MesitisTheou.ode
+meMA.Ode5C23.mode = he.h.m2_en_US_goadedes.heHE.MesitisTheou.mode
 meMA.Ode5C23.melody = he.h.m2_en_US_goadedes.heHE.MesitisTheou.name
 meMA.Ode5C23.incipit = "…"
 meMA.Ode5C23.text = ""
 
-meMA.Ode5C31.ode = miscellanea_en_US_goadedes.misc.Ode5
-meMA.Ode5C31.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode5C31.ode = he.h.m2_en_US_goadedes.heHE.OFotismos.ode
+meMA.Ode5C31.mode = he.h.m2_en_US_goadedes.heHE.OFotismos.mode
 meMA.Ode5C31.greekmelody = he.h.m2_en_US_goadedes.heHE.OFotismos.greekname
 meMA.Ode5C31.melody = he.h.m2_en_US_goadedes.heHE.OFotismos.name
 meMA.Ode5C31.incipit = "…"
 meMA.Ode5C31.text = ""
 
-meMA.Ode5C32.ode = miscellanea_en_US_goadedes.misc.Ode5
-meMA.Ode5C32.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode5C32.ode = he.h.m2_en_US_goadedes.heHE.OFotismos.ode
+meMA.Ode5C32.mode = he.h.m2_en_US_goadedes.heHE.OFotismos.mode
 meMA.Ode5C32.melody = he.h.m2_en_US_goadedes.heHE.OFotismos.name
 meMA.Ode5C32.incipit = "…"
 meMA.Ode5C32.text = ""
 
-meMA.Ode5C33.ode = miscellanea_en_US_goadedes.misc.Ode5
-meMA.Ode5C33.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode5C33.ode = he.h.m2_en_US_goadedes.heHE.OFotismos.ode
+meMA.Ode5C33.mode = he.h.m2_en_US_goadedes.heHE.OFotismos.mode
 meMA.Ode5C33.melody = he.h.m2_en_US_goadedes.heHE.OFotismos.name
 meMA.Ode5C33.incipit = "…"
 meMA.Ode5C33.text = ""
 
-meMA.Ode5C3T.ode = miscellanea_en_US_goadedes.misc.Ode5
-meMA.Ode5C3T.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode5C3T.ode = he.h.m2_en_US_goadedes.heHE.OFotismos.ode
+meMA.Ode5C3T.mode = he.h.m2_en_US_goadedes.heHE.OFotismos.mode
 meMA.Ode5C3T.melody = he.h.m2_en_US_goadedes.heHE.OFotismos.name
 meMA.Ode5C3T.incipit = "…"
 meMA.Ode5C3T.text = ""
 
-meMA.Ode6C1H.ode = miscellanea_en_US_goadedes.misc.Ode6
-meMA.Ode6C1H.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode6C1H.ode = he.h.m6_en_US_goadedes.heHE.SyneschethiAllOuKateschethi.ode
+meMA.Ode6C1H.mode = he.h.m6_en_US_goadedes.heHE.SyneschethiAllOuKateschethi.mode
 meMA.Ode6C1H.greekmelody = he.h.m6_en_US_goadedes.heHE.SyneschethiAllOuKateschethi.greekname
 meMA.Ode6C1H.melody = he.h.m6_en_US_goadedes.heHE.SyneschethiAllOuKateschethi.name
 meMA.Ode6C1H.incipit = "…"
 meMA.Ode6C1H.text = ""
 
-meMA.Ode6C11.ode = miscellanea_en_US_goadedes.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode6C11.ode = he.h.m6_en_US_goadedes.heHE.SyneschethiAllOuKateschethi.ode
+meMA.Ode6C11.mode = he.h.m6_en_US_goadedes.heHE.SyneschethiAllOuKateschethi.mode
 meMA.Ode6C11.greekmelody = he.h.m6_en_US_goadedes.heHE.SyneschethiAllOuKateschethi.greekname
 meMA.Ode6C11.melody = he.h.m6_en_US_goadedes.heHE.SyneschethiAllOuKateschethi.name
 meMA.Ode6C11.incipit = "…"
 meMA.Ode6C11.text = ""
 
-meMA.Ode6C12.ode = miscellanea_en_US_goadedes.misc.Ode6
-meMA.Ode6C12.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode6C12.ode = he.h.m6_en_US_goadedes.heHE.SyneschethiAllOuKateschethi.ode
+meMA.Ode6C12.mode = he.h.m6_en_US_goadedes.heHE.SyneschethiAllOuKateschethi.mode
 meMA.Ode6C12.melody = he.h.m6_en_US_goadedes.heHE.SyneschethiAllOuKateschethi.name
 meMA.Ode6C12.incipit = "…"
 meMA.Ode6C12.text = ""
 
-meMA.Ode6C13.ode = miscellanea_en_US_goadedes.misc.Ode6
-meMA.Ode6C13.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode6C13.ode = he.h.m6_en_US_goadedes.heHE.SyneschethiAllOuKateschethi.ode
+meMA.Ode6C13.mode = he.h.m6_en_US_goadedes.heHE.SyneschethiAllOuKateschethi.mode
 meMA.Ode6C13.melody = he.h.m6_en_US_goadedes.heHE.SyneschethiAllOuKateschethi.name
 meMA.Ode6C13.incipit = "…"
 meMA.Ode6C13.text = ""
 
-meMA.Ode6C21.ode = miscellanea_en_US_goadedes.misc.Ode6
-meMA.Ode6C21.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode6C21.ode = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.ode
+meMA.Ode6C21.mode = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.mode
 meMA.Ode6C21.greekmelody = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.greekname
 meMA.Ode6C21.melody = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.name
 meMA.Ode6C21.incipit = "…"
 meMA.Ode6C21.text = ""
 
-meMA.Ode6C22.ode = miscellanea_en_US_goadedes.misc.Ode6
-meMA.Ode6C22.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode6C22.ode = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.ode
+meMA.Ode6C22.mode = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.mode
 meMA.Ode6C22.melody = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.name
 meMA.Ode6C22.incipit = "…"
 meMA.Ode6C22.text = ""
 
-meMA.Ode6C23.ode = miscellanea_en_US_goadedes.misc.Ode6
-meMA.Ode6C23.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode6C23.ode = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.ode
+meMA.Ode6C23.mode = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.mode
 meMA.Ode6C23.melody = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.name
 meMA.Ode6C23.incipit = "…"
 meMA.Ode6C23.text = ""
 
-meMA.Ode6C31.ode = miscellanea_en_US_goadedes.misc.Ode6
-meMA.Ode6C31.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode6C31.ode = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.ode
+meMA.Ode6C31.mode = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.mode
 meMA.Ode6C31.greekmelody = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.greekname
 meMA.Ode6C31.melody = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.name
 meMA.Ode6C31.incipit = "…"
 meMA.Ode6C31.text = ""
 
-meMA.Ode6C32.ode = miscellanea_en_US_goadedes.misc.Ode6
-meMA.Ode6C32.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode6C32.ode = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.ode
+meMA.Ode6C32.mode = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.mode
 meMA.Ode6C32.melody = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.name
 meMA.Ode6C32.incipit = "…"
 meMA.Ode6C32.text = ""
 
-meMA.Ode6C33.ode = miscellanea_en_US_goadedes.misc.Ode6
-meMA.Ode6C33.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode6C33.ode = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.ode
+meMA.Ode6C33.mode = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.mode
 meMA.Ode6C33.melody = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.name
 meMA.Ode6C33.incipit = "…"
 meMA.Ode6C33.text = ""
 
-meMA.Ode6C3T.ode = miscellanea_en_US_goadedes.misc.Ode6
-meMA.Ode6C3T.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode6C3T.ode = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.ode
+meMA.Ode6C3T.mode = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.mode
 meMA.Ode6C3T.melody = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.name
 meMA.Ode6C3T.incipit = "…"
 meMA.Ode6C3T.text = ""
 
-meMA.Ode6H.ode = miscellanea_en_US_goadedes.misc.Ode6
-meMA.Ode6H.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode6H.ode = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.ode
+meMA.Ode6H.mode = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.mode
 meMA.Ode6H.greekmelody = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.greekname
 meMA.Ode6H.melody = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.melody
 meMA.Ode6H.incipit = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.incipit
@@ -728,7 +728,7 @@ meMA.Kontakion1.melody = me.m12.d20_en_US_goadedes.meMA.Kontakion1.melody
 meMA.Kontakion1.incipit = me.m12.d20_en_US_goadedes.meMA.Kontakion1.incipit
 meMA.Kontakion1.text = me.m12.d20_en_US_goadedes.meMA.Kontakion1.text
 
-meMA.Kontakion2.mode = miscellanea_en_US_goadedes.misc.Mode4
+meMA.Kontakion2.mode = he.a.m4_en_US_goadedes.heAU.EpefanisSimeron.mode
 meMA.Kontakion2.greekmelody = he.a.m4_en_US_goadedes.heAU.EpefanisSimeron.greekname
 meMA.Kontakion2.melody = he.a.m4_en_US_goadedes.heAU.EpefanisSimeron.name
 meMA.Kontakion2.incipit = "You abandoned all…"
@@ -736,316 +736,316 @@ meMA.Kontakion2.text = "You abandoned all mundane * temporal glory, * and you lo
 
 meMA.Oikos2.text = "Ever adorned with a pure life and speech, and with grace, O Virgin, you presented yourself as a sacrifice to the Lord, who for us took flesh from the Virgin and was born on earth, in his ineffable compassion. And the Master magnificently decorated you with two crowns of glory. You preserved yourself in chastity, as if bodiless, and as a bride you entered with Him into the heavenly bridal hall, all aglow, adorned with your medals, O holy Martyr Eugenia, extolled by all."
 
-meMA.Ode7C1H.ode = miscellanea_en_US_goadedes.misc.Ode7
-meMA.Ode7C1H.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode7C1H.ode = he.h.m6_en_US_goadedes.heHE.AfrastonThavma.ode
+meMA.Ode7C1H.mode = he.h.m6_en_US_goadedes.heHE.AfrastonThavma.mode
 meMA.Ode7C1H.greekmelody = he.h.m6_en_US_goadedes.heHE.AfrastonThavma.greekname
 meMA.Ode7C1H.melody = he.h.m6_en_US_goadedes.heHE.AfrastonThavma.name
 meMA.Ode7C1H.incipit = "…"
 meMA.Ode7C1H.text = ""
 
-meMA.Ode7C11.ode = miscellanea_en_US_goadedes.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode7C11.ode = he.h.m6_en_US_goadedes.heHE.AfrastonThavma.ode
+meMA.Ode7C11.mode = he.h.m6_en_US_goadedes.heHE.AfrastonThavma.mode
 meMA.Ode7C11.greekmelody = he.h.m6_en_US_goadedes.heHE.AfrastonThavma.greekname
 meMA.Ode7C11.melody = he.h.m6_en_US_goadedes.heHE.AfrastonThavma.name
 meMA.Ode7C11.incipit = "…"
 meMA.Ode7C11.text = ""
 
-meMA.Ode7C12.ode = miscellanea_en_US_goadedes.misc.Ode7
-meMA.Ode7C12.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode7C12.ode = he.h.m6_en_US_goadedes.heHE.AfrastonThavma.ode
+meMA.Ode7C12.mode = he.h.m6_en_US_goadedes.heHE.AfrastonThavma.mode
 meMA.Ode7C12.melody = he.h.m6_en_US_goadedes.heHE.AfrastonThavma.name
 meMA.Ode7C12.incipit = "…"
 meMA.Ode7C12.text = ""
 
-meMA.Ode7C13.ode = miscellanea_en_US_goadedes.misc.Ode7
-meMA.Ode7C13.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode7C13.ode = he.h.m6_en_US_goadedes.heHE.AfrastonThavma.ode
+meMA.Ode7C13.mode = he.h.m6_en_US_goadedes.heHE.AfrastonThavma.mode
 meMA.Ode7C13.melody = he.h.m6_en_US_goadedes.heHE.AfrastonThavma.name
 meMA.Ode7C13.incipit = "…"
 meMA.Ode7C13.text = ""
 
-meMA.Ode7C14.ode = miscellanea_en_US_goadedes.misc.Ode7
-meMA.Ode7C14.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode7C14.ode = he.h.m6_en_US_goadedes.heHE.AfrastonThavma.ode
+meMA.Ode7C14.mode = he.h.m6_en_US_goadedes.heHE.AfrastonThavma.mode
 meMA.Ode7C14.melody = he.h.m6_en_US_goadedes.heHE.AfrastonThavma.name
 meMA.Ode7C14.incipit = "…"
 meMA.Ode7C14.text = ""
 
-meMA.Ode7C21.ode = miscellanea_en_US_goadedes.misc.Ode7
-meMA.Ode7C21.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode7C21.ode = he.h.m2_en_US_goadedes.heHE.AntitheonProstagma.ode
+meMA.Ode7C21.mode = he.h.m2_en_US_goadedes.heHE.AntitheonProstagma.mode
 meMA.Ode7C21.greekmelody = he.h.m2_en_US_goadedes.heHE.AntitheonProstagma.greekname
 meMA.Ode7C21.melody = he.h.m2_en_US_goadedes.heHE.AntitheonProstagma.name
 meMA.Ode7C21.incipit = "…"
 meMA.Ode7C21.text = ""
 
-meMA.Ode7C22.ode = miscellanea_en_US_goadedes.misc.Ode7
-meMA.Ode7C22.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode7C22.ode = he.h.m2_en_US_goadedes.heHE.AntitheonProstagma.ode
+meMA.Ode7C22.mode = he.h.m2_en_US_goadedes.heHE.AntitheonProstagma.mode
 meMA.Ode7C22.melody = he.h.m2_en_US_goadedes.heHE.AntitheonProstagma.name
 meMA.Ode7C22.incipit = "…"
 meMA.Ode7C22.text = ""
 
-meMA.Ode7C23.ode = miscellanea_en_US_goadedes.misc.Ode7
-meMA.Ode7C23.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode7C23.ode = he.h.m2_en_US_goadedes.heHE.AntitheonProstagma.ode
+meMA.Ode7C23.mode = he.h.m2_en_US_goadedes.heHE.AntitheonProstagma.mode
 meMA.Ode7C23.melody = he.h.m2_en_US_goadedes.heHE.AntitheonProstagma.name
 meMA.Ode7C23.incipit = "…"
 meMA.Ode7C23.text = ""
 
-meMA.Ode7C31.ode = miscellanea_en_US_goadedes.misc.Ode7
-meMA.Ode7C31.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode7C31.ode = he.h.m2_en_US_goadedes.heHE.AntitheonProstagma.ode
+meMA.Ode7C31.mode = he.h.m2_en_US_goadedes.heHE.AntitheonProstagma.mode
 meMA.Ode7C31.greekmelody = he.h.m2_en_US_goadedes.heHE.AntitheonProstagma.greekname
 meMA.Ode7C31.melody = he.h.m2_en_US_goadedes.heHE.AntitheonProstagma.name
 meMA.Ode7C31.incipit = "…"
 meMA.Ode7C31.text = ""
 
-meMA.Ode7C32.ode = miscellanea_en_US_goadedes.misc.Ode7
-meMA.Ode7C32.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode7C32.ode = he.h.m2_en_US_goadedes.heHE.AntitheonProstagma.ode
+meMA.Ode7C32.mode = he.h.m2_en_US_goadedes.heHE.AntitheonProstagma.mode
 meMA.Ode7C32.melody = he.h.m2_en_US_goadedes.heHE.AntitheonProstagma.name
 meMA.Ode7C32.incipit = "…"
 meMA.Ode7C32.text = ""
 
-meMA.Ode7C33.ode = miscellanea_en_US_goadedes.misc.Ode7
-meMA.Ode7C33.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode7C33.ode = he.h.m2_en_US_goadedes.heHE.AntitheonProstagma.ode
+meMA.Ode7C33.mode = he.h.m2_en_US_goadedes.heHE.AntitheonProstagma.mode
 meMA.Ode7C33.melody = he.h.m2_en_US_goadedes.heHE.AntitheonProstagma.name
 meMA.Ode7C33.incipit = "…"
 meMA.Ode7C33.text = ""
 
-meMA.Ode7C3T.ode = miscellanea_en_US_goadedes.misc.Ode7
-meMA.Ode7C3T.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode7C3T.ode = he.h.m2_en_US_goadedes.heHE.AntitheonProstagma.ode
+meMA.Ode7C3T.mode = he.h.m2_en_US_goadedes.heHE.AntitheonProstagma.mode
 meMA.Ode7C3T.melody = he.h.m2_en_US_goadedes.heHE.AntitheonProstagma.name
 meMA.Ode7C3T.incipit = "…"
 meMA.Ode7C3T.text = ""
 
-meMA.Ode8C1H.ode = miscellanea_en_US_goadedes.misc.Ode8
-meMA.Ode8C1H.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode8C1H.ode = he.h.m6_en_US_goadedes.heHE.EkstithiFrittonOurane.ode
+meMA.Ode8C1H.mode = he.h.m6_en_US_goadedes.heHE.EkstithiFrittonOurane.mode
 meMA.Ode8C1H.greekmelody = he.h.m6_en_US_goadedes.heHE.EkstithiFrittonOurane.greekname
 meMA.Ode8C1H.melody = he.h.m6_en_US_goadedes.heHE.EkstithiFrittonOurane.name
 meMA.Ode8C1H.incipit = "…"
 meMA.Ode8C1H.text = ""
 
-meMA.Ode8C11.ode = miscellanea_en_US_goadedes.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode8C11.ode = he.h.m6_en_US_goadedes.heHE.EkstithiFrittonOurane.ode
+meMA.Ode8C11.mode = he.h.m6_en_US_goadedes.heHE.EkstithiFrittonOurane.mode
 meMA.Ode8C11.greekmelody = he.h.m6_en_US_goadedes.heHE.EkstithiFrittonOurane.greekname
 meMA.Ode8C11.melody = he.h.m6_en_US_goadedes.heHE.EkstithiFrittonOurane.name
 meMA.Ode8C11.incipit = "…"
 meMA.Ode8C11.text = ""
 
-meMA.Ode8C12.ode = miscellanea_en_US_goadedes.misc.Ode8
-meMA.Ode8C12.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode8C12.ode = he.h.m6_en_US_goadedes.heHE.EkstithiFrittonOurane.ode
+meMA.Ode8C12.mode = he.h.m6_en_US_goadedes.heHE.EkstithiFrittonOurane.mode
 meMA.Ode8C12.melody = he.h.m6_en_US_goadedes.heHE.EkstithiFrittonOurane.name
 meMA.Ode8C12.incipit = "…"
 meMA.Ode8C12.text = ""
 
-meMA.Ode8C13.ode = miscellanea_en_US_goadedes.misc.Ode8
-meMA.Ode8C13.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode8C13.ode = he.h.m6_en_US_goadedes.heHE.EkstithiFrittonOurane.ode
+meMA.Ode8C13.mode = he.h.m6_en_US_goadedes.heHE.EkstithiFrittonOurane.mode
 meMA.Ode8C13.melody = he.h.m6_en_US_goadedes.heHE.EkstithiFrittonOurane.name
 meMA.Ode8C13.incipit = "…"
 meMA.Ode8C13.text = ""
 
-meMA.Ode8C21.ode = miscellanea_en_US_goadedes.misc.Ode8
-meMA.Ode8C21.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode8C21.ode = he.h.m2_en_US_goadedes.heHE.KaminosPote.ode
+meMA.Ode8C21.mode = he.h.m2_en_US_goadedes.heHE.KaminosPote.mode
 meMA.Ode8C21.greekmelody = he.h.m2_en_US_goadedes.heHE.KaminosPote.greekname
 meMA.Ode8C21.melody = he.h.m2_en_US_goadedes.heHE.KaminosPote.name
 meMA.Ode8C21.incipit = "…"
 meMA.Ode8C21.text = ""
 
-meMA.Ode8C22.ode = miscellanea_en_US_goadedes.misc.Ode8
-meMA.Ode8C22.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode8C22.ode = he.h.m2_en_US_goadedes.heHE.KaminosPote.ode
+meMA.Ode8C22.mode = he.h.m2_en_US_goadedes.heHE.KaminosPote.mode
 meMA.Ode8C22.melody = he.h.m2_en_US_goadedes.heHE.KaminosPote.name
 meMA.Ode8C22.incipit = "…"
 meMA.Ode8C22.text = ""
 
-meMA.Ode8C23.ode = miscellanea_en_US_goadedes.misc.Ode8
-meMA.Ode8C23.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode8C23.ode = he.h.m2_en_US_goadedes.heHE.KaminosPote.ode
+meMA.Ode8C23.mode = he.h.m2_en_US_goadedes.heHE.KaminosPote.mode
 meMA.Ode8C23.melody = he.h.m2_en_US_goadedes.heHE.KaminosPote.name
 meMA.Ode8C23.incipit = "…"
 meMA.Ode8C23.text = ""
 
-meMA.Ode8C31.ode = miscellanea_en_US_goadedes.misc.Ode8
-meMA.Ode8C31.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode8C31.ode = he.h.m2_en_US_goadedes.heHE.TonEnKaminoTouPyros.ode
+meMA.Ode8C31.mode = he.h.m2_en_US_goadedes.heHE.TonEnKaminoTouPyros.mode
 meMA.Ode8C31.greekmelody = he.h.m2_en_US_goadedes.heHE.TonEnKaminoTouPyros.greekname
 meMA.Ode8C31.melody = he.h.m2_en_US_goadedes.heHE.TonEnKaminoTouPyros.name
 meMA.Ode8C31.incipit = "…"
 meMA.Ode8C31.text = ""
 
-meMA.Ode8C32.ode = miscellanea_en_US_goadedes.misc.Ode8
-meMA.Ode8C32.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode8C32.ode = he.h.m2_en_US_goadedes.heHE.TonEnKaminoTouPyros.ode
+meMA.Ode8C32.mode = he.h.m2_en_US_goadedes.heHE.TonEnKaminoTouPyros.mode
 meMA.Ode8C32.melody = he.h.m2_en_US_goadedes.heHE.TonEnKaminoTouPyros.name
 meMA.Ode8C32.incipit = "…"
 meMA.Ode8C32.text = ""
 
-meMA.Ode8C33.ode = miscellanea_en_US_goadedes.misc.Ode8
-meMA.Ode8C33.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode8C33.ode = he.h.m2_en_US_goadedes.heHE.TonEnKaminoTouPyros.ode
+meMA.Ode8C33.mode = he.h.m2_en_US_goadedes.heHE.TonEnKaminoTouPyros.mode
 meMA.Ode8C33.melody = he.h.m2_en_US_goadedes.heHE.TonEnKaminoTouPyros.name
 meMA.Ode8C33.incipit = "…"
 meMA.Ode8C33.text = ""
 
-meMA.Ode8C34.ode = miscellanea_en_US_goadedes.misc.Ode8
-meMA.Ode8C34.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode8C34.ode = he.h.m2_en_US_goadedes.heHE.TonEnKaminoTouPyros.ode
+meMA.Ode8C34.mode = he.h.m2_en_US_goadedes.heHE.TonEnKaminoTouPyros.mode
 meMA.Ode8C34.melody = he.h.m2_en_US_goadedes.heHE.TonEnKaminoTouPyros.name
 meMA.Ode8C34.incipit = "…"
 meMA.Ode8C34.text = ""
 
-meMA.Ode8C3T.ode = miscellanea_en_US_goadedes.misc.Ode8
-meMA.Ode8C3T.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode8C3T.ode = he.h.m2_en_US_goadedes.heHE.TonEnKaminoTouPyros.ode
+meMA.Ode8C3T.mode = he.h.m2_en_US_goadedes.heHE.TonEnKaminoTouPyros.mode
 meMA.Ode8C3T.melody = he.h.m2_en_US_goadedes.heHE.TonEnKaminoTouPyros.name
 meMA.Ode8C3T.incipit = "…"
 meMA.Ode8C3T.text = ""
 
-meMA.Ode8H.ode = miscellanea_en_US_goadedes.misc.Ode8
-meMA.Ode8H.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode8H.ode = he.h.m2_en_US_goadedes.heHE.TonEnKaminoTouPyros.ode
+meMA.Ode8H.mode = he.h.m2_en_US_goadedes.heHE.TonEnKaminoTouPyros.mode
 meMA.Ode8H.greekmelody = he.h.m2_en_US_goadedes.heHE.TonEnKaminoTouPyros.greekname
 meMA.Ode8H.melody = he.h.m2_en_US_goadedes.heHE.TonEnKaminoTouPyros.melody
 meMA.Ode8H.incipit = he.h.m2_en_US_goadedes.heHE.TonEnKaminoTouPyros.incipit
 meMA.Ode8H.text = he.h.m2_en_US_goadedes.heHE.TonEnKaminoTouPyros.text
 
-meMA.Ode9C1H.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9C1H.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode9C1H.ode = he.h.m6_en_US_goadedes.heHE.MiEpodyrouMouMiter.ode
+meMA.Ode9C1H.mode = he.h.m6_en_US_goadedes.heHE.MiEpodyrouMouMiter.mode
 meMA.Ode9C1H.greekmelody = he.h.m6_en_US_goadedes.heHE.MiEpodyrouMouMiter.greekname
 meMA.Ode9C1H.melody = he.h.m6_en_US_goadedes.heHE.MiEpodyrouMouMiter.name
 meMA.Ode9C1H.incipit = "…"
 meMA.Ode9C1H.text = ""
 
-meMA.Ode9C11.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode9C11.ode = he.h.m6_en_US_goadedes.heHE.MiEpodyrouMouMiter.ode
+meMA.Ode9C11.mode = he.h.m6_en_US_goadedes.heHE.MiEpodyrouMouMiter.mode
 meMA.Ode9C11.greekmelody = he.h.m6_en_US_goadedes.heHE.MiEpodyrouMouMiter.greekname
 meMA.Ode9C11.melody = he.h.m6_en_US_goadedes.heHE.MiEpodyrouMouMiter.name
 meMA.Ode9C11.incipit = "…"
 meMA.Ode9C11.text = ""
 
-meMA.Ode9C12.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9C12.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode9C12.ode = he.h.m6_en_US_goadedes.heHE.MiEpodyrouMouMiter.ode
+meMA.Ode9C12.mode = he.h.m6_en_US_goadedes.heHE.MiEpodyrouMouMiter.mode
 meMA.Ode9C12.melody = he.h.m6_en_US_goadedes.heHE.MiEpodyrouMouMiter.name
 meMA.Ode9C12.incipit = "…"
 meMA.Ode9C12.text = ""
 
-meMA.Ode9C13.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9C13.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Ode9C13.ode = he.h.m6_en_US_goadedes.heHE.MiEpodyrouMouMiter.ode
+meMA.Ode9C13.mode = he.h.m6_en_US_goadedes.heHE.MiEpodyrouMouMiter.mode
 meMA.Ode9C13.melody = he.h.m6_en_US_goadedes.heHE.MiEpodyrouMouMiter.name
 meMA.Ode9C13.incipit = "…"
 meMA.Ode9C13.text = ""
 
-meMA.Ode9C21.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9C21.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode9C21.ode = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.ode
+meMA.Ode9C21.mode = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.mode
 meMA.Ode9C21.greekmelody = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.greekname
 meMA.Ode9C21.melody = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.name
 meMA.Ode9C21.incipit = "…"
 meMA.Ode9C21.text = ""
 
-meMA.Ode9C22.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9C22.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode9C22.ode = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.ode
+meMA.Ode9C22.mode = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.mode
 meMA.Ode9C22.melody = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.name
 meMA.Ode9C22.incipit = "…"
 meMA.Ode9C22.text = ""
 
-meMA.Ode9C23.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9C23.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode9C23.ode = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.ode
+meMA.Ode9C23.mode = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.mode
 meMA.Ode9C23.melody = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.name
 meMA.Ode9C23.incipit = "…"
 meMA.Ode9C23.text = ""
 
-meMA.Ode9C24.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9C24.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode9C24.ode = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.ode
+meMA.Ode9C24.mode = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.mode
 meMA.Ode9C24.melody = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.name
 meMA.Ode9C24.incipit = "…"
 meMA.Ode9C24.text = ""
 
-meMA.Ode9C31.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9C31.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode9C31.ode = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.ode
+meMA.Ode9C31.mode = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.mode
 meMA.Ode9C31.greekmelody = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.greekname
 meMA.Ode9C31.melody = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.name
 meMA.Ode9C31.incipit = "…"
 meMA.Ode9C31.text = ""
 
-meMA.Ode9C32.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9C32.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode9C32.ode = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.ode
+meMA.Ode9C32.mode = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.mode
 meMA.Ode9C32.melody = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.name
 meMA.Ode9C32.incipit = "…"
 meMA.Ode9C32.text = ""
 
-meMA.Ode9C33.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9C33.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode9C33.ode = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.ode
+meMA.Ode9C33.mode = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.mode
 meMA.Ode9C33.melody = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.name
 meMA.Ode9C33.incipit = "…"
 meMA.Ode9C33.text = ""
 
-meMA.Ode9C34.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9C34.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode9C34.ode = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.ode
+meMA.Ode9C34.mode = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.mode
 meMA.Ode9C34.melody = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.name
 meMA.Ode9C34.incipit = "…"
 meMA.Ode9C34.text = ""
 
-meMA.Ode9C3T.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9C3T.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode9C3T.ode = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.ode
+meMA.Ode9C3T.mode = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.mode
 meMA.Ode9C3T.melody = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.name
 meMA.Ode9C3T.incipit = "…"
 meMA.Ode9C3T.text = ""
 
-meMA.Ode9H.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9H.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Ode9H.ode = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.ode
+meMA.Ode9H.mode = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.mode
 meMA.Ode9H.greekmelody = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.greekname
 meMA.Ode9H.melody = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.melody
 meMA.Ode9H.incipit = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.incipit
 meMA.Ode9H.text = he.h.m2_en_US_goadedes.heHE.AnarchouGennitoros.text
 
-meMA.Exaposteilarion1.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Exaposteilarion1.mode = he.a.m2_en_US_goadedes.heAU.ToisMathitaisSynelthomen.mode
 meMA.Exaposteilarion1.greekmelody = he.a.m2_en_US_goadedes.heAU.ToisMathitaisSynelthomen.greekname
 meMA.Exaposteilarion1.melody = he.a.m2_en_US_goadedes.heAU.ToisMathitaisSynelthomen.name
 meMA.Exaposteilarion1.incipit = "He who in unapproachable…"
 meMA.Exaposteilarion1.text = "He who in unapproachable * light dwells and holds together * all things, in His ineffable * mercy is from a Virgin * born as an infant and swaddled, * and in a Grotto laid in * a manger meant for animals. * Let us imagine going to Bethlehem, * that along with Magi we may adore Him, * and bring to Him as precious gifts * fruits of virtuous living."
 
-meMA.Exaposteilarion2.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Exaposteilarion2.mode = he.a.m2_en_US_goadedes.heAU.ToisMathitaisSynelthomen.mode
 meMA.Exaposteilarion2.greekmelody = he.a.m2_en_US_goadedes.heAU.ToisMathitaisSynelthomen.greekname
 meMA.Exaposteilarion2.melody = he.a.m2_en_US_goadedes.heAU.ToisMathitaisSynelthomen.name
 meMA.Exaposteilarion2.incipit = "Feminine weakness…"
 meMA.Exaposteilarion2.text = "Feminine weakness proved to be * no hindrance to completing * martyric contests, when indeed * strengthened by Your unseen might, O Christ our Master. And therefore * holy Martyr Eugenia * competed bravely and she won. * Now you have joined her glorious memory * to the sacred forefeast of Your light-bearing * Nativity, when You were pleased * to be born of the Virgin."
 
-meMA.Exaposteilarion3.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Exaposteilarion3.mode = he.a.m2_en_US_goadedes.heAU.ToisMathitaisSynelthomen.mode
 meMA.Exaposteilarion3.greekmelody = he.a.m2_en_US_goadedes.heAU.ToisMathitaisSynelthomen.greekname
 meMA.Exaposteilarion3.melody = he.a.m2_en_US_goadedes.heAU.ToisMathitaisSynelthomen.name
 meMA.Exaposteilarion3.incipit = "Come, all ye faithful…"
 meMA.Exaposteilarion3.text = "Come, all ye faithful, let us sing * hymns to the Virgin Mary. * Behold, she nears the little town * of Bethlehem to give birth * to Christ, her Son and our Savior. * Follow that westward leading * Star, O three Magi, bearing gifts. * Come let us all adore Him. O Shepherds, sing * with the choirs of Angels in exultation. * “Glory to You, who born this day * laid Your head in manger!”"
 
-meMA.Lauds1.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Lauds1.mode = he.a.m6_en_US_goadedes.heAU.AiAngelikai.mode
 meMA.Lauds1.greekmelody = he.a.m6_en_US_goadedes.heAU.AiAngelikai.greekname
 meMA.Lauds1.melody = he.a.m6_en_US_goadedes.heAU.AiAngelikai.name
 meMA.Lauds1.incipit = "Mysteries transcending…"
 meMA.Lauds1.text = "Mysteries transcending all speech and understanding! * God is born on earth, in His mercy and compassion; * and He has condescended to assume His own servant's form, * so that He might take back from the devil’s * servitude the human race that cries out * with ardor and love, * “Only benevolent Lord and Savior, blessed are You!”"
 
-meMA.Lauds2.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Lauds2.mode = he.a.m6_en_US_goadedes.heAU.AiAngelikai.mode
 meMA.Lauds2.melody = he.a.m6_en_US_goadedes.heAU.AiAngelikai.name
 meMA.Lauds2.incipit = "Heavy-hearted Israel…"
 meMA.Lauds2.text = "Heavy-hearted Israel, come and put away now * from your soul the dark cloud of ignorance that hangs there, * and recognize your Maker, who is born in a cave today, * as the expectation of the Gentiles. * He will abolish all your feast days, * for you refuse to say, * “Jesus Christ, who is the King of Israel, has come to earth.”"
 
-meMA.Lauds3.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Lauds3.mode = he.a.m6_en_US_goadedes.heAU.AiAngelikai.mode
 meMA.Lauds3.melody = he.a.m6_en_US_goadedes.heAU.AiAngelikai.name
 meMA.Lauds3.incipit = "Sun, my Son…"
 meMA.Lauds3.text = "“Sun, my Son, how can I in swaddling clothes conceal You? * And how can I nurse You who feed all Your creation? * And how can I embrace You, who in Your hand hold the universe? * Or how can I gaze at You without awe, * when the Cherubim dare not regard You * with their many eyes?” * So did the virgin Mother speak as she was embracing Christ."
 
-meMA.Lauds4.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Lauds4.mode = he.a.m6_en_US_goadedes.heAU.AiAngelikai.mode
 meMA.Lauds4.greekmelody = he.a.m6_en_US_goadedes.heAU.AiAngelikai.greekname
 meMA.Lauds4.melody = he.a.m6_en_US_goadedes.heAU.AiAngelikai.name
 meMA.Lauds4.incipit = "Shepherds, leap…"
 meMA.Lauds4.text = "Shepherds, leap for joy, to the Lord singing the new songs. * Magi, put away all your former incantations. * And you, O hills and mountains, drip with sweet and exultant joy. * Come, daughters of kings, and celebrating * be merry with the Theotokos. * O faithful, let us say, * “Blessed are You who have been born! Glory to You, our God!”"
 
-meMA.LaudsGlory.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.LaudsGlory.mode = he.a.m6_en_US_goadedes.heAU.AiAngelikai.mode
 meMA.LaudsGlory.melody = he.a.m6_en_US_goadedes.heAU.AiAngelikai.name
 meMA.LaudsGlory.incipit = "Bethlehem, prepare…"
 meMA.LaudsGlory.text = "Bethlehem, prepare what is needed for the childbirth. * Joseph, come and be enrolled with the Virgin Mary. * How sacred is the manger! How God-bearing the swaddling bands! * In them Christ our God, our Life, our Savior, * is to be wrapped; and He will shatter * the tight bonds of death, * while binding up humanity, to give us immortality."
 
-meMA.LaudsBoth.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.LaudsBoth.mode = he.a.m6_en_US_goadedes.heAU.AiAngelikai.mode
 meMA.LaudsBoth.melody = he.a.m6_en_US_goadedes.heAU.AiAngelikai.name
 meMA.LaudsBoth.incipit = "Blessed is the womb…"
 meMA.LaudsBoth.text = "Blessed is the womb of the virgin Theotokos. * Metaphorically it is wider than the heavens, * for they cannot contain God, but it holds Him and carries Him. * Blessed are the breasts of the Virgin, * which nurse the One who is the Feeder * of all living things. * Jesus Christ has taken flesh in the virgin Maiden's womb. "
 
-meMA.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Aposticha1.mode = he.a.m2_en_US_goadedes.heAU.OikosTouEfratha.mode
 meMA.Aposticha1.greekmelody = he.a.m2_en_US_goadedes.heAU.OikosTouEfratha.greekname
 meMA.Aposticha1.melody = he.a.m2_en_US_goadedes.heAU.OikosTouEfratha.name
 meMA.Aposticha1.incipit = "Virgin, you have…"
 meMA.Aposticha1.text = "Virgin, you have become * the house of the Creator * of all. The Lord of glory, * residing in your body, * is coming to be born from you."
 
-meMA.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Aposticha2.mode = he.a.m2_en_US_goadedes.heAU.OikosTouEfratha.mode
 meMA.Aposticha2.melody = he.a.m2_en_US_goadedes.heAU.OikosTouEfratha.name
 meMA.Aposticha2.incipit = "Our pre-eternal…"
 meMA.Aposticha2.text = "Our pre-eternal God * in Bethlehem is born now * as a babe from the Virgin, * who lays Him in a manger. * How wondrous is the miracle!"
 
-meMA.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Aposticha3.mode = he.a.m2_en_US_goadedes.heAU.OikosTouEfratha.mode
 meMA.Aposticha3.melody = he.a.m2_en_US_goadedes.heAU.OikosTouEfratha.name
 meMA.Aposticha3.incipit = "All you angelic…"
 meMA.Aposticha3.text = "All you angelic hosts * and orders in the heavens * with Shepherds and the Magi * sing “Glory in the highest * to God!” For He is born today."

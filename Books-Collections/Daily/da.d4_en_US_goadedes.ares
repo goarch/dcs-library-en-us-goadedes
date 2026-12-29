@@ -30,25 +30,25 @@ daMA.Photagogic1Beginning.text = ""
 daMA.Photagogic2Beginning.text = prayers_en_US_goadedes.pr.photagogic_begin_Saints.text
 daMA.Photagogic3Beginning.text = prayers_en_US_goadedes.pr.photagogic_begin_Theotokos.text
 
-daMA.Exaposteilarion1.mode = miscellanea_en_US_goadedes.misc.Mode2
+daMA.Exaposteilarion1.mode = he.a.m2_en_US_goadedes.heAU.GynaikesAkoutisthite.mode
 daMA.Exaposteilarion1.greekmelody = he.a.m2_en_US_goadedes.heAU.GynaikesAkoutisthite.greekname
 daMA.Exaposteilarion1.melody = he.a.m2_en_US_goadedes.heAU.GynaikesAkoutisthite.name
 daMA.Exaposteilarion1.incipit = "…"
 daMA.Exaposteilarion1.text = ""
 
-daMA.ExapTheotokion1.mode = miscellanea_en_US_goadedes.misc.Mode2
+daMA.ExapTheotokion1.mode = he.a.m2_en_US_goadedes.heAU.GynaikesAkoutisthite.mode
 daMA.ExapTheotokion1.greekmelody = he.a.m2_en_US_goadedes.heAU.GynaikesAkoutisthite.greekname
 daMA.ExapTheotokion1.melody = he.a.m2_en_US_goadedes.heAU.GynaikesAkoutisthite.name
 daMA.ExapTheotokion1.incipit = "…"
 daMA.ExapTheotokion1.text = ""
 
-daMA.Exaposteilarion2.mode = miscellanea_en_US_goadedes.misc.Mode3
+daMA.Exaposteilarion2.mode = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.mode
 daMA.Exaposteilarion2.greekmelody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.greekname
 daMA.Exaposteilarion2.melody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.name
 daMA.Exaposteilarion2.incipit = "…"
 daMA.Exaposteilarion2.text = ""
 
-daMA.ExapTheotokion2.mode = miscellanea_en_US_goadedes.misc.Mode3
+daMA.ExapTheotokion2.mode = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.mode
 daMA.ExapTheotokion2.greekmelody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.greekname
 daMA.ExapTheotokion2.melody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.name
 daMA.ExapTheotokion2.incipit = "…"

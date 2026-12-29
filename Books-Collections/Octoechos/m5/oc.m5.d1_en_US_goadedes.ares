@@ -15,17 +15,17 @@ ocSV.Dogmatic.melody = ""
 ocSV.Dogmatic.incipit = "…"
 ocSV.Dogmatic.text = ""
 
-ocSV.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocSV.Aposticha1.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocSV.Aposticha1.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocSV.Aposticha1.incipit = "…"
 ocSV.Aposticha1.text = ""
 
-ocSV.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocSV.Aposticha2.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocSV.Aposticha2.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocSV.Aposticha2.incipit = "…"
 ocSV.Aposticha2.text = ""
 
-ocSV.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocSV.Aposticha3.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocSV.Aposticha3.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocSV.Aposticha3.incipit = "Rejoice! Beauty of Jacob…"
 ocSV.Aposticha3.text = "Rejoice! Beauty of Jacob, the one * whom God has chosen for himself and whom He has loved. * The coal-bearing tongs portrayed you, the door of those being saved, * O all-blessed Virgin, lifting of the curse. * Your womb carried God inside. You restored those who fell of old. * You are more holy than the Cherubim. You transcend * the created world. Vision difficult to perceive. * Yours is a story most unique, report indescribable. * Chariot bearing the Logos, the cloud from which has risen the Sun, * the Lord, who illumines * those in darkness and through you gives great mercy to our souls."
@@ -108,13 +108,13 @@ ocVE.AposTheotokion.melody = ""
 ocVE.AposTheotokion.incipit = "All-venerable Virgin…"
 ocVE.AposTheotokion.text = "All-venerable Virgin, you are the temple and the gate, the palace and the throne of the King. Through you did Christ the Lord, my redeemer, appear to those who lay asleep in darkness; for He, the Sun of Righteousness, wished to enlighten those whom He formed in His own image with His very own hand. O all-lauded Lady, since you have acquired maternal confidence towards Him, we implore you, intercede unceasingly, and entreat Him to save our souls."
 
-ocVE.Apolytikion.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.Apolytikion.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocVE.Apolytikion.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocVE.Apolytikion.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.melody
 ocVE.Apolytikion.incipit = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.incipit
 ocVE.Apolytikion.text = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.text
 
-ocVE.ApolTheotokionVM.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.ApolTheotokionVM.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocVE.ApolTheotokionVM.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocVE.ApolTheotokionVM.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocVE.ApolTheotokionVM.incipit = "Hail, gate of the Lord…"
@@ -175,13 +175,13 @@ ocMO.Ode3T.melody = he.h.m5_en_US_goadedes.heHE.OPixasEpOudenos.notmetered
 ocMO.Ode3T.incipit = "O Logos of God…"
 ocMO.Ode3T.text = "O Logos of God, You appeared to Moses in the bush, as the Angel of Great Counsel of the Ruler of all, foretokening Your incarnation from a Virgin, by which You transformed us and raised us up to heaven."
 
-ocMO.Kathisma11.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMO.Kathisma11.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocMO.Kathisma11.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocMO.Kathisma11.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocMO.Kathisma11.incipit = "O inseparate Trinity…"
 ocMO.Kathisma11.text = "O inseparate Trinity, You are merciful. * You have mercy on everyone, as almighty God, * sympathetic, all-compassionate, and very merciful. * And that is why we who are burdened by very many sins * take refuge in You and cry out: * Be gracious to us, Your servants, * and release us all from any punishment."
 
-ocMO.Kathisma12.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMO.Kathisma12.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocMO.Kathisma12.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocMO.Kathisma12.incipit = "All-holy Virgin, have mercy…"
 ocMO.Kathisma12.text = "All-holy Virgin, have mercy on us who now in faith * run for refuge to you who are most compassionate, * and who pray for your assistance and earnest aid, * for you are good, and you are able to save and rescue all, * by your maternal intercessions, * since you are full of divine grace, * as the Mother of the Most High God."
@@ -249,13 +249,13 @@ ocMO.Ode6T.melody = he.h.m5_en_US_goadedes.heHE.MainomeninKlydoni.notmetered
 ocMO.Ode6T.incipit = "O single and thrice-radiant…"
 ocMO.Ode6T.text = "O single and thrice-radiant Master and God, to us who extol You send down freedom from offenses and from dangers, at the intercessions of the Mother of God."
 
-ocMO.Kathisma21.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMO.Kathisma21.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocMO.Kathisma21.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocMO.Kathisma21.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocMO.Kathisma21.incipit = "Let us sing hymns…"
 ocMO.Kathisma21.text = "Let us sing hymns and glorify the thrice-radiant light; * let us bow down and worship the simple Trinity; * for It had mercy on us and illumined us * and freed from corruption the entire human race, * and delivered the whole world * from idolatry’s deception, * and has granted us the Kingdom on high."
 
-ocMO.Kathisma22.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMO.Kathisma22.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocMO.Kathisma22.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocMO.Kathisma22.incipit = "I have no other helper…"
 ocMO.Kathisma22.text = "I have no other helper, and so I run to you, * all-immaculate Virgin. You are the hope of all * and the refuge of us humble sinners. Now, I cry out, * “I have sinned, yet I persist in wicked ways insensibly, * wretch that I am and unworthy. * Before the end, have mercy on me, * convert me, and free me from all punishment.”"
@@ -319,7 +319,7 @@ ocMO.Ode9T.text = "O Lady, as a pure and blameless virgin, you bore a Son, immut
 
 ocMA.MM.GodIsTheLord.text = properties_en_US_goadedes.media.key
 
-ocMA.Kathisma11.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMA.Kathisma11.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma11.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma11.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma11.incipit = "Let us honor the Cross…"
@@ -330,7 +330,7 @@ ocMA.Kathisma12.melody = ""
 ocMA.Kathisma12.incipit = "Lord, You who deadened…"
 ocMA.Kathisma12.text = "Lord, You who deadened death were described as being dead. You who emptied tombs had been buried in a tomb. Above, soldiers guarded the sepulcher; below, You resurrected the dead of all ages. Lord almighty and incomprehensible, glory to You!"
 
-ocMA.Kathisma13.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMA.Kathisma13.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma13.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma13.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma13.incipit = "Holy Mountain…"
@@ -346,7 +346,7 @@ ocMA.Kathisma22.melody = ""
 ocMA.Kathisma22.incipit = "The villains had You crucified…"
 ocMA.Kathisma22.text = "The villains had You crucified between the convicts. And they pierced Your side with a spear, O merciful Master. You accepted burial. You destroyed the gates of Hades, and You rose on the third day. The Women ran to see You, and they announced Your resurrection to the Apostles. Supremely exalted Savior, whom the Angels extol, O blessed Lord, glory to You!"
 
-ocMA.Kathisma23.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMA.Kathisma23.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma23.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma23.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma23.incipit = "Bride unwedded…"

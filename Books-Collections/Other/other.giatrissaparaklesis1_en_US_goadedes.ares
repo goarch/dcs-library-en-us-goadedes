@@ -9,12 +9,12 @@ hoCA.Insert1 = ""
 
 hoCA.media.text = properties_en_US_goadedes.media.key
 
-hoCA.Apolytikion1.mode = miscellanea_en_US_goadedes.misc.Mode4
+hoCA.Apolytikion1.mode = he.a.m4_en_US_goadedes.heAU.OYpsotheisEnToStavro.mode
 hoCA.Apolytikion1.melody = he.a.m4_en_US_goadedes.heAU.OYpsotheisEnToStavro.name
 hoCA.Apolytikion1.incipit = "We are afflicted…"
 hoCA.Apolytikion1.text = "We are afflicted by diseases and ailments * of soul and body, and we suffer in anguish. * As children to their mother, we now come to you with faith. * As the Mother of our God, the Physician and Savior, * heal all the infirmities and the pain of your servants. * Lady physician, we will ever sing in praise * of your maternal intercession with Christ the Lord."
 
-hoCA.Apolytikion2.mode = miscellanea_en_US_goadedes.misc.Mode4
+hoCA.Apolytikion2.mode = he.a.m4_en_US_goadedes.heAU.OYpsotheisEnToStavro.mode
 hoCA.Apolytikion2.melody = he.a.m4_en_US_goadedes.heAU.OYpsotheisEnToStavro.name
 hoCA.Apolytikion2.incipit = "When we are lying…"
 hoCA.Apolytikion2.text = "When we are lying sick in bed, we imagine * that we are venerating your sacred icon, * Our Lady the Physician, as if it were you alive. * Please lift up your holy hands and entreat Christ our Savior, * your Son who is benevolent, that He make us all healthy, * as we implore you earnestly and say: * All-holy Mother, forever take care of us."
@@ -30,26 +30,26 @@ hoCA.Ode1H.melody = he.h.m8_en_US_goadedes.heHE.YgranDiodefsas.melody
 hoCA.Ode1H.incipit = he.h.m8_en_US_goadedes.heHE.YgranDiodefsas.incipit
 hoCA.Ode1H.text = he.h.m8_en_US_goadedes.heHE.YgranDiodefsas.text
 
-hoCA.Ode11.ode = miscellanea_en_US_goadedes.misc.Ode1
-hoCA.Ode11.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode11.ode = he.h.m8_en_US_goadedes.heHE.YgranDiodefsas.ode
+hoCA.Ode11.mode = he.h.m8_en_US_goadedes.heHE.YgranDiodefsas.mode
 hoCA.Ode11.melody = he.h.m8_en_US_goadedes.heHE.YgranDiodefsas.name
 hoCA.Ode11.incipit = "Good Lady physician…"
 hoCA.Ode11.text = "Good Lady physician, we pray you treat * our physical ailments and diseases that plague our souls, * entreating your Son, our Lord and Master, * the true Physician who cares for humanity."
 
-hoCA.Ode12.ode = miscellanea_en_US_goadedes.misc.Ode1
-hoCA.Ode12.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode12.ode = he.h.m8_en_US_goadedes.heHE.YgranDiodefsas.ode
+hoCA.Ode12.mode = he.h.m8_en_US_goadedes.heHE.YgranDiodefsas.mode
 hoCA.Ode12.melody = he.h.m8_en_US_goadedes.heHE.YgranDiodefsas.name
 hoCA.Ode12.incipit = "Our Lady physician…"
 hoCA.Ode12.text = "Our Lady physician, open to us * the streams of your kindness. Show how great is your tender love * for us who are sick, as we sincerely * implore you: Come to us quickly and rescue us."
 
-hoCA.Ode13.ode = miscellanea_en_US_goadedes.misc.Ode1
-hoCA.Ode13.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode13.ode = he.h.m8_en_US_goadedes.heHE.YgranDiodefsas.ode
+hoCA.Ode13.mode = he.h.m8_en_US_goadedes.heHE.YgranDiodefsas.mode
 hoCA.Ode13.melody = he.h.m8_en_US_goadedes.heHE.YgranDiodefsas.name
 hoCA.Ode13.incipit = "In pain, I am bedridden…"
 hoCA.Ode13.text = "In pain, I am bedridden, yet I hold * your all-holy icon, and I pray as if you were here. * Say the word to Christ your Son, O Lady, * and I believe He will cure me without delay."
 
-hoCA.Ode14.ode = miscellanea_en_US_goadedes.misc.Ode1
-hoCA.Ode14.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode14.ode = he.h.m8_en_US_goadedes.heHE.YgranDiodefsas.ode
+hoCA.Ode14.mode = he.h.m8_en_US_goadedes.heHE.YgranDiodefsas.mode
 hoCA.Ode14.melody = he.h.m8_en_US_goadedes.heHE.YgranDiodefsas.name
 hoCA.Ode14.incipit = "I senselessly kept not…"
 hoCA.Ode14.text = "I senselessly kept not the Master’s Law. * Breaking His commandments, I am now stricken with disease. * O Lady physician, I implore you * to intercede with your Son to deliver me. "
@@ -60,26 +60,26 @@ hoCA.Ode3H.melody = he.h.m8_en_US_goadedes.heHE.OuraniasApsidos.melody
 hoCA.Ode3H.incipit = he.h.m8_en_US_goadedes.heHE.OuraniasApsidos.incipit
 hoCA.Ode3H.text = he.h.m8_en_US_goadedes.heHE.OuraniasApsidos.text
 
-hoCA.Ode31.ode = miscellanea_en_US_goadedes.misc.Ode3
-hoCA.Ode31.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode31.ode = he.h.m8_en_US_goadedes.heHE.OuraniasApsidos.ode
+hoCA.Ode31.mode = he.h.m8_en_US_goadedes.heHE.OuraniasApsidos.mode
 hoCA.Ode31.melody = he.h.m8_en_US_goadedes.heHE.OuraniasApsidos.name
 hoCA.Ode31.incipit = "Like a clinic…"
 hoCA.Ode31.text = "Like a clinic that treats ills of soul and body alike * is the holy Church, where we all are cured and restored to health, * if we come willingly with humble heart to you, Lady * our physician, and we pray faithfully trusting God."
 
-hoCA.Ode32.ode = miscellanea_en_US_goadedes.misc.Ode3
-hoCA.Ode32.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode32.ode = he.h.m8_en_US_goadedes.heHE.OuraniasApsidos.ode
+hoCA.Ode32.mode = he.h.m8_en_US_goadedes.heHE.OuraniasApsidos.mode
 hoCA.Ode32.melody = he.h.m8_en_US_goadedes.heHE.OuraniasApsidos.name
 hoCA.Ode32.incipit = "Lifting up…"
 hoCA.Ode32.text = "Lifting up your divine hands in prayer to Jesus, your Son, * Lady our physician and Mother who loves us, show Him all * the tears and the distress of our diseases and ailments, * about which we pray to you, weeping with grief and pain."
 
-hoCA.Ode33.ode = miscellanea_en_US_goadedes.misc.Ode3
-hoCA.Ode33.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode33.ode = he.h.m8_en_US_goadedes.heHE.OuraniasApsidos.ode
+hoCA.Ode33.mode = he.h.m8_en_US_goadedes.heHE.OuraniasApsidos.mode
 hoCA.Ode33.melody = he.h.m8_en_US_goadedes.heHE.OuraniasApsidos.name
 hoCA.Ode33.incipit = "We inherently suffer…"
 hoCA.Ode33.text = "We inherently suffer, for we are dust, born of earth; * and we are afflicted with pain due to our infirmity. * We therefore pray to you for intercession, O Lady * physician, to brace our souls. Rid us of misery."
 
-hoCA.Ode34.ode = miscellanea_en_US_goadedes.misc.Ode3
-hoCA.Ode34.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode34.ode = he.h.m8_en_US_goadedes.heHE.OuraniasApsidos.ode
+hoCA.Ode34.mode = he.h.m8_en_US_goadedes.heHE.OuraniasApsidos.mode
 hoCA.Ode34.melody = he.h.m8_en_US_goadedes.heHE.OuraniasApsidos.name
 hoCA.Ode34.incipit = "Holy Lady physician…"
 hoCA.Ode34.text = "Holy Lady physician, you see the great misery * of your servants brought on by cancer and all the suffering. * In your maternal love, show them to be in remission. * You can do this, for have God-given grace to cure."
@@ -89,7 +89,7 @@ hoCA.Troparion31.melody = ""
 hoCA.Troparion31.incipit = "Deliver us…"
 hoCA.Troparion31.text = "Deliver us from every danger, O holy Lady physician. * We your servants with ardent faith sincerely rely on you * and wholeheartedly implore you for the cure of our diseases."
 
-hoCA.Kathisma11.mode = miscellanea_en_US_goadedes.misc.Mode2
+hoCA.Kathisma11.mode = he.a.m2_en_US_goadedes.heAU.TaAnoZiton.mode
 hoCA.Kathisma11.melody = he.a.m2_en_US_goadedes.heAU.TaAnoZiton.name
 hoCA.Kathisma11.incipit = "Exhausted are we…"
 hoCA.Kathisma11.text = "Exhausted are we by illness and adversity. * Like children we run to you, and we venerate * your holy icon with a kiss, * Lady our physician, and we beg * that you pray to Jesus, your Son, * to grant us a speedy recovery."
@@ -100,26 +100,26 @@ hoCA.Ode4H.melody = he.h.m8_en_US_goadedes.heHE.EisakikoaKyrie.melody
 hoCA.Ode4H.incipit = he.h.m8_en_US_goadedes.heHE.EisakikoaKyrie.incipit
 hoCA.Ode4H.text = he.h.m8_en_US_goadedes.heHE.EisakikoaKyrie.text
 
-hoCA.Ode41.ode = miscellanea_en_US_goadedes.misc.Ode4
-hoCA.Ode41.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode41.ode = he.h.m8_en_US_goadedes.heHE.EisakikoaKyrie.ode
+hoCA.Ode41.mode = he.h.m8_en_US_goadedes.heHE.EisakikoaKyrie.mode
 hoCA.Ode41.melody = he.h.m8_en_US_goadedes.heHE.EisakikoaKyrie.name
 hoCA.Ode41.incipit = "We who sin…"
 hoCA.Ode41.text = "We who sin voluntarily * and involuntarily, faithfully entreat * you, Our Lady the Physician, * to heal our souls, restoring us through penitence."
 
-hoCA.Ode42.ode = miscellanea_en_US_goadedes.misc.Ode4
-hoCA.Ode42.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode42.ode = he.h.m8_en_US_goadedes.heHE.EisakikoaKyrie.ode
+hoCA.Ode42.mode = he.h.m8_en_US_goadedes.heHE.EisakikoaKyrie.mode
 hoCA.Ode42.melody = he.h.m8_en_US_goadedes.heHE.EisakikoaKyrie.name
 hoCA.Ode42.incipit = "Lady, see…"
 hoCA.Ode42.text = "Lady, see, my perpetual * illnesses enfeeble me. So I pray to you, * my physician, to encourage me, * for my soul’s depression is distressing me."
 
-hoCA.Ode43.ode = miscellanea_en_US_goadedes.misc.Ode4
-hoCA.Ode43.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode43.ode = he.h.m8_en_US_goadedes.heHE.EisakikoaKyrie.ode
+hoCA.Ode43.mode = he.h.m8_en_US_goadedes.heHE.EisakikoaKyrie.mode
 hoCA.Ode43.melody = he.h.m8_en_US_goadedes.heHE.EisakikoaKyrie.name
 hoCA.Ode43.incipit = "Rescue us…"
 hoCA.Ode43.text = "Rescue us who request your prayers, * Lady our physician, from the anxiety * that distractions and the many cares * of mundane and worldly life impose on us."
 
-hoCA.Ode44.ode = miscellanea_en_US_goadedes.misc.Ode4
-hoCA.Ode44.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode44.ode = he.h.m8_en_US_goadedes.heHE.EisakikoaKyrie.ode
+hoCA.Ode44.mode = he.h.m8_en_US_goadedes.heHE.EisakikoaKyrie.mode
 hoCA.Ode44.melody = he.h.m8_en_US_goadedes.heHE.EisakikoaKyrie.name
 hoCA.Ode44.incipit = "I offended…"
 hoCA.Ode44.text = "I offended your Son and God. * Lady our physician, pray Him to pardon me. * It was due to my own foolishness * that I fell into so many traps of sin."
@@ -130,26 +130,26 @@ hoCA.Ode5H.melody = he.h.m8_en_US_goadedes.heHE.FotisonImas.melody
 hoCA.Ode5H.incipit = he.h.m8_en_US_goadedes.heHE.FotisonImas.incipit
 hoCA.Ode5H.text = he.h.m8_en_US_goadedes.heHE.FotisonImas.text
 
-hoCA.Ode51.ode = miscellanea_en_US_goadedes.misc.Ode5
-hoCA.Ode51.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode51.ode = he.h.m8_en_US_goadedes.heHE.FotisonImas.ode
+hoCA.Ode51.mode = he.h.m8_en_US_goadedes.heHE.FotisonImas.mode
 hoCA.Ode51.melody = he.h.m8_en_US_goadedes.heHE.FotisonImas.name
 hoCA.Ode51.incipit = "Burdened are my soul…"
 hoCA.Ode51.text = "Burdened are my soul * and my body by my many sins. * I am completely unable to find peace. * O my Lady and physician, make me light again."
 
-hoCA.Ode52.ode = miscellanea_en_US_goadedes.misc.Ode5
-hoCA.Ode52.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode52.ode = he.h.m8_en_US_goadedes.heHE.FotisonImas.ode
+hoCA.Ode52.mode = he.h.m8_en_US_goadedes.heHE.FotisonImas.mode
 hoCA.Ode52.melody = he.h.m8_en_US_goadedes.heHE.FotisonImas.name
 hoCA.Ode52.incipit = "Bearing in myself…"
 hoCA.Ode52.text = "Bearing in myself * awful stigmas as a consequence * of my sinful deeds, I suffer now and pray: * O physician, cleanse my conscience of that malady."
 
-hoCA.Ode53.ode = miscellanea_en_US_goadedes.misc.Ode5
-hoCA.Ode53.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode53.ode = he.h.m8_en_US_goadedes.heHE.FotisonImas.ode
+hoCA.Ode53.mode = he.h.m8_en_US_goadedes.heHE.FotisonImas.mode
 hoCA.Ode53.melody = he.h.m8_en_US_goadedes.heHE.FotisonImas.name
 hoCA.Ode53.incipit = "Illness and disease…"
 hoCA.Ode53.text = "Illness and disease * are a martyrdom, requiring * mighty stamina and patience to succeed. * Holy Mother, my physician, grant these unto me."
 
-hoCA.Ode54.ode = miscellanea_en_US_goadedes.misc.Ode5
-hoCA.Ode54.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode54.ode = he.h.m8_en_US_goadedes.heHE.FotisonImas.ode
+hoCA.Ode54.mode = he.h.m8_en_US_goadedes.heHE.FotisonImas.mode
 hoCA.Ode54.melody = he.h.m8_en_US_goadedes.heHE.FotisonImas.name
 hoCA.Ode54.incipit = "Sordid thoughts…"
 hoCA.Ode54.text = "Sordid thoughts oppress * and weigh down my soul and intellect; * and my conscience is reproaching me for this. * O my Lady and physician, quickly rescue me."
@@ -160,26 +160,26 @@ hoCA.Ode6H.melody = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.melody
 hoCA.Ode6H.incipit = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.incipit
 hoCA.Ode6H.text = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.text
 
-hoCA.Ode61.ode = miscellanea_en_US_goadedes.misc.Ode6
-hoCA.Ode61.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode61.ode = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.ode
+hoCA.Ode61.mode = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.mode
 hoCA.Ode61.melody = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.name
 hoCA.Ode61.incipit = "My aches and pains…"
 hoCA.Ode61.text = "My aches and pains * enervate my soul as well * as my body, and my strength is declining. * I pray you, Lady physician, to give me * maternal blessings and prayers as a medicine, * through which in no time I will rise * from my bed and enjoy healthy life again."
 
-hoCA.Ode62.ode = miscellanea_en_US_goadedes.misc.Ode6
-hoCA.Ode62.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode62.ode = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.ode
+hoCA.Ode62.mode = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.mode
 hoCA.Ode62.melody = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.name
 hoCA.Ode62.incipit = "My sorry soul…"
 hoCA.Ode62.text = "My sorry soul * is depressed in hopelessness. * O my Lady and physician, uplift it. * For there is no human cure I can hope for. * I have exhausted all treatments of my disease. * So now I venerate and kiss * your sublime holy icon with love and tears."
 
-hoCA.Ode63.ode = miscellanea_en_US_goadedes.misc.Ode6
-hoCA.Ode63.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode63.ode = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.ode
+hoCA.Ode63.mode = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.mode
 hoCA.Ode63.melody = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.name
 hoCA.Ode63.incipit = "Your motherly…"
 hoCA.Ode63.text = "Your motherly * tender hand caressing me * with your favor is a heavenly sweetness. * Your sinful child is in pain, O physician. * Therefore I lift up my eyes and I gaze at you, * anticipating your divine * consolation with undoubting faith in you."
 
-hoCA.Ode64.ode = miscellanea_en_US_goadedes.misc.Ode6
-hoCA.Ode64.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode64.ode = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.ode
+hoCA.Ode64.mode = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.mode
 hoCA.Ode64.melody = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.name
 hoCA.Ode64.incipit = "Give health again…"
 hoCA.Ode64.text = "Give health again * to our youth and young adults, * who have fallen into substance addiction. * And hear the prayers of their desperate parents; * their supplications are mixed with abundant tears. * Lady physician, give the word, * and this terrible problem will go away."
@@ -199,7 +199,7 @@ hoCA.PostGospelGlory.melody = ""
 hoCA.PostGospelGlory.incipit = "At the intercession…"
 hoCA.PostGospelGlory.text = "At the intercession of our Lady physician, O Lord of mercy, blot out our many offenses."
 
-hoCA.PostGospelHymn1.mode = miscellanea_en_US_goadedes.misc.Mode6
+hoCA.PostGospelHymn1.mode = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.mode
 hoCA.PostGospelHymn1.melody = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.name
 hoCA.PostGospelHymn1.incipit = "…"
 hoCA.PostGospelHymn1.text = "As you saved the universe by your unusual childbirth, * O all-holy Virgin pure, * by your intercessions now to your Son and God, * save us and deliver us, for we are in anguish. * Give us health and full recovery; * drive away illnesses, * and relieve our souls with tranquility. * Except for you, immaculate * Lady our physician, who pray for us, * no one else can save us. * So please provide us your maternal care, * and we will honor your ven’rable * icon with a faithful kiss."
@@ -210,26 +210,26 @@ hoCA.Ode7H.melody = he.h.m8_en_US_goadedes.heHE.OiEkTisIoudaias.melody
 hoCA.Ode7H.incipit = he.h.m8_en_US_goadedes.heHE.OiEkTisIoudaias.incipit
 hoCA.Ode7H.text = he.h.m8_en_US_goadedes.heHE.OiEkTisIoudaias.text
 
-hoCA.Ode71.ode = miscellanea_en_US_goadedes.misc.Ode7
-hoCA.Ode71.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode71.ode = he.h.m8_en_US_goadedes.heHE.OiEkTisIoudaias.ode
+hoCA.Ode71.mode = he.h.m8_en_US_goadedes.heHE.OiEkTisIoudaias.mode
 hoCA.Ode71.melody = he.h.m8_en_US_goadedes.heHE.OiEkTisIoudaias.name
 hoCA.Ode71.incipit = "Having sown…"
 hoCA.Ode71.text = "Having sown many passions, * I am reaping the fruits of diseases they produce. * And therefore I implore you, * O Lady, my physician, * for relief from my suffering. * Cure me, and I will revere your venerable icon."
 
-hoCA.Ode72.ode = miscellanea_en_US_goadedes.misc.Ode7
-hoCA.Ode72.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode72.ode = he.h.m8_en_US_goadedes.heHE.OiEkTisIoudaias.ode
+hoCA.Ode72.mode = he.h.m8_en_US_goadedes.heHE.OiEkTisIoudaias.mode
 hoCA.Ode72.melody = he.h.m8_en_US_goadedes.heHE.OiEkTisIoudaias.name
 hoCA.Ode72.incipit = "Holy Mother…"
 hoCA.Ode72.text = "Holy Mother, my Lady * and physician, my soul suffers from anxiety. * I am your lowly servant. * Give peace to me, I pray you, * and enduring tranquility; * and with a kiss I will venerate your holy icon."
 
-hoCA.Ode73.ode = miscellanea_en_US_goadedes.misc.Ode7
-hoCA.Ode73.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode73.ode = he.h.m8_en_US_goadedes.heHE.OiEkTisIoudaias.ode
+hoCA.Ode73.mode = he.h.m8_en_US_goadedes.heHE.OiEkTisIoudaias.mode
 hoCA.Ode73.melody = he.h.m8_en_US_goadedes.heHE.OiEkTisIoudaias.name
 hoCA.Ode73.incipit = "O my Lady…"
 hoCA.Ode73.text = "O my Lady physician, * I implore you to cure me, for I am paralyzed * by gravity of illness, * rendering me unable * to stand up or get out of bed. * I pray you give me your gift as medicine to heal me."
 
-hoCA.Ode74.ode = miscellanea_en_US_goadedes.misc.Ode7
-hoCA.Ode74.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode74.ode = he.h.m8_en_US_goadedes.heHE.OiEkTisIoudaias.ode
+hoCA.Ode74.mode = he.h.m8_en_US_goadedes.heHE.OiEkTisIoudaias.mode
 hoCA.Ode74.melody = he.h.m8_en_US_goadedes.heHE.OiEkTisIoudaias.name
 hoCA.Ode74.incipit = "O my Lady physician…"
 hoCA.Ode74.text = "O my Lady physician, * my unhappy existence has suffered the effects * of hopelessness and sorrow. * My life on earth is gloomy, * very bleak like the darkest night. * Grant me the light of the hope of Christ my Lord and Savior."
@@ -240,26 +240,26 @@ hoCA.Ode8H.melody = he.h.m8_en_US_goadedes.heHE.TonVasileaTonOuranon.melody
 hoCA.Ode8H.incipit = he.h.m8_en_US_goadedes.heHE.TonVasileaTonOuranon.incipit
 hoCA.Ode8H.text = he.h.m8_en_US_goadedes.heHE.TonVasileaTonOuranon.text
 
-hoCA.Ode81.ode = miscellanea_en_US_goadedes.misc.Ode8
-hoCA.Ode81.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode81.ode = he.h.m8_en_US_goadedes.heHE.TonVasileaTonOuranon.ode
+hoCA.Ode81.mode = he.h.m8_en_US_goadedes.heHE.TonVasileaTonOuranon.mode
 hoCA.Ode81.melody = he.h.m8_en_US_goadedes.heHE.TonVasileaTonOuranon.name
 hoCA.Ode81.incipit = "Set right my thinking…"
 hoCA.Ode81.text = "Set right my thinking, * which leans contrary to nature, * that my actions be according to nature, * by your supplications, O Lady my physician."
 
-hoCA.Ode82.ode = miscellanea_en_US_goadedes.misc.Ode8
-hoCA.Ode82.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode82.ode = he.h.m8_en_US_goadedes.heHE.TonVasileaTonOuranon.ode
+hoCA.Ode82.mode = he.h.m8_en_US_goadedes.heHE.TonVasileaTonOuranon.mode
 hoCA.Ode82.melody = he.h.m8_en_US_goadedes.heHE.TonVasileaTonOuranon.name
 hoCA.Ode82.incipit = "Erase the sinful…"
 hoCA.Ode82.text = "Erase the sinful * ideas crippling my thinking, * and deliver me from scandals, O physician, * so that I may live single-heartedly, O Lady."
 
-hoCA.Ode83.ode = miscellanea_en_US_goadedes.misc.Ode8
-hoCA.Ode83.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode83.ode = he.h.m8_en_US_goadedes.heHE.TonVasileaTonOuranon.ode
+hoCA.Ode83.mode = he.h.m8_en_US_goadedes.heHE.TonVasileaTonOuranon.mode
 hoCA.Ode83.melody = he.h.m8_en_US_goadedes.heHE.TonVasileaTonOuranon.name
 hoCA.Ode83.incipit = "Remove the searing…"
 hoCA.Ode83.text = "Remove the searing * constant reproach of my conscience. * O my Lady and physician, count me worthy * to receive the peace of Christ that comes through virtue."
 
-hoCA.Ode84.ode = miscellanea_en_US_goadedes.misc.Ode8
-hoCA.Ode84.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode84.ode = he.h.m8_en_US_goadedes.heHE.TonVasileaTonOuranon.ode
+hoCA.Ode84.mode = he.h.m8_en_US_goadedes.heHE.TonVasileaTonOuranon.mode
 hoCA.Ode84.melody = he.h.m8_en_US_goadedes.heHE.TonVasileaTonOuranon.name
 hoCA.Ode84.incipit = "All-holy Lady…"
 hoCA.Ode84.text = "All-holy Lady * and my physician, embrace me * with your prayers, and guarantee my salvation, * for I am in pain and in serious condition."
@@ -270,26 +270,26 @@ hoCA.Ode9H.melody = he.h.m8_en_US_goadedes.heHE.KyriosTheotokon.melody
 hoCA.Ode9H.incipit = he.h.m8_en_US_goadedes.heHE.KyriosTheotokon.incipit
 hoCA.Ode9H.text = he.h.m8_en_US_goadedes.heHE.KyriosTheotokon.text
 
-hoCA.Ode91.ode = miscellanea_en_US_goadedes.misc.Ode9
-hoCA.Ode91.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode91.ode = he.h.m8_en_US_goadedes.heHE.KyriosTheotokon.ode
+hoCA.Ode91.mode = he.h.m8_en_US_goadedes.heHE.KyriosTheotokon.mode
 hoCA.Ode91.melody = he.h.m8_en_US_goadedes.heHE.KyriosTheotokon.name
 hoCA.Ode91.incipit = "Physician of the faithful…"
 hoCA.Ode91.text = "Physician of the faithful * who extol you, Lady, * expel diseases and every infirmity * of soul and body and grant us the health we all desire."
 
-hoCA.Ode92.ode = miscellanea_en_US_goadedes.misc.Ode9
-hoCA.Ode92.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode92.ode = he.h.m8_en_US_goadedes.heHE.KyriosTheotokon.ode
+hoCA.Ode92.mode = he.h.m8_en_US_goadedes.heHE.KyriosTheotokon.mode
 hoCA.Ode92.melody = he.h.m8_en_US_goadedes.heHE.KyriosTheotokon.name
 hoCA.Ode92.incipit = "Humanely, my physician…"
 hoCA.Ode92.text = "Humanely, my physician, * pray for me, O Lady, * and from my soul drive away clouds of hopelessness, * so that the joy of the Master forever gladden me."
 
-hoCA.Ode93.ode = miscellanea_en_US_goadedes.misc.Ode9
-hoCA.Ode93.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode93.ode = he.h.m8_en_US_goadedes.heHE.KyriosTheotokon.ode
+hoCA.Ode93.mode = he.h.m8_en_US_goadedes.heHE.KyriosTheotokon.mode
 hoCA.Ode93.melody = he.h.m8_en_US_goadedes.heHE.KyriosTheotokon.name
 hoCA.Ode93.incipit = "I pray you…"
 hoCA.Ode93.text = "I pray you, my physician, * make it beneficial * to bear the cross of my illness with gratitude. * O Lady, grant us to worship and praise the Lord of all."
 
-hoCA.Ode94.ode = miscellanea_en_US_goadedes.misc.Ode9
-hoCA.Ode94.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoCA.Ode94.ode = he.h.m8_en_US_goadedes.heHE.KyriosTheotokon.ode
+hoCA.Ode94.mode = he.h.m8_en_US_goadedes.heHE.KyriosTheotokon.mode
 hoCA.Ode94.melody = he.h.m8_en_US_goadedes.heHE.KyriosTheotokon.name
 hoCA.Ode94.incipit = "My Lady and physician…"
 hoCA.Ode94.text = "My Lady and physician * and our loving Mother, * cure all diseases of body and soul alike; * and grant that we, as your children, may dwell in Paradise."
@@ -310,7 +310,7 @@ hoCA.Meg06.melody = he.h.m6_en_US_goadedes.heHE.TinTimioteran.name
 hoCA.Meg06.incipit = "Mentally we venerate…"
 hoCA.Meg06.text = "Mentally we venerate your divine * icon of Our Lady the Physician, O Virgin pure. * Never cease imploring your Son and sweetest Jesus, * to grant us all the privilege to enter Paradise."
 
-hoCA.Troparion1.mode = miscellanea_en_US_goadedes.misc.Mode2
+hoCA.Troparion1.mode = he.a.m2_en_US_goadedes.heAU.OteEkTouXylou.mode
 hoCA.Troparion1.melody = he.a.m2_en_US_goadedes.heAU.OteEkTouXylou.name
 hoCA.Troparion1.incipit = "Free us…"
 hoCA.Troparion1.text = "Free us, who are kissing your sublime * icon, Our Lady the Physician, from every illness, we pray. * Grant good health to everyone who humbly asks you with faith. * Bless their lives and their families, by your intercessions * to your Son, our Savior Christ who is benevolent, * so that we may gratefully honor * you, who’s womb was wider than heaven, * and who are a haven for us Christians all."

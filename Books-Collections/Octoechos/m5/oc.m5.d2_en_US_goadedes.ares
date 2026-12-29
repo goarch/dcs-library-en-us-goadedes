@@ -2,39 +2,39 @@ A_Resource_Whose_Name = oc.m5.d2_en_US_goadedes
 
 ocBK.ModeNaked = miscellanea_en_US_goadedes.misc.Mode5.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.Stichera1.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera1.greekmelody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.greekname
 ocVE.Stichera1.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera1.incipit = "…"
 ocVE.Stichera1.text = ""
 
-ocVE.Stichera2.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.Stichera2.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera2.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera2.incipit = "…"
 ocVE.Stichera2.text = ""
 
-ocVE.Stichera3.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.Stichera3.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera3.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera3.incipit = "…"
 ocVE.Stichera3.text = ""
 
-ocVE.Stichera4.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.Stichera4.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera4.greekmelody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.greekname
 ocVE.Stichera4.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera4.incipit = "…"
 ocVE.Stichera4.text = ""
 
-ocVE.Stichera5.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.Stichera5.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera5.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.Stichera6.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera6.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera6.incipit = "…"
 ocVE.Stichera6.text = ""
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.SticTheotokion.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocVE.SticTheotokion.greekmelody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.greekname
 ocVE.SticTheotokion.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocVE.SticTheotokion.incipit = "…"
@@ -75,7 +75,7 @@ ocMA.Kathisma12.melody = ""
 ocMA.Kathisma12.incipit = "What is here is fleeting…"
 ocMA.Kathisma12.text = "What is here is fleeting, what is there is eternal. I see the court of justice and the Judge on His throne, and I am dreading the verdict. O my soul, repent with all seriousness, for no one can pardon the final judgment."
 
-ocMA.Kathisma13.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMA.Kathisma13.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma13.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma13.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma13.incipit = "…"
@@ -96,7 +96,7 @@ ocMA.Kathisma23.melody = ""
 ocMA.Kathisma23.incipit = "All-lauded Lady, holier…"
 ocMA.Kathisma23.text = "All-lauded Lady, holier than the Cherubim, and higher than the heavens, we sinners who confess the truth, that you are Theotokos, have you as our protection and salvation, whenever we are tempted. We pray you never cease to intercede on our behalf, for you are the strength and the refuge of our souls."
 
-ocMA.Kathisma31.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMA.Kathisma31.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma31.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma31.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma31.incipit = "I imagine the terrifying trial…"
@@ -107,7 +107,7 @@ ocMA.Kathisma32.melody = ""
 ocMA.Kathisma32.incipit = "The medaled Martyrs’ commemoration…"
 ocMA.Kathisma32.text = "The medaled Martyrs’ commemoration is splendid today, for it is illumined with a heavenly light. The chorus of Angels is celebrating, and the human race is also observing the feast. And therefore they intercede with the Lord, to have mercy on our souls."
 
-ocMA.Kathisma33.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMA.Kathisma33.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma33.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma33.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma33.incipit = "Angel Gabriel mystically…"

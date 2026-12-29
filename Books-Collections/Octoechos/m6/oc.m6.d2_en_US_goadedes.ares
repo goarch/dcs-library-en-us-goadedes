@@ -2,45 +2,45 @@ A_Resource_Whose_Name = oc.m6.d2_en_US_goadedes
 
 ocBK.ModeNaked = miscellanea_en_US_goadedes.misc.Mode6.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocVE.Stichera1.mode = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.mode
 ocVE.Stichera1.greekmelody = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.greekname
 ocVE.Stichera1.melody = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.name
 ocVE.Stichera1.incipit = "…"
 ocVE.Stichera1.text = ""
 
-ocVE.Stichera2.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocVE.Stichera2.mode = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.mode
 ocVE.Stichera2.melody = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.name
 ocVE.Stichera2.incipit = "…"
 ocVE.Stichera2.text = ""
 
-ocVE.Stichera3.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocVE.Stichera3.mode = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.mode
 ocVE.Stichera3.melody = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.name
 ocVE.Stichera3.incipit = "…"
 ocVE.Stichera3.text = ""
 
-ocVE.Stichera4.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocVE.Stichera4.mode = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.mode
 ocVE.Stichera4.greekmelody = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.greekname
 ocVE.Stichera4.melody = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.name
 ocVE.Stichera4.incipit = "The angelic choirs…"
 ocVE.Stichera4.text = "The angelic choirs sing to You with unceasing voices * festal hymns eternally * glorifying You, O Lord most benevolent. * Lucidly they can see Your most handsome beauty. * Permeated with Your radiance, * they never vacillate, never tend toward things inferior, * but rather looking up they move steadily towards what is higher yet. * As they are receiving with gratitude the blessed rays of light, * they intercede with great confidence, praying on behalf of our souls."
 
-ocVE.Stichera5.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocVE.Stichera5.mode = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.mode
 ocVE.Stichera5.melody = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocVE.Stichera6.mode = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.mode
 ocVE.Stichera6.melody = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.name
 ocVE.Stichera6.incipit = "…"
 ocVE.Stichera6.text = ""
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocVE.SticTheotokion.mode = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.mode
 ocVE.SticTheotokion.greekmelody = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.greekname
 ocVE.SticTheotokion.melody = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.name
 ocVE.SticTheotokion.incipit = "…"
 ocVE.SticTheotokion.text = ""
 
-ocVE.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocVE.Aposticha1.mode = he.a.m6_en_US_goadedes.heAU.TriimerosAnestis.mode
 ocVE.Aposticha1.greekmelody = he.a.m6_en_US_goadedes.heAU.TriimerosAnestis.greekname
 ocVE.Aposticha1.melody = he.a.m6_en_US_goadedes.heAU.TriimerosAnestis.name
 ocVE.Aposticha1.incipit = "O Master, I have not attained…"
@@ -76,7 +76,7 @@ ocMA.Kathisma12.melody = ""
 ocMA.Kathisma12.incipit = "When You sit to pass…"
 ocMA.Kathisma12.text = "When You sit to pass righteous judgment, in the valley of weeping, in the place You appointed, O merciful Master, please do not make public the sins I committed in private, please do not embarrass me in the presence of the Angels. I beg You, spare me, O God, and have mercy on me!"
 
-ocMA.Kathisma13.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocMA.Kathisma13.mode = he.a.m6_en_US_goadedes.heAU.ElpisTouKosmouAgathi.mode
 ocMA.Kathisma13.greekmelody = he.a.m6_en_US_goadedes.heAU.ElpisTouKosmouAgathi.greekname
 ocMA.Kathisma13.melody = he.a.m6_en_US_goadedes.heAU.ElpisTouKosmouAgathi.name
 ocMA.Kathisma13.incipit = "…"
@@ -97,7 +97,7 @@ ocMA.Kathisma23.melody = ""
 ocMA.Kathisma23.incipit = "…"
 ocMA.Kathisma23.text = ""
 
-ocMA.Kathisma31.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocMA.Kathisma31.mode = he.a.m6_en_US_goadedes.heAU.ElpisTouKosmouAgathi.mode
 ocMA.Kathisma31.greekmelody = he.a.m6_en_US_goadedes.heAU.ElpisTouKosmouAgathi.greekname
 ocMA.Kathisma31.melody = he.a.m6_en_US_goadedes.heAU.ElpisTouKosmouAgathi.name
 ocMA.Kathisma31.incipit = "…"
@@ -603,32 +603,32 @@ ocMA.ApolTheotokion.melody = ""
 ocMA.ApolTheotokion.incipit = oc.m6.d2_en_US_goadedes.ocMA.AposTheotokion.incipit
 ocMA.ApolTheotokion.text = oc.m6.d2_en_US_goadedes.ocMA.AposTheotokion.text
 
-ocLI.Beatitudes1.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocLI.Beatitudes1.mode = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.mode
 ocLI.Beatitudes1.melody = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.name
 ocLI.Beatitudes1.incipit = oc.m6.d1_en_US_goadedes.ocLI.Beatitudes1.incipit
 ocLI.Beatitudes1.text = oc.m6.d1_en_US_goadedes.ocLI.Beatitudes1.text
 
-ocLI.Beatitudes2.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocLI.Beatitudes2.mode = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.mode
 ocLI.Beatitudes2.melody = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.name
 ocLI.Beatitudes2.incipit = "…"
 ocLI.Beatitudes2.text = ""
 
-ocLI.Beatitudes3.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocLI.Beatitudes3.mode = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.mode
 ocLI.Beatitudes3.melody = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.name
 ocLI.Beatitudes3.incipit = "…"
 ocLI.Beatitudes3.text = ""
 
-ocLI.Beatitudes4.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocLI.Beatitudes4.mode = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.mode
 ocLI.Beatitudes4.melody = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.name
 ocLI.Beatitudes4.incipit = "…"
 ocLI.Beatitudes4.text = ""
 
-ocLI.BeatitudesTr.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocLI.BeatitudesTr.mode = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.mode
 ocLI.BeatitudesTr.melody = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.name
 ocLI.BeatitudesTr.incipit = "…"
 ocLI.BeatitudesTr.text = ""
 
-ocLI.BeatitudesT.mode = miscellanea_en_US_goadedes.misc.Mode6
+ocLI.BeatitudesT.mode = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.mode
 ocLI.BeatitudesT.melody = he.h.m6_en_US_goadedes.heHE.IToChaireDiAngelou.name
 ocLI.BeatitudesT.incipit = "…"
 ocLI.BeatitudesT.text = ""
@@ -637,7 +637,7 @@ ocLI.MM.Beatitudes1234TrTas78910GB.text = properties_en_US_goadedes.media.key
 
 //Octoechos in Triodion
 
-octrVE.Stichera1.mode = miscellanea_en_US_goadedes.misc.Mode6
+octrVE.Stichera1.mode = he.a.m6_en_US_goadedes.heAU.TriimerosAnestis.mode
 octrVE.Stichera1.greekmelody = he.a.m6_en_US_goadedes.heAU.TriimerosAnestis.greekname
 octrVE.Stichera1.melody = he.a.m6_en_US_goadedes.heAU.TriimerosAnestis.name
 octrVE.Stichera1.incipit = oc.m6.d2_en_US_goadedes.ocVE.Aposticha1.incipit

@@ -2,34 +2,34 @@ A_Resource_Whose_Name = oc.m7.d3_en_US_goadedes
 
 ocBK.ModeNaked = miscellanea_en_US_goadedes.misc.Mode7.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_goadedes.misc.Mode7
+ocVE.Stichera1.mode = he.a.m7_en_US_goadedes.heAU.SimeronGrigoreiOIoudas.mode
 ocVE.Stichera1.greekmelody = he.a.m7_en_US_goadedes.heAU.SimeronGrigoreiOIoudas.greekname
 ocVE.Stichera1.melody = he.a.m7_en_US_goadedes.heAU.SimeronGrigoreiOIoudas.name
 ocVE.Stichera1.incipit = "…"
 ocVE.Stichera1.text = ""
 
-ocVE.Stichera2.mode = miscellanea_en_US_goadedes.misc.Mode7
+ocVE.Stichera2.mode = he.a.m7_en_US_goadedes.heAU.SimeronGrigoreiOIoudas.mode
 ocVE.Stichera2.melody = he.a.m7_en_US_goadedes.heAU.SimeronGrigoreiOIoudas.name
 ocVE.Stichera2.incipit = "…"
 ocVE.Stichera2.text = ""
 
-ocVE.Stichera3.mode = miscellanea_en_US_goadedes.misc.Mode7
+ocVE.Stichera3.mode = he.a.m7_en_US_goadedes.heAU.SimeronGrigoreiOIoudas.mode
 ocVE.Stichera3.melody = he.a.m7_en_US_goadedes.heAU.SimeronGrigoreiOIoudas.name
 ocVE.Stichera3.incipit = "…"
 ocVE.Stichera3.text = ""
 
-ocVE.Stichera4.mode = miscellanea_en_US_goadedes.misc.Mode7
+ocVE.Stichera4.mode = he.a.m7_en_US_goadedes.heAU.KatafronisantesPanton.mode
 ocVE.Stichera4.greekmelody = he.a.m7_en_US_goadedes.heAU.KatafronisantesPanton.greekname
 ocVE.Stichera4.melody = he.a.m7_en_US_goadedes.heAU.KatafronisantesPanton.name
 ocVE.Stichera4.incipit = "O wise Forerunner…"
 ocVE.Stichera4.text = "O wise Forerunner, with your words, sacredly escorting the Church of Christ, * you presented her as an all-blameless bride to Him; * and to the Master you presented her as obedient. * Now that you have power, we pray you, * protect and defend the Church. * Blessed John, be her champion. * We implore you, O Baptist, that you rescue her from the devil’s wickedness."
 
-ocVE.Stichera5.mode = miscellanea_en_US_goadedes.misc.Mode7
+ocVE.Stichera5.mode = he.a.m7_en_US_goadedes.heAU.KatafronisantesPanton.mode
 ocVE.Stichera5.melody = he.a.m7_en_US_goadedes.heAU.KatafronisantesPanton.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_goadedes.misc.Mode7
+ocVE.Stichera6.mode = he.a.m7_en_US_goadedes.heAU.KatafronisantesPanton.mode
 ocVE.Stichera6.melody = he.a.m7_en_US_goadedes.heAU.KatafronisantesPanton.name
 ocVE.Stichera6.incipit = "…"
 ocVE.Stichera6.text = ""
@@ -54,7 +54,7 @@ ocVE.Aposticha3.melody = ""
 ocVE.Aposticha3.incipit = "Holy martyr saints…"
 ocVE.Aposticha3.text = "Holy martyr saints, who competed well and were crowned as victors, intercede with the Lord for us, that He have mercy on our souls."
 
-ocVE.AposTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode7
+ocVE.AposTheotokion.mode = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.mode
 ocVE.AposTheotokion.greekmelody = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.greekname
 ocVE.AposTheotokion.melody = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.name
 ocVE.AposTheotokion.incipit = "…"
@@ -639,25 +639,25 @@ ocMA.Aposticha1.melody = ""
 ocMA.Aposticha1.incipit = oc.m7.d2_en_US_goadedes.ocMA.Aposticha1.incipit
 ocMA.Aposticha1.text = oc.m7.d2_en_US_goadedes.ocMA.Aposticha1.text
 
-ocMA.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode7
+ocMA.Aposticha2.mode = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.mode
 ocMA.Aposticha2.greekmelody = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.greekname
 ocMA.Aposticha2.melody = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.name
 ocMA.Aposticha2.incipit = oc.m7.d2_en_US_goadedes.ocMA.Aposticha2.incipit
 ocMA.Aposticha2.text = oc.m7.d2_en_US_goadedes.ocMA.Aposticha2.text
 
-ocMA.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode7
+ocMA.Aposticha3.mode = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.mode
 ocMA.Aposticha3.greekmelody = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.greekname
 ocMA.Aposticha3.melody = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.name
 ocMA.Aposticha3.incipit = "…"
 ocMA.Aposticha3.text = ""
 
-ocMA.AposTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode7
+ocMA.AposTheotokion.mode = he.a.m7_en_US_goadedes.heAU.SimeronGrigoreiOIoudas.mode
 ocMA.AposTheotokion.greekmelody = he.a.m7_en_US_goadedes.heAU.SimeronGrigoreiOIoudas.greekname
 ocMA.AposTheotokion.melody = he.a.m7_en_US_goadedes.heAU.SimeronGrigoreiOIoudas.name
 ocMA.AposTheotokion.incipit = "John, who is called the voice…"
 ocMA.AposTheotokion.text = "John, who is called the voice of the Logos, * found the chance to proclaim as God * the One in your womb, when in the barren womb he heard * the voice of your greeting, O Virgin who found favor. * He called you the Mother of the Lord, using his mother’s voice, * through her compensating for his physical deficiencies, * and his undeveloped tongue, * by means of which ideas are verbalized."
 
-ocMA.ApolTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode7
+ocMA.ApolTheotokion.mode = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.mode
 ocMA.ApolTheotokion.greekmelody = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.greekname
 ocMA.ApolTheotokion.melody = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.name
 ocMA.ApolTheotokion.incipit = oc.m7.d3_en_US_goadedes.ocVE.AposTheotokion.incipit

@@ -23,34 +23,34 @@ meHO.commemorations = ""
 meHO.note1 = rubrical_en_US_goadedes.ru.HolidayWineOil
 meHO.note2 = ""
 
-meVE.Stichera01.mode = miscellanea_en_US_goadedes.misc.Mode4
+meVE.Stichera01.mode = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.mode
 meVE.Stichera01.greekmelody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.greekname
 meVE.Stichera01.melody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.name
 meVE.Stichera01.incipit = "You encountered…"
 meVE.Stichera01.text = "You encountered life-threatening persecutions courageously, * O St. Athanasius, and spoke the words of God * until you drove out the heresy of blasphemous Arius * and you safeguarded your flock, * by declaring the Orthodox homoousion, * that the Son and the Spirit are in essence consubstantial with the Father, * all-holy thrice-blessed Hierarch."
 
-meVE.Stichera02.mode = miscellanea_en_US_goadedes.misc.Mode4
+meVE.Stichera02.mode = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.mode
 meVE.Stichera02.melody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.name
 meVE.Stichera02.incipit = "Athanasius, with brilliant lights…"
 meVE.Stichera02.text = "Athanasius, with brilliant lights of your words you enlightened those * who were in the dark and dispelled all heresy. * And as a genuine shepherd of your flock you unflinchingly * risked your life in the defense * of the Faith, O all-honored Saint, pillar and support * of the Orthodox Church of Christ. And therefore we rejoice as we assemble * to sing our hymns and to honor you."
 
-meVE.Stichera03.mode = miscellanea_en_US_goadedes.misc.Mode4
+meVE.Stichera03.mode = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.mode
 meVE.Stichera03.melody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.name
 meVE.Stichera03.incipit = "You persistently exercised…"
 meVE.Stichera03.text = "You persistently exercised every virtue, O godly Saint. * The Spirit anointed you with His holy oil, * and thus He made you a genuine shepherd of the flock of Christ * and a consecrated priest, * who defended the Orthodox Faith emphatically. * Now the Church everywhere is celebrating your memorial, O father, * and thus the Savior is glorified."
 
-meVE.Stichera04.mode = miscellanea_en_US_goadedes.misc.Mode4
+meVE.Stichera04.mode = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.mode
 meVE.Stichera04.greekmelody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.greekname
 meVE.Stichera04.melody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.name
 meVE.Stichera04.incipit = "All the fuel of the heresies…"
 meVE.Stichera04.text = "All the fuel of the heresies is burned up as if underbrush * by your theological doctrines as by fire. * The wayward hosts of the heretics are drowned in the open sea * of your deep theology. * And the Orthodox Church of Christ is adorned each day * by your treatises of dogmatic wisdom, O all-blessed father Cyril, * and she extols you resoundingly."
 
-meVE.Stichera05.mode = miscellanea_en_US_goadedes.misc.Mode4
+meVE.Stichera05.mode = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.mode
 meVE.Stichera05.melody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.name
 meVE.Stichera05.incipit = "Now the Orthodox Church…"
 meVE.Stichera05.text = "Now the Orthodox Church of Christ is adorned by your eloquence, * holy father Cyril, in many written works. * She is exquisitely beautified, possessing your treatises; * and she celebrates with joy * your all-holy and venerable memory today. * You are truly a pillar and the glory of the Fathers, for you championed * the holy Council of Ephesus."
 
-meVE.Stichera06.mode = miscellanea_en_US_goadedes.misc.Mode4
+meVE.Stichera06.mode = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.mode
 meVE.Stichera06.melody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.name
 meVE.Stichera06.incipit = "Father Cyril…"
 meVE.Stichera06.text = "Father Cyril, you chased away from the Church the noetic wolves * with correct theology like a shepherd’s staff, * and you surrounded her with a wall and fortress of Orthodox * teachings and inspired words, * and to Christ you presented her wholly safe and sound. * Now entreat Him to rescue us from dangers as we loyally now honor * your ever-venerable memory."
@@ -99,18 +99,18 @@ meVE.LityGlory.melody = ""
 meVE.LityGlory.incipit = "Everyone on earth…"
 meVE.LityGlory.text = "Everyone on earth, come and let us celebrate the memory of our wise and erudite teachers, Athanasius and Cyril! They were like wrestlers, worthy of God, and faithful defenders of the truth who, possessing the Orthodox frame of mind, opposed invisible and visible enemies. For this the King of all in heaven awarded them halos of immortality. And now they join the hosts of Angels, singing the thrice-holy hymn, unceasingly extolling God, the Trinity one in essence."
 
-meVE.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode5
+meVE.Aposticha1.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 meVE.Aposticha1.greekmelody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.greekname
 meVE.Aposticha1.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 meVE.Aposticha1.incipit = "Duo of holy Bishops…"
 meVE.Aposticha1.text = "Duo of holy Bishops, rejoice! * You are the Church’s mighty bulwarks defending her, * the pillars of Orthodoxy, for the believers a firm * footing, and the downfall of the heretics. * You guided the flock of Christ with your dogmas inspired by God. * You fed the people with the virtues that you attained. * You were fiery preachers proclaiming the grace of God. * And you declared the sacred laws of Christ to His complement. * You guide the faithful to heaven. You are like doorways of Paradise. * To Christ pray intently, and entreat that great mercy be sent down to our souls."
 
-meVE.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode5
+meVE.Aposticha2.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 meVE.Aposticha2.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 meVE.Aposticha2.incipit = "Duo of holy Hierarchs…"
 meVE.Aposticha2.text = "Duo of holy Hierarchs, rejoice! * You were like Angels here on earth who traversed on high. * You rescued the world from error. You are the joy of mankind, * teachers of the Christian peoples everywhere. * You championed the Logos. You were physicians and specialists, * curing diseases of the body and soul alike. * And the Holy Spirit made you ever-flowing streams, * watering the entire earth with words that were God-inspired. * Your theological teachings are most sublime and foundational. * To Christ pray intently, and entreat that great mercy be sent down to our souls."
 
-meVE.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode5
+meVE.Aposticha3.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 meVE.Aposticha3.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 meVE.Aposticha3.incipit = "Duo of sacred Teachers…"
 meVE.Aposticha3.text = "Duo of sacred Teachers, rejoice! * The brilliant sun of the terrestrial firmament, * like fiery rays emitted from God the Tri-solar light, * the blind and benighted see again through you. * And you are most excellent fragrant flowers of Paradise, * wise Athanasius, truly great in both name and deed, * godly Cyril, too, Alexandria’s Hierarchs, * tablets and volumes on which God inscribed His theology; * honey and milk of salvation, the jewels of wisdom and scholarship. * To Christ pray intently, and entreat that great mercy be given to our souls."
@@ -125,13 +125,13 @@ meVE.AposTheotokion.melody = ""
 meVE.AposTheotokion.incipit = oc.m8.d1_en_US_goadedes.ocVE.AposTheotokion.incipit
 meVE.AposTheotokion.text = oc.m8.d1_en_US_goadedes.ocVE.AposTheotokion.text
 
-meVE.Apolytikion1.mode = miscellanea_en_US_goadedes.misc.Mode3
+meVE.Apolytikion1.mode = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.mode
 meVE.Apolytikion1.greekmelody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.greekname
 meVE.Apolytikion1.melody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.name
 meVE.Apolytikion1.incipit = "Striving brilliantly…"
 meVE.Apolytikion1.text = "Striving brilliantly for Orthodoxy, and subduing all unorthodoxy, * you were honored with awards for your victories. * Enriching all with inspired theology, * your sacred writings profoundly adorn the Church. * O Athanasius and Cyril, you are now with Christ our God, * entreating Him to give to all the great mercy."
 
-meMA.Kathisma11.mode = miscellanea_en_US_goadedes.misc.Mode5
+meMA.Kathisma11.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 meMA.Kathisma11.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 meMA.Kathisma11.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 meMA.Kathisma11.incipit = "Let us rightly extol…"
@@ -142,24 +142,24 @@ meMA.Kathisma1T.melody = ""
 meMA.Kathisma1T.incipit = oc.m5.d1_en_US_goadedes.ocVE.ApolTheotokionVM.incipit
 meMA.Kathisma1T.text = oc.m5.d1_en_US_goadedes.ocVE.ApolTheotokionVM.text
 
-meMA.Kathisma21.mode = miscellanea_en_US_goadedes.misc.Mode3
+meMA.Kathisma21.mode = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.mode
 meMA.Kathisma21.greekmelody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.greekname
 meMA.Kathisma21.melody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.name
 meMA.Kathisma21.incipit = "You were shown to be…"
 meMA.Kathisma21.text = "You were shown to be the Church’s pillar and divine support, O Father Cyril. * For when you published your Twelve Chapters censuring * the wrong intent of Nestorius, you proclaimed * that the Son of the Virgin is truly God. * O preeminent orator, pray to Christ our God, * entreating Him to grant us the great mercy."
 
-meMA.Kathisma2T.mode = miscellanea_en_US_goadedes.misc.Mode3
+meMA.Kathisma2T.mode = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.mode
 meMA.Kathisma2T.melody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.name
 meMA.Kathisma2T.incipit = oc.m3.d5_en_US_goadedes.ocMA.Kathisma33.incipit
 meMA.Kathisma2T.text = oc.m3.d5_en_US_goadedes.ocMA.Kathisma33.text
 
-meMA.Kathisma31.mode = miscellanea_en_US_goadedes.misc.Mode1
+meMA.Kathisma31.mode = he.a.m1_en_US_goadedes.heAU.TonTafonSouSotir.mode
 meMA.Kathisma31.greekmelody = he.a.m1_en_US_goadedes.heAU.TonTafonSouSotir.greekname
 meMA.Kathisma31.melody = he.a.m1_en_US_goadedes.heAU.TonTafonSouSotir.name
 meMA.Kathisma31.incipit = "Let everyone extol…"
 meMA.Kathisma31.text = "Let everyone extol Athanasius and Cyril * with worthy hymns of praise, as good and trustworthy servants * of the all-holy Trinity and as champions of the Faith. * In the sea of their profound and godly perceptions * they prodigiously submerged the blithering army * of obstinate heretics."
 
-meMA.Kathisma3T.mode = miscellanea_en_US_goadedes.misc.Mode1
+meMA.Kathisma3T.mode = he.a.m1_en_US_goadedes.heAU.TonTafonSouSotir.mode
 meMA.Kathisma3T.melody = he.a.m1_en_US_goadedes.heAU.TonTafonSouSotir.name
 meMA.Kathisma3T.incipit = oc.m1.d1_en_US_goadedes.ocMA.Kathisma23.incipit
 meMA.Kathisma3T.text = oc.m1.d1_en_US_goadedes.ocMA.Kathisma23.text
@@ -192,8 +192,8 @@ meMA.C2.poet = poets_en_US_goadedes.po.IoannouTouDamaskinou
 meMA.C2.title = "Canon for St. Cyril."
 meMA.C2.verse = prayers_en_US_goadedes.pr.verse_SaintM.text
 
-meMA.Ode1C11.ode = miscellanea_en_US_goadedes.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode1C11.ode = he.h.m8_en_US_goadedes.heHE.ArmatilatinFarao.ode
+meMA.Ode1C11.mode = he.h.m8_en_US_goadedes.heHE.ArmatilatinFarao.mode
 meMA.Ode1C11.greekmelody = he.h.m8_en_US_goadedes.heHE.ArmatilatinFarao.greekname
 meMA.Ode1C11.melody = he.h.m8_en_US_goadedes.heHE.ArmatilatinFarao.notmetered
 meMA.Ode1C11.incipit = "As I praise…"
@@ -211,20 +211,20 @@ meMA.Ode1C13.melody = he.h.m8_en_US_goadedes.heHE.ArmatilatinFarao.notmetered
 meMA.Ode1C13.incipit = "O Athanasius…"
 meMA.Ode1C13.text = "O Athanasius, as is right, we weave a song for your glorious memory. Unable to extol you worthily, we beg your pardon, and pray that through you the abundant grace of the Spirit be given to us."
 
-meMA.Ode1C14.ode = miscellanea_en_US_goadedes.misc.Ode1
-meMA.Ode1C14.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode1C14.ode = he.h.m8_en_US_goadedes.heHE.ArmatilatinFarao.ode
+meMA.Ode1C14.mode = he.h.m8_en_US_goadedes.heHE.ArmatilatinFarao.mode
 meMA.Ode1C14.melody = he.h.m8_en_US_goadedes.heHE.ArmatilatinFarao.name
 meMA.Ode1C14.incipit = "…"
 meMA.Ode1C14.text = ""
 
-meMA.Ode1C1T.ode = miscellanea_en_US_goadedes.misc.Ode1
-meMA.Ode1C1T.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode1C1T.ode = he.h.m8_en_US_goadedes.heHE.ArmatilatinFarao.ode
+meMA.Ode1C1T.mode = he.h.m8_en_US_goadedes.heHE.ArmatilatinFarao.mode
 meMA.Ode1C1T.melody = he.h.m8_en_US_goadedes.heHE.ArmatilatinFarao.name
 meMA.Ode1C1T.incipit = "All generations…"
 meMA.Ode1C1T.text = "All generations call you blest, proclaiming glorious things concerning you, * as the only woman * who held God the Logos in her womb, remaining ever pure, * Mary Mother of God; therefore we the faithful all honor you * as our mighty champion after God."
 
-meMA.Ode1C21.ode = miscellanea_en_US_goadedes.misc.Ode1
-meMA.Ode1C21.mode = miscellanea_en_US_goadedes.misc.Mode4
+meMA.Ode1C21.ode = he.h.m4_en_US_goadedes.heHE.ThalassisToErythraion.ode
+meMA.Ode1C21.mode = he.h.m4_en_US_goadedes.heHE.ThalassisToErythraion.mode
 meMA.Ode1C21.greekmelody = he.h.m4_en_US_goadedes.heHE.ThalassisToErythraion.greekname
 meMA.Ode1C21.melody = he.h.m4_en_US_goadedes.heHE.ThalassisToErythraion.notmetered
 meMA.Ode1C21.incipit = "O Cyril, you received…"
@@ -248,8 +248,8 @@ meMA.Ode1C2T.melody = he.h.m4_en_US_goadedes.heHE.ThalassisToErythraion.notmeter
 meMA.Ode1C2T.incipit = "O Virgin Mother…"
 meMA.Ode1C2T.text = "O Virgin Mother, the first human being was beguiled, and he trespassed the Creator's commandment; and therefore he was cast out of Eden. Ruined and fallen as he was, when you conceived the Redeemer he was restored."
 
-meMA.Ode3C11.ode = miscellanea_en_US_goadedes.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode3C11.ode = he.h.m8_en_US_goadedes.heHE.OStereosasKatArchas.ode
+meMA.Ode3C11.mode = he.h.m8_en_US_goadedes.heHE.OStereosasKatArchas.mode
 meMA.Ode3C11.greekmelody = he.h.m8_en_US_goadedes.heHE.OStereosasKatArchas.greekname
 meMA.Ode3C11.melody = he.h.m8_en_US_goadedes.heHE.OStereosasKatArchas.notmetered
 meMA.Ode3C11.incipit = "All-blessed Athanasius…"
@@ -273,8 +273,8 @@ meMA.Ode3C1T.melody = he.h.m8_en_US_goadedes.heHE.OStereosasKatArchas.notmetered
 meMA.Ode3C1T.incipit = "O pure Theotokos…"
 meMA.Ode3C1T.text = "O pure Theotokos, Virgin undefiled, you became higher than the Cherubim and Seraphim, for you alone received the uncontainable God in your womb. Therefore, all we the faithful call you blessed."
 
-meMA.Ode3C21.ode = miscellanea_en_US_goadedes.misc.Ode3
-meMA.Ode3C21.mode = miscellanea_en_US_goadedes.misc.Mode4
+meMA.Ode3C21.ode = he.h.m4_en_US_goadedes.heHE.EffrainetaiEpiSoi.ode
+meMA.Ode3C21.mode = he.h.m4_en_US_goadedes.heHE.EffrainetaiEpiSoi.mode
 meMA.Ode3C21.greekmelody = he.h.m4_en_US_goadedes.heHE.EffrainetaiEpiSoi.greekname
 meMA.Ode3C21.melody = he.h.m4_en_US_goadedes.heHE.EffrainetaiEpiSoi.notmetered
 meMA.Ode3C21.incipit = "O Cyril…"
@@ -298,25 +298,25 @@ meMA.Ode3C2T.melody = he.h.m4_en_US_goadedes.heHE.EffrainetaiEpiSoi.notmetered
 meMA.Ode3C2T.incipit = "Archangel Gabriel…"
 meMA.Ode3C2T.text = "Archangel Gabriel announced the ineffable joy to you, saying, “Rejoice! God is well pleased to dwell in you.”"
 
-meMA.Kontakion1.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Kontakion1.mode = he.a.m2_en_US_goadedes.heAU.ToisTonAimatonSou.mode
 meMA.Kontakion1.greekmelody = he.a.m2_en_US_goadedes.heAU.ToisTonAimatonSou.greekname
 meMA.Kontakion1.melody = he.a.m2_en_US_goadedes.heAU.ToisTonAimatonSou.notmetered
 meMA.Kontakion1.incipit = "Planting the dogmas…"
 meMA.Kontakion1.text = "Planting the dogmas of Orthodoxy, you eradicated the weeds of heresy, multiplying the seed of the Faith, as it was watered by the Holy Spirit. Therefore we extol you, St. Athanasius."
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_goadedes.misc.Mode4
+meMA.Ode3Kathisma1.mode = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.greekname
 meMA.Ode3Kathisma1.melody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.name
 meMA.Ode3Kathisma1.incipit = "O Fathers…"
 meMA.Ode3Kathisma1.text = "O Fathers divinely wise and most illustrious stars * of the holy Church of Christ, you have enlightened the world * by your teachings inspired by God. * You have made the heresies of ungodly men to vanish, * and you have extinguished heated uproars of blasphemers. * As Hierarchs of Christ, intercede with Him to save our souls."
 
-meMA.Ode3KathismaT.mode = miscellanea_en_US_goadedes.misc.Mode4
+meMA.Ode3KathismaT.mode = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.mode
 meMA.Ode3KathismaT.melody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.name
 meMA.Ode3KathismaT.incipit = "O Mother of Christ our God…"
 meMA.Ode3KathismaT.text = "O Mother of Christ our God, all-lauded Virgin most pure, * perpetually virgin Mary, as the help and the hope * of Christian believers all, * rescue us from all danger and from various hardships. * With ardent faith and longing, we rely on your protection, * O Lady Theotokos, the only Bride of God."
 
-meMA.Ode4C11.ode = miscellanea_en_US_goadedes.misc.Ode4
-meMA.Ode4C11.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode4C11.ode = he.h.m8_en_US_goadedes.heHE.SyMouIschys.ode
+meMA.Ode4C11.mode = he.h.m8_en_US_goadedes.heHE.SyMouIschys.mode
 meMA.Ode4C11.greekmelody = he.h.m8_en_US_goadedes.heHE.SyMouIschys.greekname
 meMA.Ode4C11.melody = he.h.m8_en_US_goadedes.heHE.SyMouIschys.notmetered
 meMA.Ode4C11.incipit = "O Father…"
@@ -334,20 +334,20 @@ meMA.Ode4C13.melody = he.h.m8_en_US_goadedes.heHE.SyMouIschys.notmetered
 meMA.Ode4C13.incipit = "O Athanasius…"
 meMA.Ode4C13.text = "O Athanasius, by divine providence you were handed the rudder of the Church. Like and ax you eradicated all the soul-destructive chatter of the heretics like thorns; and you watered the seed of the word expertly cultivated it."
 
-meMA.Ode4C14.ode = miscellanea_en_US_goadedes.misc.Ode4
-meMA.Ode4C14.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode4C14.ode = he.h.m8_en_US_goadedes.heHE.SyMouIschys.ode
+meMA.Ode4C14.mode = he.h.m8_en_US_goadedes.heHE.SyMouIschys.mode
 meMA.Ode4C14.melody = he.h.m8_en_US_goadedes.heHE.SyMouIschys.name
 meMA.Ode4C14.incipit = "…"
 meMA.Ode4C14.text = ""
 
-meMA.Ode4C1T.ode = miscellanea_en_US_goadedes.misc.Ode4
-meMA.Ode4C1T.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode4C1T.ode = he.h.m8_en_US_goadedes.heHE.SyMouIschys.ode
+meMA.Ode4C1T.mode = he.h.m8_en_US_goadedes.heHE.SyMouIschys.mode
 meMA.Ode4C1T.melody = he.h.m8_en_US_goadedes.heHE.SyMouIschys.name
 meMA.Ode4C1T.incipit = "O Virgin Bride…"
 meMA.Ode4C1T.text = "O Virgin Bride, You are the boast of believers all. * You protect us Christians and you shelter us, for you are both harbor and a wall. * O all-blameless Lady, you bring petitions before your Son. * With faith and love we know you as the pure Theotokos, * and you save us from danger and tragedy."
 
-meMA.Ode4C21.ode = miscellanea_en_US_goadedes.misc.Ode4
-meMA.Ode4C21.mode = miscellanea_en_US_goadedes.misc.Mode4
+meMA.Ode4C21.ode = he.h.m4_en_US_goadedes.heHE.EparthentaSeIdousa.ode
+meMA.Ode4C21.mode = he.h.m4_en_US_goadedes.heHE.EparthentaSeIdousa.mode
 meMA.Ode4C21.greekmelody = he.h.m4_en_US_goadedes.heHE.EparthentaSeIdousa.greekname
 meMA.Ode4C21.melody = he.h.m4_en_US_goadedes.heHE.EparthentaSeIdousa.notmetered
 meMA.Ode4C21.incipit = "God-bearing Father…"
@@ -371,8 +371,8 @@ meMA.Ode4C2T.melody = he.h.m4_en_US_goadedes.heHE.EparthentaSeIdousa.notmetered
 meMA.Ode4C2T.incipit = "All-pure Mother…"
 meMA.Ode4C2T.text = "All-pure Mother of God, you ended the devastating tyranny of death when you conceived never-ending Life. Therefore we sing to you, “Rejoice, O Theotokos who are extolled by all!”"
 
-meMA.Ode5C11.ode = miscellanea_en_US_goadedes.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode5C11.ode = he.h.m8_en_US_goadedes.heHE.InaTiMeAposo.ode
+meMA.Ode5C11.mode = he.h.m8_en_US_goadedes.heHE.InaTiMeAposo.mode
 meMA.Ode5C11.greekmelody = he.h.m8_en_US_goadedes.heHE.InaTiMeAposo.greekname
 meMA.Ode5C11.melody = he.h.m8_en_US_goadedes.heHE.InaTiMeAposo.notmetered
 meMA.Ode5C11.incipit = "O blessed father…"
@@ -390,14 +390,14 @@ meMA.Ode5C13.melody = he.h.m8_en_US_goadedes.heHE.InaTiMeAposo.notmetered
 meMA.Ode5C13.incipit = "The Church of Christ…"
 meMA.Ode5C13.text = "The Church of Christ is blessed to have you, O wise Athanasius, as a truly great teacher of teachers, after the Apostles; for you elucidated the blameless doctrine of the Faith with unvarnished speech."
 
-meMA.Ode5C1T.ode = miscellanea_en_US_goadedes.misc.Ode5
-meMA.Ode5C1T.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode5C1T.ode = he.h.m8_en_US_goadedes.heHE.InaTiMeAposo.ode
+meMA.Ode5C1T.mode = he.h.m8_en_US_goadedes.heHE.InaTiMeAposo.mode
 meMA.Ode5C1T.melody = he.h.m8_en_US_goadedes.heHE.InaTiMeAposo.name
 meMA.Ode5C1T.incipit = "O all-pure holy…"
 meMA.Ode5C1T.text = "O all-pure holy Virgin, * when you speak to Christ you have maternal confidence. * Therefore we implore you to remember your kindred concern for us. * For we Christians have you, our gracious Lady, interceding * with your Son and our Lord, to forgive our sins."
 
-meMA.Ode5C21.ode = miscellanea_en_US_goadedes.misc.Ode5
-meMA.Ode5C21.mode = miscellanea_en_US_goadedes.misc.Mode4
+meMA.Ode5C21.ode = he.h.m4_en_US_goadedes.heHE.SyKyrieMouFos.ode
+meMA.Ode5C21.mode = he.h.m4_en_US_goadedes.heHE.SyKyrieMouFos.mode
 meMA.Ode5C21.greekmelody = he.h.m4_en_US_goadedes.heHE.SyKyrieMouFos.greekname
 meMA.Ode5C21.melody = he.h.m4_en_US_goadedes.heHE.SyKyrieMouFos.notmetered
 meMA.Ode5C21.incipit = "O Cyril…"
@@ -421,8 +421,8 @@ meMA.Ode5C2T.melody = he.h.m4_en_US_goadedes.heHE.SyKyrieMouFos.notmetered
 meMA.Ode5C2T.incipit = "All-holy Lady…"
 meMA.Ode5C2T.text = "All-holy Lady, icons of your holy face drive away demons and sanctify the faithful, for the salvation of our souls."
 
-meMA.Ode6C11.ode = miscellanea_en_US_goadedes.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode6C11.ode = he.h.m8_en_US_goadedes.heHE.IlasthitiMoiSotir.ode
+meMA.Ode6C11.mode = he.h.m8_en_US_goadedes.heHE.IlasthitiMoiSotir.mode
 meMA.Ode6C11.greekmelody = he.h.m8_en_US_goadedes.heHE.IlasthitiMoiSotir.greekname
 meMA.Ode6C11.melody = he.h.m8_en_US_goadedes.heHE.IlasthitiMoiSotir.notmetered
 meMA.Ode6C11.incipit = "Most wise Athanasius…"
@@ -440,14 +440,14 @@ meMA.Ode6C13.melody = he.h.m8_en_US_goadedes.heHE.IlasthitiMoiSotir.notmetered
 meMA.Ode6C13.incipit = "O Father…"
 meMA.Ode6C13.text = "O Father, anyone who wisely studies your writings must reasonably marvel at them, seeing how you prophetically refuted heresies that would arise in the future."
 
-meMA.Ode6C1T.ode = miscellanea_en_US_goadedes.misc.Ode6
-meMA.Ode6C1T.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode6C1T.ode = he.h.m8_en_US_goadedes.heHE.IlasthitiMoiSotir.ode
+meMA.Ode6C1T.mode = he.h.m8_en_US_goadedes.heHE.IlasthitiMoiSotir.mode
 meMA.Ode6C1T.melody = he.h.m8_en_US_goadedes.heHE.IlasthitiMoiSotir.name
 meMA.Ode6C1T.incipit = "May we, by your earnest…"
 meMA.Ode6C1T.text = "May we, by your earnest prayers, * avoid committing the grievous sins, * Mother of God, and attain * the divine enlightenment * of the Son of God, who was ineffably incarnate of you, O all-immaculate one."
 
-meMA.Ode6C21.ode = miscellanea_en_US_goadedes.misc.Ode6
-meMA.Ode6C21.mode = miscellanea_en_US_goadedes.misc.Mode4
+meMA.Ode6C21.ode = he.h.m4_en_US_goadedes.heHE.ThysoSoiMetaFonis.ode
+meMA.Ode6C21.mode = he.h.m4_en_US_goadedes.heHE.ThysoSoiMetaFonis.mode
 meMA.Ode6C21.greekmelody = he.h.m4_en_US_goadedes.heHE.ThysoSoiMetaFonis.greekname
 meMA.Ode6C21.melody = he.h.m4_en_US_goadedes.heHE.ThysoSoiMetaFonis.notmetered
 meMA.Ode6C21.incipit = "O Cyril, the initiate…"
@@ -471,7 +471,7 @@ meMA.Ode6C2T.melody = he.h.m4_en_US_goadedes.heHE.ThysoSoiMetaFonis.notmetered
 meMA.Ode6C2T.incipit = "O Virgin Theotokos…"
 meMA.Ode6C2T.text = "O Virgin Theotokos, you alone from the beginning of the time were so purified as to bear the Sun of Righteousness. By your childbirth you illumine all the ends of the earth."
 
-meMA.Kontakion2.mode = miscellanea_en_US_goadedes.misc.Mode4
+meMA.Kontakion2.mode = he.a.m4_en_US_goadedes.heAU.EpefanisSimeron.mode
 meMA.Kontakion2.greekmelody = he.a.m4_en_US_goadedes.heAU.EpefanisSimeron.greekname
 meMA.Kontakion2.melody = he.a.m4_en_US_goadedes.heAU.EpefanisSimeron.name
 meMA.Kontakion2.incipit = "Great and noble…"
@@ -479,8 +479,8 @@ meMA.Kontakion2.text = "Great and noble Hierarchs of Orthodoxy and courageous ch
 
 meMA.Oikos2.text = "With Your incomprehensible hand and Your ineffable might, now making the Church heavenly, You showed the two lights, grand and resplendent, indeed to be bright, illumining the world, the all-wise Athanasius and Cyril the divine. So at their entreaty, lift the darkness and dispel all the enemies’ gloom, O Savior, and illumine the multitude of believers with Your awesome light, so that they cry and shout to You; “Save us, O Good One, who faithfully honor You.”"
 
-meMA.Ode7C11.ode = miscellanea_en_US_goadedes.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode7C11.ode = he.h.m8_en_US_goadedes.heHE.TheouSynkatavasin.ode
+meMA.Ode7C11.mode = he.h.m8_en_US_goadedes.heHE.TheouSynkatavasin.mode
 meMA.Ode7C11.greekmelody = he.h.m8_en_US_goadedes.heHE.TheouSynkatavasin.greekname
 meMA.Ode7C11.melody = he.h.m8_en_US_goadedes.heHE.TheouSynkatavasin.notmetered
 meMA.Ode7C11.incipit = "O father, namesake…"
@@ -498,8 +498,8 @@ meMA.Ode7C13.melody = he.h.m8_en_US_goadedes.heHE.TheouSynkatavasin.notmetered
 meMA.Ode7C13.incipit = "The perils…"
 meMA.Ode7C13.text = "The perils you underwent for the sake of Orthodoxy were immense. Likewise immense are the rewards. You were adamant against those who attacked you, and like a magnet you drew many to yourself."
 
-meMA.Ode7C14.ode = miscellanea_en_US_goadedes.misc.Ode7
-meMA.Ode7C14.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode7C14.ode = he.h.m8_en_US_goadedes.heHE.TheouSynkatavasin.ode
+meMA.Ode7C14.mode = he.h.m8_en_US_goadedes.heHE.TheouSynkatavasin.mode
 meMA.Ode7C14.melody = he.h.m8_en_US_goadedes.heHE.TheouSynkatavasin.name
 meMA.Ode7C14.incipit = "…"
 meMA.Ode7C14.text = ""
@@ -510,8 +510,8 @@ meMA.Ode7C1T.melody = he.h.m8_en_US_goadedes.heHE.TheouSynkatavasin.notmetered
 meMA.Ode7C1T.incipit = "Let us extol…"
 meMA.Ode7C1T.text = "Let us extol immaculate and all-holy Virgin Mary. It is through her that the grace of incomprehensible gifts come to us from the torrent of divine goodness. Now with an Orthodox frame of mind, let us call her blessed."
 
-meMA.Ode7C21.ode = miscellanea_en_US_goadedes.misc.Ode7
-meMA.Ode7C21.mode = miscellanea_en_US_goadedes.misc.Mode4
+meMA.Ode7C21.ode = he.h.m4_en_US_goadedes.heHE.EnTiKaminoAvramiaioi.ode
+meMA.Ode7C21.mode = he.h.m4_en_US_goadedes.heHE.EnTiKaminoAvramiaioi.mode
 meMA.Ode7C21.greekmelody = he.h.m4_en_US_goadedes.heHE.EnTiKaminoAvramiaioi.greekname
 meMA.Ode7C21.melody = he.h.m4_en_US_goadedes.heHE.EnTiKaminoAvramiaioi.notmetered
 meMA.Ode7C21.incipit = "When Moses entered…"
@@ -529,20 +529,20 @@ meMA.Ode7C23.melody = he.h.m4_en_US_goadedes.heHE.EnTiKaminoAvramiaioi.notmetere
 meMA.Ode7C23.incipit = "O Cyril…"
 meMA.Ode7C23.text = "O Cyril, you clearly elucidated for us the difficult writings of the divinely inspired Prophets who proclaimed the will of God, for you were inspired by the grace of the same Holy Spirit that filled them."
 
-meMA.Ode7C24.ode = miscellanea_en_US_goadedes.misc.Ode7
-meMA.Ode7C24.mode = miscellanea_en_US_goadedes.misc.Mode4
+meMA.Ode7C24.ode = he.h.m4_en_US_goadedes.heHE.EnTiKaminoAvramiaioi.ode
+meMA.Ode7C24.mode = he.h.m4_en_US_goadedes.heHE.EnTiKaminoAvramiaioi.mode
 meMA.Ode7C24.melody = he.h.m4_en_US_goadedes.heHE.EnTiKaminoAvramiaioi.name
 meMA.Ode7C24.incipit = "…"
 meMA.Ode7C24.text = ""
 
-meMA.Ode7C2T.ode = miscellanea_en_US_goadedes.misc.Ode7
-meMA.Ode7C2T.mode = miscellanea_en_US_goadedes.misc.Mode4
+meMA.Ode7C2T.ode = he.h.m4_en_US_goadedes.heHE.EnTiKaminoAvramiaioi.ode
+meMA.Ode7C2T.mode = he.h.m4_en_US_goadedes.heHE.EnTiKaminoAvramiaioi.mode
 meMA.Ode7C2T.melody = he.h.m4_en_US_goadedes.heHE.EnTiKaminoAvramiaioi.name
 meMA.Ode7C2T.incipit = "Divine and hallowed…"
 meMA.Ode7C2T.text = "Divine and hallowed habitation of the Most High God, rejoice! * For through you, O Theotokos, was given joy to us who cry aloud to you, * “Among all women, Lady, you are blessed, all-blameless, and immaculate.”"
 
-meMA.Ode8C11.ode = miscellanea_en_US_goadedes.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode8C11.ode = he.h.m8_en_US_goadedes.heHE.EptaplasiosKaminon.ode
+meMA.Ode8C11.mode = he.h.m8_en_US_goadedes.heHE.EptaplasiosKaminon.mode
 meMA.Ode8C11.greekmelody = he.h.m8_en_US_goadedes.heHE.EptaplasiosKaminon.greekname
 meMA.Ode8C11.melody = he.h.m8_en_US_goadedes.heHE.EptaplasiosKaminon.notmetered
 meMA.Ode8C11.incipit = "O St. Athanasius…"
@@ -560,14 +560,14 @@ meMA.Ode8C13.melody = he.h.m8_en_US_goadedes.heHE.EptaplasiosKaminon.notmetered
 meMA.Ode8C13.incipit = "O divinely inspired…"
 meMA.Ode8C13.text = "O divinely inspired initiate, you burnished the episcopacy with your brave struggles. You banished error by your own exiles on behalf of the Trinity, proclaiming and crying out, “Worship the Father, theologize the Son, and extol the Holy Spirit, unto all the ages!”"
 
-meMA.Ode8C1T.ode = miscellanea_en_US_goadedes.misc.Ode8
-meMA.Ode8C1T.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode8C1T.ode = he.h.m8_en_US_goadedes.heHE.EptaplasiosKaminon.ode
+meMA.Ode8C1T.mode = he.h.m8_en_US_goadedes.heHE.EptaplasiosKaminon.mode
 meMA.Ode8C1T.melody = he.h.m8_en_US_goadedes.heHE.EptaplasiosKaminon.name
 meMA.Ode8C1T.incipit = "O pure one…"
 meMA.Ode8C1T.text = "O pure one, you became the home * of the Light that will never set, * glowing as you are with beauty of virginity; * and you have illumined all * who have wholeheartedly confessed * that you are indeed the Theotokos, and cry out: * “You Servants, now extol Him; * O you priests and you peoples, * supremely now exalt Him, unto all the ages.”"
 
-meMA.Ode8C21.ode = miscellanea_en_US_goadedes.misc.Ode8
-meMA.Ode8C21.mode = miscellanea_en_US_goadedes.misc.Mode4
+meMA.Ode8C21.ode = he.h.m4_en_US_goadedes.heHE.CheirasEkpetasasDaniil.ode
+meMA.Ode8C21.mode = he.h.m4_en_US_goadedes.heHE.CheirasEkpetasasDaniil.mode
 meMA.Ode8C21.greekmelody = he.h.m4_en_US_goadedes.heHE.CheirasEkpetasasDaniil.greekname
 meMA.Ode8C21.melody = he.h.m4_en_US_goadedes.heHE.CheirasEkpetasasDaniil.notmetered
 meMA.Ode8C21.incipit = "O Father…"
@@ -591,8 +591,8 @@ meMA.Ode8C2T.melody = he.h.m4_en_US_goadedes.heHE.CheirasEkpetasasDaniil.notmete
 meMA.Ode8C2T.incipit = "Mary, Lady of all…"
 meMA.Ode8C2T.text = "Mary, Lady of all, my sorry soul is enslaved to the sinful passions of the flesh and most sordid transgressions. I implore you to free me, by your mighty power, and to obtain for me the forgiveness of my sins and immortal glory."
 
-meMA.Ode9C11.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode9C11.ode = he.h.m8_en_US_goadedes.heHE.ExestiEpiTouto.ode
+meMA.Ode9C11.mode = he.h.m8_en_US_goadedes.heHE.ExestiEpiTouto.mode
 meMA.Ode9C11.greekmelody = he.h.m8_en_US_goadedes.heHE.ExestiEpiTouto.greekname
 meMA.Ode9C11.melody = he.h.m8_en_US_goadedes.heHE.ExestiEpiTouto.notmetered
 meMA.Ode9C11.incipit = "O father Athanasius…"
@@ -610,14 +610,14 @@ meMA.Ode9C13.melody = he.h.m8_en_US_goadedes.heHE.ExestiEpiTouto.notmetered
 meMA.Ode9C13.incipit = "As we extol you…"
 meMA.Ode9C13.text = "As we extol you on this day of your memory, O Athanasius, we earnestly implore you: Pray for the Church, that through the Cross victories be granted to our leaders, the Orthodox Faith prevail against inimical heresies, and salvation be granted to us and peace to the world."
 
-meMA.Ode9C1T.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9C1T.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode9C1T.ode = he.h.m8_en_US_goadedes.heHE.ExestiEpiTouto.ode
+meMA.Ode9C1T.mode = he.h.m8_en_US_goadedes.heHE.ExestiEpiTouto.mode
 meMA.Ode9C1T.melody = he.h.m8_en_US_goadedes.heHE.ExestiEpiTouto.name
 meMA.Ode9C1T.incipit = "Our Savior…"
 meMA.Ode9C1T.text = "Our Savior and Redeemer was born of you, * all-pure Maiden. Through you I will gain salvation of my soul, * if you intercede that I be released * from all offenses binding me. * I know you can do whatever you wish, * since in your arms you carried * the King of all, O Lady, * who is unmatched in His benevolence."
 
-meMA.Ode9C21.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9C21.mode = miscellanea_en_US_goadedes.misc.Mode4
+meMA.Ode9C21.ode = he.h.m4_en_US_goadedes.heHE.EvaMenToTisParakois.ode
+meMA.Ode9C21.mode = he.h.m4_en_US_goadedes.heHE.EvaMenToTisParakois.mode
 meMA.Ode9C21.greekmelody = he.h.m4_en_US_goadedes.heHE.EvaMenToTisParakois.greekname
 meMA.Ode9C21.melody = he.h.m4_en_US_goadedes.heHE.EvaMenToTisParakois.notmetered
 meMA.Ode9C21.incipit = "St. Cyril…"
@@ -641,34 +641,34 @@ meMA.Ode9C2T.melody = he.h.m4_en_US_goadedes.heHE.EvaMenToTisParakois.notmetered
 meMA.Ode9C2T.incipit = "O all-immaculate…"
 meMA.Ode9C2T.text = "O all-immaculate Virgin Theotokos, by the will of Him Who created all things by His command, you were born of a barren woman. My heart is barren of divine virtues, so I pray you to make it fruitful, so that I may extol you, who are extolled by all."
 
-meMA.Exaposteilarion1.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Exaposteilarion1.mode = he.a.m2_en_US_goadedes.heAU.ToisMathitaisSynelthomen.mode
 meMA.Exaposteilarion1.greekmelody = he.a.m2_en_US_goadedes.heAU.ToisMathitaisSynelthomen.greekname
 meMA.Exaposteilarion1.melody = he.a.m2_en_US_goadedes.heAU.ToisMathitaisSynelthomen.name
 meMA.Exaposteilarion1.incipit = "Great Athanasius…"
 meMA.Exaposteilarion1.text = "Great Athanasius, blessed Saint, * and divine theologian * St. Cyril, you were both most wise * mystics and mighty champions of the most holy Trinity, * for you brought down impious * Arius and Sabellius * and Nestorius also in what he erred, * and along with them every other error * of the impious heresies, * O Hierarchs of the Master."
 
-meMA.ExapTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.ExapTheotokion.mode = he.a.m2_en_US_goadedes.heAU.ToisMathitaisSynelthomen.mode
 meMA.ExapTheotokion.melody = he.a.m2_en_US_goadedes.heAU.ToisMathitaisSynelthomen.name
 meMA.ExapTheotokion.incipit = "Let us with minds on God…"
 meMA.ExapTheotokion.text = "Let us with minds on God extol * the pure and holy Virgin. * She is known allegorically * as God’s all-holy mountain, * the table, the Ark and lampstand * and the jar with the manna, * the rod, the holy throne and gate, * temple and bridal chamber. From her our God * immutably, past nature, became incarnate * and deified what He assumed, * through ineffable union."
 
-meMA.Lauds1.mode = miscellanea_en_US_goadedes.misc.Mode1
+meMA.Lauds1.mode = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.mode
 meMA.Lauds1.greekmelody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.greekname
 meMA.Lauds1.melody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.name
 meMA.Lauds1.incipit = "Come, all you lovers of feast days…"
 meMA.Lauds1.text = "Come, all you lovers of feast days, and let us celebrate * today’s commemoration of the glorious Teachers. * Empowered by the Spirit they razed the conceits * of intractable heresies; * and by their teachings and doctrines inspired by God, * they both fortified the Church of Christ."
 
-meMA.Lauds2.mode = miscellanea_en_US_goadedes.misc.Mode1
+meMA.Lauds2.mode = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.mode
 meMA.Lauds2.melody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.name
 meMA.Lauds2.incipit = "Like brilliant stars…"
 meMA.Lauds2.text = "Like brilliant stars do the Fathers illumine everyone. * Their Orthodox discourses are like rays shining brightly. * The one subdued the sophistries, hateful to God, * of the heretic Arius; * the other struck down Nestorius and with him * all the ravings of Sabellius."
 
-meMA.Lauds3.mode = miscellanea_en_US_goadedes.misc.Mode1
+meMA.Lauds3.mode = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.mode
 meMA.Lauds3.melody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.name
 meMA.Lauds3.incipit = "Let us extol two…"
 meMA.Lauds3.text = "Let us extol two most sacred Teachers and Hierarchs, * for they were very zealous for the Lord God almighty: * holy Athanasius the Great, and with him * divine Cyril, that flame of fire. * They are in heaven together and evermore * intercede with God on our behalf."
 
-meMA.Lauds4.mode = miscellanea_en_US_goadedes.misc.Mode1
+meMA.Lauds4.mode = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.mode
 meMA.Lauds4.greekmelody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.greekname
 meMA.Lauds4.melody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.name
 meMA.Lauds4.incipit = "From heaven visit…"

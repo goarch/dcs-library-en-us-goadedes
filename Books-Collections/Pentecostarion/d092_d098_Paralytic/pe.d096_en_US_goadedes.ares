@@ -14,18 +14,18 @@ peHO.note2 = ""
 peDA.dismissal = dismissals_en_US_goadedes.dis00.resurrection
 peDA.dismissal.incipit = dismissals_en_US_goadedes.dis00.resurrection.incipit
 
-peVE.Stichera01.mode = miscellanea_en_US_goadedes.misc.Mode4
+peVE.Stichera01.mode = he.a.m4_en_US_goadedes.heAU.OExYpsistouKlitheis.mode
 peVE.Stichera01.greekmelody = he.a.m4_en_US_goadedes.heAU.OExYpsistouKlitheis.greekname
 peVE.Stichera01.melody = he.a.m4_en_US_goadedes.heAU.OExYpsistouKlitheis.name
 peVE.Stichera01.incipit = "…"
 peVE.Stichera01.text = ""
 
-peVE.Stichera02.mode = miscellanea_en_US_goadedes.misc.Mode4
+peVE.Stichera02.mode = he.a.m4_en_US_goadedes.heAU.OExYpsistouKlitheis.mode
 peVE.Stichera02.melody = he.a.m4_en_US_goadedes.heAU.OExYpsistouKlitheis.name
 peVE.Stichera02.incipit = "…"
 peVE.Stichera02.text = ""
 
-peVE.Stichera03.mode = miscellanea_en_US_goadedes.misc.Mode4
+peVE.Stichera03.mode = he.a.m4_en_US_goadedes.heAU.OExYpsistouKlitheis.mode
 peVE.Stichera03.melody = he.a.m4_en_US_goadedes.heAU.OExYpsistouKlitheis.name
 peVE.Stichera03.incipit = "…"
 peVE.Stichera03.text = ""
@@ -105,18 +105,18 @@ peMA.LaudsGlory.melody = miscellanea_en_US_goadedes.misc.Idiomelon
 peMA.LaudsGlory.incipit = "…"
 peMA.LaudsGlory.text = ""
 
-peMA.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode2
+peMA.Aposticha1.mode = he.a.m2_en_US_goadedes.heAU.OikosTouEfratha.mode
 peMA.Aposticha1.greekmelody = he.a.m2_en_US_goadedes.heAU.OikosTouEfratha.greekname
 peMA.Aposticha1.melody = he.a.m2_en_US_goadedes.heAU.OikosTouEfratha.name
 peMA.Aposticha1.incipit = "…"
 peMA.Aposticha1.text = ""
 
-peMA.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode2
+peMA.Aposticha2.mode = he.a.m2_en_US_goadedes.heAU.OikosTouEfratha.mode
 peMA.Aposticha2.melody = he.a.m2_en_US_goadedes.heAU.OikosTouEfratha.name
 peMA.Aposticha2.incipit = "…"
 peMA.Aposticha2.text = ""
 
-peMA.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode2
+peMA.Aposticha3.mode = he.a.m2_en_US_goadedes.heAU.OikosTouEfratha.mode
 peMA.Aposticha3.melody = he.a.m2_en_US_goadedes.heAU.OikosTouEfratha.name
 peMA.Aposticha3.incipit = "…"
 peMA.Aposticha3.text = ""

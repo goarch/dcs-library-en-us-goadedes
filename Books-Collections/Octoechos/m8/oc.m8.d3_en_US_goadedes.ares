@@ -2,39 +2,39 @@ A_Resource_Whose_Name = oc.m8.d3_en_US_goadedes
 
 ocBK.ModeNaked = miscellanea_en_US_goadedes.misc.Mode8.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocVE.Stichera1.mode = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.mode
 ocVE.Stichera1.greekmelody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.greekname
 ocVE.Stichera1.melody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.name
 ocVE.Stichera1.incipit = "…"
 ocVE.Stichera1.text = ""
 
-ocVE.Stichera2.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocVE.Stichera2.mode = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.mode
 ocVE.Stichera2.melody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.name
 ocVE.Stichera2.incipit = "…"
 ocVE.Stichera2.text = ""
 
-ocVE.Stichera3.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocVE.Stichera3.mode = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.mode
 ocVE.Stichera3.melody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.name
 ocVE.Stichera3.incipit = "…"
 ocVE.Stichera3.text = ""
 
-ocVE.Stichera4.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocVE.Stichera4.mode = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.mode
 ocVE.Stichera4.greekmelody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.greekname
 ocVE.Stichera4.melody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.name
 ocVE.Stichera4.incipit = "You are the offspring…"
 ocVE.Stichera4.text = "You are the offspring of chastity, the barren woman’s son, * and the pride of humanity, * and the Master’s Forerunner, O all-laudable Baptist John. * You are the holy protector of my soul. * I pray you grant me your help forevermore * and intercede for me, * so that I be rescued from the wicked schemes * of the evil serpent to attack and injure me."
 
-ocVE.Stichera5.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocVE.Stichera5.mode = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.mode
 ocVE.Stichera5.melody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocVE.Stichera6.mode = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.mode
 ocVE.Stichera6.melody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.name
 ocVE.Stichera6.incipit = "…"
 ocVE.Stichera6.text = ""
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocVE.SticTheotokion.mode = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.mode
 ocVE.SticTheotokion.greekmelody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.greekname
 ocVE.SticTheotokion.melody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.name
 ocVE.SticTheotokion.incipit = "…"
@@ -70,13 +70,13 @@ ocMA.Kathisma11.melody = ""
 ocMA.Kathisma11.incipit = oc.m8.d2_en_US_goadedes.ocMA.Kathisma11.incipit
 ocMA.Kathisma11.text = oc.m8.d2_en_US_goadedes.ocMA.Kathisma11.text
 
-ocMA.Kathisma12.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMA.Kathisma12.mode = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.mode
 ocMA.Kathisma12.greekmelody = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.greekname
 ocMA.Kathisma12.melody = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.name
 ocMA.Kathisma12.incipit = oc.m8.d2_en_US_goadedes.ocMA.Kathisma12.incipit
 ocMA.Kathisma12.text = oc.m8.d2_en_US_goadedes.ocMA.Kathisma12.text
 
-ocMA.Kathisma13.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMA.Kathisma13.mode = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.mode
 ocMA.Kathisma13.greekmelody = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.greekname
 ocMA.Kathisma13.melody = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.name
 ocMA.Kathisma13.incipit = "…"
@@ -92,18 +92,18 @@ ocMA.Kathisma22.melody = ""
 ocMA.Kathisma22.incipit = oc.m8.d2_en_US_goadedes.ocMA.Kathisma22.incipit
 ocMA.Kathisma22.text = oc.m8.d2_en_US_goadedes.ocMA.Kathisma22.text
 
-ocMA.Kathisma22b.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMA.Kathisma22b.mode = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.mode
 ocMA.Kathisma22b.melody = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.name
 ocMA.Kathisma22b.incipit = "…"
 ocMA.Kathisma22b.text = ""
 
-ocMA.Kathisma23.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMA.Kathisma23.mode = he.a.m8_en_US_goadedes.heAU.AnestisEkNekron.mode
 ocMA.Kathisma23.greekmelody = he.a.m8_en_US_goadedes.heAU.AnestisEkNekron.greekname
 ocMA.Kathisma23.melody = he.a.m8_en_US_goadedes.heAU.AnestisEkNekron.name
 ocMA.Kathisma23.incipit = "…"
 ocMA.Kathisma23.text = ""
 
-ocMA.Kathisma31.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMA.Kathisma31.mode = he.a.m8_en_US_goadedes.heAU.AnestisEkNekron.mode
 ocMA.Kathisma31.greekmelody = he.a.m8_en_US_goadedes.heAU.AnestisEkNekron.greekname
 ocMA.Kathisma31.melody = he.a.m8_en_US_goadedes.heAU.AnestisEkNekron.name
 ocMA.Kathisma31.incipit = "…"
@@ -631,7 +631,7 @@ ocMA.Aposticha2.melody = ""
 ocMA.Aposticha2.incipit = oc.m8.d2_en_US_goadedes.ocMA.Aposticha2.incipit
 ocMA.Aposticha2.text = oc.m8.d2_en_US_goadedes.ocMA.Aposticha2.text
 
-ocMA.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMA.Aposticha3.mode = he.a.m8_en_US_goadedes.heAU.TiYmasKalesomen.mode
 ocMA.Aposticha3.greekmelody = he.a.m8_en_US_goadedes.heAU.TiYmasKalesomen.greekname
 ocMA.Aposticha3.melody = he.a.m8_en_US_goadedes.heAU.TiYmasKalesomen.name
 ocMA.Aposticha3.incipit = "You competed strongly…"

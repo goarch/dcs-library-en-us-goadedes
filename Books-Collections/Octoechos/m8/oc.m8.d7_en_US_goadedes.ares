@@ -17,18 +17,18 @@ ocVE.Stichera3.melody = ""
 ocVE.Stichera3.incipit = oc.m8.d5_en_US_goadedes.ocVE.Aposticha3.incipit
 ocVE.Stichera3.text = oc.m8.d5_en_US_goadedes.ocVE.Aposticha3.text
 
-ocVE.Stichera4.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocVE.Stichera4.mode = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.mode
 ocVE.Stichera4.greekmelody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.greekname
 ocVE.Stichera4.melody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.name
 ocVE.Stichera4.incipit = "…"
 ocVE.Stichera4.text = ""
 
-ocVE.Stichera5.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocVE.Stichera5.mode = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.mode
 ocVE.Stichera5.melody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocVE.Stichera6.mode = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.mode
 ocVE.Stichera6.melody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.name
 ocVE.Stichera6.incipit = "…"
 ocVE.Stichera6.text = ""
@@ -70,13 +70,13 @@ ocMA.Kathisma11.melody = oc.m8.d3_en_US_goadedes.ocMA.Kathisma32.melody
 ocMA.Kathisma11.incipit = oc.m8.d3_en_US_goadedes.ocMA.Kathisma32.incipit
 ocMA.Kathisma11.text = oc.m8.d3_en_US_goadedes.ocMA.Kathisma32.text
 
-ocMA.Kathisma12.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMA.Kathisma12.mode = he.a.m8_en_US_goadedes.heAU.ToProstachthen.mode
 ocMA.Kathisma12.greekmelody = he.a.m8_en_US_goadedes.heAU.ToProstachthen.greekname
 ocMA.Kathisma12.melody = he.a.m8_en_US_goadedes.heAU.ToProstachthen.name
 ocMA.Kathisma12.incipit = oc.m8.d4_en_US_goadedes.ocMA.Kathisma32.incipit
 ocMA.Kathisma12.text = oc.m8.d4_en_US_goadedes.ocMA.Kathisma32.text
 
-ocMA.Kathisma13.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMA.Kathisma13.mode = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.mode
 ocMA.Kathisma13.greekmelody = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.greekname
 ocMA.Kathisma13.melody = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.name
 ocMA.Kathisma13.incipit = oc.m8.d5_en_US_goadedes.ocMA.Kathisma32.incipit
@@ -92,7 +92,7 @@ ocMA.Kathisma21.melody = ""
 ocMA.Kathisma21.incipit = oc.m8.d2_en_US_goadedes.ocMA.Kathisma32.incipit
 ocMA.Kathisma21.text = oc.m8.d2_en_US_goadedes.ocMA.Kathisma32.text
 
-ocMA.Kathisma22.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMA.Kathisma22.mode = he.a.m8_en_US_goadedes.heAU.ToProstachthen.mode
 ocMA.Kathisma22.greekmelody = he.a.m8_en_US_goadedes.heAU.ToProstachthen.greekname
 ocMA.Kathisma22.melody = he.a.m8_en_US_goadedes.heAU.ToProstachthen.name
 ocMA.Kathisma22.incipit = "…"
@@ -634,7 +634,7 @@ ocMA.Lauds3.melody = ""
 ocMA.Lauds3.incipit = oc.m8.d5_en_US_goadedes.ocMA.Aposticha3.incipit
 ocMA.Lauds3.text = oc.m8.d5_en_US_goadedes.ocMA.Aposticha3.text
 
-ocMA.Lauds4.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMA.Lauds4.mode = he.a.m8_en_US_goadedes.heAU.TiYmasKalesomen.mode
 ocMA.Lauds4.greekmelody = he.a.m8_en_US_goadedes.heAU.TiYmasKalesomen.greekname
 ocMA.Lauds4.melody = he.a.m8_en_US_goadedes.heAU.TiYmasKalesomen.melody
 ocMA.Lauds4.incipit = he.a.m8_en_US_goadedes.heAU.TiYmasKalesomen.incipit
@@ -650,31 +650,31 @@ ocMA.LaudsTheotokion.melody = ""
 ocMA.LaudsTheotokion.incipit = oc.m8.d3_en_US_goadedes.ocMA.AposTheotokion.incipit
 ocMA.LaudsTheotokion.text = oc.m8.d3_en_US_goadedes.ocMA.AposTheotokion.text
 
-ocMA.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMA.Aposticha1.mode = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.mode
 ocMA.Aposticha1.greekmelody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.greekname
 ocMA.Aposticha1.melody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.name
 ocMA.Aposticha1.incipit = "You, as King, have signed…"
 ocMA.Aposticha1.text = "You, as King, have signed the order that proclaims my liberty, * with Your fingers, O God of all, * that were reddened as with ink in Your all-holy blood, O Lord. * And now we earnestly pray to You with faith, * for the deceased who have passed away to You, * who are compassionate. * Number them along with the first-born on high. * Count them worthy to receive the joy of righteous saints."
 
-ocMA.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMA.Aposticha2.mode = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.mode
 ocMA.Aposticha2.greekmelody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.greekname
 ocMA.Aposticha2.melody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.name
 ocMA.Aposticha2.incipit = "You performed high-priestly…"
 ocMA.Aposticha2.text = "You performed high-priestly ministry, when You, O Christ, as a man, * being slaughtered, offered yourself * as a sacrifice to God, * and delivered mankind from death. * Now in the land of the living please assign * a place for those who have passed away, O Lord, * in Your benevolence, * there where the abundant waters of delight * ever flow and fountains pour out everlasting life."
 
-ocMA.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMA.Aposticha3.mode = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.mode
 ocMA.Aposticha3.greekmelody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.greekname
 ocMA.Aposticha3.melody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.name
 ocMA.Aposticha3.incipit = "Lord, in Your profound…"
 ocMA.Aposticha3.text = "Lord, in Your profound, ineffable wisdom You fix the time * of the life and foresee the death * of Your servants, and then You * transfer them to another life. * We pray for those You have taken to yourself. * Lead them beside the still waters to repose * in the resplendent light * of Your saints and righteous, and to hear the sound * of the celebration with a voice of great joy and praise."
 
-ocMA.Aposticha4.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMA.Aposticha4.mode = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.mode
 ocMA.Aposticha4.greekmelody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.greekname
 ocMA.Aposticha4.melody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.name
 ocMA.Aposticha4.incipit = "Logos, as You are invisible…"
 ocMA.Aposticha4.text = "Logos, as You are invisible, the consubstantial Son * of the Father, and share the throne * with the Spirit, You appeared * in the flesh for humanity. * To You, our merciful and benevolent * life-giving Lord, we now pray for the deceased, * that You envelop them * in the splendid beauty of Your most divine * majesty, adorning them with Your magnificence."
 
-ocMA.AposTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMA.AposTheotokion.mode = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.mode
 ocMA.AposTheotokion.greekmelody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.greekname
 ocMA.AposTheotokion.melody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.name
 ocMA.AposTheotokion.incipit = "Mother of God, you conceived…"

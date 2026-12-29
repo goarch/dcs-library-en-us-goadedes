@@ -14,18 +14,18 @@ peHO.note2 = ""
 peDA.dismissal = dismissals_en_US_goadedes.dis00.resurrection
 peDA.dismissal.incipit = dismissals_en_US_goadedes.dis00.resurrection.incipit
 
-peVE.Stichera01.mode = miscellanea_en_US_goadedes.misc.Mode5
+peVE.Stichera01.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 peVE.Stichera01.greekmelody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.greekname
 peVE.Stichera01.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 peVE.Stichera01.incipit = "…"
 peVE.Stichera01.text = ""
 
-peVE.Stichera02.mode = miscellanea_en_US_goadedes.misc.Mode5
+peVE.Stichera02.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 peVE.Stichera02.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 peVE.Stichera02.incipit = "…"
 peVE.Stichera02.text = ""
 
-peVE.Stichera03.mode = miscellanea_en_US_goadedes.misc.Mode5
+peVE.Stichera03.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 peVE.Stichera03.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 peVE.Stichera03.incipit = "…"
 peVE.Stichera03.text = ""
@@ -76,7 +76,7 @@ peMA.Kathisma1T.melody = ""
 peMA.Kathisma1T.incipit = oc.m5.d2_en_US_goadedes.ocVE.ApolTheotokionVM.incipit
 peMA.Kathisma1T.text = oc.m5.d2_en_US_goadedes.ocVE.ApolTheotokionVM.text
 
-peMA.Kathisma21.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Kathisma21.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 peMA.Kathisma21.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 peMA.Kathisma21.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 peMA.Kathisma21.incipit = "…"
@@ -102,18 +102,18 @@ peMA.LaudsGlory.melody = miscellanea_en_US_goadedes.misc.Idiomelon
 peMA.LaudsGlory.incipit = pe.d106_en_US_goadedes.peVE.Stichera10.incipit
 peMA.LaudsGlory.text = pe.d106_en_US_goadedes.peVE.Stichera10.text
 
-peMA.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Aposticha1.mode = he.a.m5_en_US_goadedes.heAU.OsiePater.mode
 peMA.Aposticha1.greekmelody = he.a.m5_en_US_goadedes.heAU.OsiePater.greekname
 peMA.Aposticha1.melody = he.a.m5_en_US_goadedes.heAU.OsiePater.name
 peMA.Aposticha1.incipit = "…"
 peMA.Aposticha1.text = ""
 
-peMA.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Aposticha2.mode = he.a.m5_en_US_goadedes.heAU.OsiePater.mode
 peMA.Aposticha2.melody = he.a.m5_en_US_goadedes.heAU.OsiePater.name
 peMA.Aposticha2.incipit = "…"
 peMA.Aposticha2.text = ""
 
-peMA.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Aposticha3.mode = he.a.m5_en_US_goadedes.heAU.OsiePater.mode
 peMA.Aposticha3.melody = he.a.m5_en_US_goadedes.heAU.OsiePater.name
 peMA.Aposticha3.incipit = "…"
 peMA.Aposticha3.text = ""

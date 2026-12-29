@@ -23,23 +23,23 @@ meHO.commemorations = ""
 meHO.note1 = ""
 meHO.note2 = ""
 
-meVE.Stichera01.mode = miscellanea_en_US_goadedes.misc.Mode8
+meVE.Stichera01.mode = he.a.m8_en_US_goadedes.heAU.TiYmasKalesomen.mode
 meVE.Stichera01.greekmelody = he.a.m8_en_US_goadedes.heAU.TiYmasKalesomen.greekname
 meVE.Stichera01.melody = he.a.m8_en_US_goadedes.heAU.TiYmasKalesomen.name
 meVE.Stichera01.incipit = "…"
 meVE.Stichera01.text = ""
 
-meVE.Stichera02.mode = miscellanea_en_US_goadedes.misc.Mode8
+meVE.Stichera02.mode = he.a.m8_en_US_goadedes.heAU.TiYmasKalesomen.mode
 meVE.Stichera02.melody = he.a.m8_en_US_goadedes.heAU.TiYmasKalesomen.name
 meVE.Stichera02.incipit = "…"
 meVE.Stichera02.text = ""
 
-meVE.Stichera03.mode = miscellanea_en_US_goadedes.misc.Mode8
+meVE.Stichera03.mode = he.a.m8_en_US_goadedes.heAU.TiYmasKalesomen.mode
 meVE.Stichera03.melody = he.a.m8_en_US_goadedes.heAU.TiYmasKalesomen.name
 meVE.Stichera03.incipit = "…"
 meVE.Stichera03.text = ""
 
-meVE.Stichera04.mode = miscellanea_en_US_goadedes.misc.Mode8
+meVE.Stichera04.mode = he.a.m8_en_US_goadedes.heAU.TiYmasKalesomen.mode
 meVE.Stichera04.greekmelody = he.a.m8_en_US_goadedes.heAU.TiYmasKalesomen.greekname
 meVE.Stichera04.melody = he.a.m8_en_US_goadedes.heAU.TiYmasKalesomen.name
 meVE.Stichera04.incipit = "…"
@@ -47,12 +47,12 @@ meVE.Stichera04.text = ""
 
 meVE.MM.Stichera1234as78910.text = properties_en_US_goadedes.media.key
 
-meVE.Stichera05.mode = miscellanea_en_US_goadedes.misc.Mode8
+meVE.Stichera05.mode = he.a.m8_en_US_goadedes.heAU.TiYmasKalesomen.mode
 meVE.Stichera05.melody = he.a.m8_en_US_goadedes.heAU.TiYmasKalesomen.name
 meVE.Stichera05.incipit = "…"
 meVE.Stichera05.text = ""
 
-meVE.Stichera06.mode = miscellanea_en_US_goadedes.misc.Mode8
+meVE.Stichera06.mode = he.a.m8_en_US_goadedes.heAU.TiYmasKalesomen.mode
 meVE.Stichera06.melody = he.a.m8_en_US_goadedes.heAU.TiYmasKalesomen.name
 meVE.Stichera06.incipit = "…"
 meVE.Stichera06.text = ""
@@ -63,24 +63,24 @@ meVE.SticGlory.melody = ""
 meVE.SticGlory.incipit = "…"
 meVE.SticGlory.text = ""
 
-meVE.SticTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode6
+meVE.SticTheotokion.mode = he.a.m6_en_US_goadedes.heAU.TriimerosAnestis.mode
 meVE.SticTheotokion.greekmelody = he.a.m6_en_US_goadedes.heAU.TriimerosAnestis.greekname
 meVE.SticTheotokion.melody = he.a.m6_en_US_goadedes.heAU.TriimerosAnestis.name
 meVE.SticTheotokion.incipit = "…"
 meVE.SticTheotokion.text = ""
 
-meVE.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode5
+meVE.Aposticha1.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 meVE.Aposticha1.greekmelody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.greekname
 meVE.Aposticha1.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 meVE.Aposticha1.incipit = "…"
 meVE.Aposticha1.text = ""
 
-meVE.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode5
+meVE.Aposticha2.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 meVE.Aposticha2.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 meVE.Aposticha2.incipit = "…"
 meVE.Aposticha2.text = ""
 
-meVE.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode5
+meVE.Aposticha3.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 meVE.Aposticha3.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 meVE.Aposticha3.incipit = "…"
 meVE.Aposticha3.text = ""
@@ -114,7 +114,7 @@ meVE.GeneralApolytikion1.name = ""
 meVE.MM.GeneralApolytikion1.text = "" // for media
 
 meVE.Apolytikion2ger.poet = poets_en_US_goadedes.po.Gerasimou
-meVE.Apolytikion2ger.mode = miscellanea_en_US_goadedes.misc.Mode4
+meVE.Apolytikion2ger.mode = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.mode
 meVE.Apolytikion2ger.greekmelody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.greekname
 meVE.Apolytikion2ger.melody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.name
 meVE.Apolytikion2ger.incipit = "…"
@@ -124,163 +124,163 @@ meMA.C1.poet = poets_en_US_goadedes.po.Theofanous
 meMA.C1.title = titles_en_US_goadedes.ti.CanonEvangelist
 meMA.C1.verse = prayers_en_US_goadedes.pr.verse_Apostle.text
 
-meMA.Ode1C11.ode = miscellanea_en_US_goadedes.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode1C11.ode = he.h.m8_en_US_goadedes.heHE.IKekommeni.ode
+meMA.Ode1C11.mode = he.h.m8_en_US_goadedes.heHE.IKekommeni.mode
 meMA.Ode1C11.greekmelody = he.h.m8_en_US_goadedes.heHE.IKekommeni.greekname
 meMA.Ode1C11.melody = he.h.m8_en_US_goadedes.heHE.IKekommeni.name
 meMA.Ode1C11.incipit = "Apostle Luke, we all know…"
 meMA.Ode1C11.text = "Apostle Luke, we all know that your holy mouth * is a divine mixing bowl of the wisdom from on high; * and eagerly we draw from it, and richly we obtain * the great and secret treasure of the grace of the all-holy Trinity. * To the Lord we sing in praise: “For He is greatly glorified.”"
 
-meMA.Ode1C12.ode = miscellanea_en_US_goadedes.misc.Ode1
-meMA.Ode1C12.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode1C12.ode = he.h.m8_en_US_goadedes.heHE.IKekommeni.ode
+meMA.Ode1C12.mode = he.h.m8_en_US_goadedes.heHE.IKekommeni.mode
 meMA.Ode1C12.melody = he.h.m8_en_US_goadedes.heHE.IKekommeni.name
 meMA.Ode1C12.incipit = "When Christ revealed…"
 meMA.Ode1C12.text = "When Christ revealed to you heavenly mysteries, * at once explaining to you all the scriptures inspired by God, * He made you, O Apostle Luke, a wise initiate, * who preaches things ineffable to all. * And ardently you cried aloud, * saying: “Let us sing to the Lord, * for He is greatly glorified.”"
 
-meMA.Ode1C13.ode = miscellanea_en_US_goadedes.misc.Ode1
-meMA.Ode1C13.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode1C13.ode = he.h.m8_en_US_goadedes.heHE.IKekommeni.ode
+meMA.Ode1C13.mode = he.h.m8_en_US_goadedes.heHE.IKekommeni.mode
 meMA.Ode1C13.melody = he.h.m8_en_US_goadedes.heHE.IKekommeni.name
 meMA.Ode1C13.incipit = "The Church of Christ…"
 meMA.Ode1C13.text = "The Church of Christ ordained you to accompany * Apostle Paul, O St. Luke, when he was sent out to preach. * And as you followed in his footsteps and were close to him, * his grace was also evident in you. * And with him you cried aloud, * saying: “Let us sing to the Lord, * for He is greatly glorified.”"
 
-meMA.Ode1C1T.ode = miscellanea_en_US_goadedes.misc.Ode1
-meMA.Ode1C1T.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode1C1T.ode = he.h.m8_en_US_goadedes.heHE.IKekommeni.ode
+meMA.Ode1C1T.mode = he.h.m8_en_US_goadedes.heHE.IKekommeni.mode
 meMA.Ode1C1T.melody = he.h.m8_en_US_goadedes.heHE.IKekommeni.name
 meMA.Ode1C1T.incipit = "Apostle Luke, in your Gospel…"
 meMA.Ode1C1T.text = "Apostle Luke, in your Gospel you clarified * the manner of the divine and incomprehensible * conception of the Virgin Mary, who is praised by all. * Indeed, the Holy Spirit came on her, * and the Word overshadowed her. * Therefore let us sing to the Lord, * “For He is greatly glorified.”"
 
-meMA.Ode3C11.ode = miscellanea_en_US_goadedes.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode3C11.ode = he.h.m8_en_US_goadedes.heHE.SyEiToStereoma.ode
+meMA.Ode3C11.mode = he.h.m8_en_US_goadedes.heHE.SyEiToStereoma.mode
 meMA.Ode3C11.greekmelody = he.h.m8_en_US_goadedes.heHE.SyEiToStereoma.greekname
 meMA.Ode3C11.melody = he.h.m8_en_US_goadedes.heHE.SyEiToStereoma.name
 meMA.Ode3C11.incipit = "Luke, inspired Evangelist…"
 meMA.Ode3C11.text = "Luke, inspired Evangelist * your holy Gospel presents to all that from on high * Day shall dawn upon us * and shall visit humanity."
 
-meMA.Ode3C12.ode = miscellanea_en_US_goadedes.misc.Ode3
-meMA.Ode3C12.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode3C12.ode = he.h.m8_en_US_goadedes.heHE.SyEiToStereoma.ode
+meMA.Ode3C12.mode = he.h.m8_en_US_goadedes.heHE.SyEiToStereoma.mode
 meMA.Ode3C12.melody = he.h.m8_en_US_goadedes.heHE.SyEiToStereoma.name
 meMA.Ode3C12.incipit = "God inspired you…"
 meMA.Ode3C12.text = "God inspired you to do * excellent acts, O Evangelist, as well as write * with great admiration * the Apostles’ historic Acts."
 
-meMA.Ode3C13.ode = miscellanea_en_US_goadedes.misc.Ode3
-meMA.Ode3C13.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode3C13.ode = he.h.m8_en_US_goadedes.heHE.SyEiToStereoma.ode
+meMA.Ode3C13.mode = he.h.m8_en_US_goadedes.heHE.SyEiToStereoma.mode
 meMA.Ode3C13.melody = he.h.m8_en_US_goadedes.heHE.SyEiToStereoma.name
 meMA.Ode3C13.incipit = "Blessed great Apostle Paul…"
 meMA.Ode3C13.text = "Blessed great Apostle Paul, * in his Epistles, was first to write in praise of you, * and he wove your laurels * which he worthily laid on you."
 
-meMA.Ode3C1T.ode = miscellanea_en_US_goadedes.misc.Ode3
-meMA.Ode3C1T.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode3C1T.ode = he.h.m8_en_US_goadedes.heHE.SyEiToStereoma.ode
+meMA.Ode3C1T.mode = he.h.m8_en_US_goadedes.heHE.SyEiToStereoma.mode
 meMA.Ode3C1T.melody = he.h.m8_en_US_goadedes.heHE.SyEiToStereoma.name
 meMA.Ode3C1T.incipit = "Even as you prophesied…"
 meMA.Ode3C1T.text = "Even as you prophesied, * all generations of humankind now call you blessed, * O all-holy Virgin, * for through you we are being saved."
 
-meMA.Ode3H.ode = miscellanea_en_US_goadedes.misc.Ode3
-meMA.Ode3H.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode3H.ode = he.h.m8_en_US_goadedes.heHE.SyEiToStereoma.ode
+meMA.Ode3H.mode = he.h.m8_en_US_goadedes.heHE.SyEiToStereoma.mode
 meMA.Ode3H.greekmelody = he.h.m8_en_US_goadedes.heHE.SyEiToStereoma.greekname
 meMA.Ode3H.melody = he.h.m8_en_US_goadedes.heHE.SyEiToStereoma.melody
 meMA.Ode3H.incipit = he.h.m8_en_US_goadedes.heHE.SyEiToStereoma.incipit
 meMA.Ode3H.text = he.h.m8_en_US_goadedes.heHE.SyEiToStereoma.text
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode3Kathisma1.mode = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.greekname
 meMA.Ode3Kathisma1.melody = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.name
 meMA.Ode3Kathisma1.incipit = "As a travel companion…"
 meMA.Ode3Kathisma1.text = "As a travel companion of Apostle Paul, * you endured every peril with fortitude, * all-lauded Evangelist and Apostle of Christ the Lord. * And you finished the race of the faith via martyrdom; * and together with him now in heaven you celebrate. * O all-honored Luke, as a proclaimer and author * of Christ’s holy Gospel, you have enlightened whole wide world. * And we therefore pray to you: * Intercede with Christ our God, that He grant forgiveness of offenses, * to us who celebrate your holy memory with faith and love."
 
-meMA.Ode3KathismaT.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode3KathismaT.mode = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.mode
 meMA.Ode3KathismaT.melody = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.name
 meMA.Ode3KathismaT.incipit = "…"
 meMA.Ode3KathismaT.text = ""
 
-meMA.Ode4C11.ode = miscellanea_en_US_goadedes.misc.Ode4
-meMA.Ode4C11.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode4C11.ode = he.h.m8_en_US_goadedes.heHE.EpevisEfIppous.ode
+meMA.Ode4C11.mode = he.h.m8_en_US_goadedes.heHE.EpevisEfIppous.mode
 meMA.Ode4C11.greekmelody = he.h.m8_en_US_goadedes.heHE.EpevisEfIppous.greekname
 meMA.Ode4C11.melody = he.h.m8_en_US_goadedes.heHE.EpevisEfIppous.name
 meMA.Ode4C11.incipit = "O Luke, when the light…"
 meMA.Ode4C11.text = "O Luke, when the light of the Holy Spirit illumined you * you were granted the privilege of writing down * His divine laws in your own hand for one Theophilos, * and for all who are singing, * faithfully, “Glory to Your strength, O Lord!”"
 
-meMA.Ode4C12.ode = miscellanea_en_US_goadedes.misc.Ode4
-meMA.Ode4C12.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode4C12.ode = he.h.m8_en_US_goadedes.heHE.EpevisEfIppous.ode
+meMA.Ode4C12.mode = he.h.m8_en_US_goadedes.heHE.EpevisEfIppous.mode
 meMA.Ode4C12.melody = he.h.m8_en_US_goadedes.heHE.EpevisEfIppous.name
 meMA.Ode4C12.incipit = "The grace of the all-holy Spirit…"
 meMA.Ode4C12.text = "The grace of the all-holy Spirit made you its dwelling place. * It was richly poured out on your lips, O Luke; * and you became a herald of the peace and love of God, * unto all who are singing, * faithfully, “Glory to Your strength, O Lord!”"
 
-meMA.Ode4C13.ode = miscellanea_en_US_goadedes.misc.Ode4
-meMA.Ode4C13.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode4C13.ode = he.h.m8_en_US_goadedes.heHE.EpevisEfIppous.ode
+meMA.Ode4C13.mode = he.h.m8_en_US_goadedes.heHE.EpevisEfIppous.mode
 meMA.Ode4C13.melody = he.h.m8_en_US_goadedes.heHE.EpevisEfIppous.name
 meMA.Ode4C13.incipit = "O glorious Luke…"
 meMA.Ode4C13.text = "O glorious Luke, you shared the struggles with Apostle Paul, * and you rightly received the rewards with him, * to reign in heaven, where you now forever celebrate, * and sing aloud together * joyfully, “Glory to Your strength, O Lord!”"
 
-meMA.Ode4C14.ode = miscellanea_en_US_goadedes.misc.Ode4
-meMA.Ode4C14.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode4C14.ode = he.h.m8_en_US_goadedes.heHE.EpevisEfIppous.ode
+meMA.Ode4C14.mode = he.h.m8_en_US_goadedes.heHE.EpevisEfIppous.mode
 meMA.Ode4C14.melody = he.h.m8_en_US_goadedes.heHE.EpevisEfIppous.name
 meMA.Ode4C14.incipit = "O Luke, when the Lord…"
 meMA.Ode4C14.text = "O Luke, when the Lord found your intellect to be beautiful, * radiating brilliantly with the divine rays, * then He appointed you as herald and evangelist * unto all who are singing, * faithfully, “Glory to Your strength, O Lord!”"
 
-meMA.Ode4C1T.ode = miscellanea_en_US_goadedes.misc.Ode4
-meMA.Ode4C1T.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode4C1T.ode = he.h.m8_en_US_goadedes.heHE.EpevisEfIppous.ode
+meMA.Ode4C1T.mode = he.h.m8_en_US_goadedes.heHE.EpevisEfIppous.mode
 meMA.Ode4C1T.melody = he.h.m8_en_US_goadedes.heHE.EpevisEfIppous.name
 meMA.Ode4C1T.incipit = "As Luke recorded…"
 meMA.Ode4C1T.text = "As Luke recorded in his Gospel, the Virgin Mother said, * the Lord has put down the mighty from their thrones, * and He has filled the hungry with good things and grace divine, * the faithful who are singing, * unto Him, “Glory to Your strength, O Lord!”"
 
-meMA.Ode5C11.ode = miscellanea_en_US_goadedes.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode5C11.ode = he.h.m8_en_US_goadedes.heHE.FotisonImas.ode
+meMA.Ode5C11.mode = he.h.m8_en_US_goadedes.heHE.FotisonImas.mode
 meMA.Ode5C11.greekmelody = he.h.m8_en_US_goadedes.heHE.FotisonImas.greekname
 meMA.Ode5C11.melody = he.h.m8_en_US_goadedes.heHE.FotisonImas.name
 meMA.Ode5C11.incipit = "When you had received…"
 meMA.Ode5C11.text = "When you had received * in your heart the spiritual light, * having been purified of every former stain, * O Luke, obeying the law of love, you shared it with all."
 
-meMA.Ode5C12.ode = miscellanea_en_US_goadedes.misc.Ode5
-meMA.Ode5C12.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode5C12.ode = he.h.m8_en_US_goadedes.heHE.FotisonImas.ode
+meMA.Ode5C12.mode = he.h.m8_en_US_goadedes.heHE.FotisonImas.mode
 meMA.Ode5C12.melody = he.h.m8_en_US_goadedes.heHE.FotisonImas.name
 meMA.Ode5C12.incipit = "You were all aglow…"
 meMA.Ode5C12.text = "You were all aglow * with the flashing rays of grace divine, * O Apostle and Evangelist St. Luke; * with a fiery tongue you uttered words inspired by God."
 
-meMA.Ode5C13.ode = miscellanea_en_US_goadedes.misc.Ode5
-meMA.Ode5C13.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode5C13.ode = he.h.m8_en_US_goadedes.heHE.FotisonImas.ode
+meMA.Ode5C13.mode = he.h.m8_en_US_goadedes.heHE.FotisonImas.mode
 meMA.Ode5C13.melody = he.h.m8_en_US_goadedes.heHE.FotisonImas.name
 meMA.Ode5C13.incipit = "Wise Apostle Paul…"
 meMA.Ode5C13.text = "Wise Apostle Paul * called you his beloved co-worker * in the work of grace; for longingly, O Luke, * you had joined him on his journeys, O Evangelist."
 
-meMA.Ode5C1T.ode = miscellanea_en_US_goadedes.misc.Ode5
-meMA.Ode5C1T.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode5C1T.ode = he.h.m8_en_US_goadedes.heHE.FotisonImas.ode
+meMA.Ode5C1T.mode = he.h.m8_en_US_goadedes.heHE.FotisonImas.mode
 meMA.Ode5C1T.melody = he.h.m8_en_US_goadedes.heHE.FotisonImas.name
 meMA.Ode5C1T.incipit = "Maiden pure, rejoice…"
 meMA.Ode5C1T.text = "Maiden pure, rejoice! * Your virginity is prized indeed. * Through you our ancestral mother is restored, * and the curse was lifted from our forefather."
 
-meMA.Ode6C11.ode = miscellanea_en_US_goadedes.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode6C11.ode = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.ode
+meMA.Ode6C11.mode = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.mode
 meMA.Ode6C11.greekmelody = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.greekname
 meMA.Ode6C11.melody = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.name
 meMA.Ode6C11.incipit = "Like Moses, when you went up…"
 meMA.Ode6C11.text = "Like Moses, when you went up the holy mount * of the virtues, you conversed with your Loved One; * and as the prophet received the two tablets * inscribed by God, blessed Luke, you received the two * books written by the Spirit’s hand, * O Apostle and teacher of all the world."
 
-meMA.Ode6C12.ode = miscellanea_en_US_goadedes.misc.Ode6
-meMA.Ode6C12.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode6C12.ode = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.ode
+meMA.Ode6C12.mode = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.mode
 meMA.Ode6C12.melody = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.name
 meMA.Ode6C12.incipit = "The whole world was enlightened…"
 meMA.Ode6C12.text = "The whole world was enlightened by what you taught * as the holy Church’s rhetor and teacher. * O God-inspired Luke, you were on fire * with the rays of the uncreated Trinity * and you became much like a star, * shining light over all of the universe."
 
-meMA.Ode6C13.ode = miscellanea_en_US_goadedes.misc.Ode6
-meMA.Ode6C13.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode6C13.ode = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.ode
+meMA.Ode6C13.mode = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.mode
 meMA.Ode6C13.melody = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.name
 meMA.Ode6C13.incipit = "Divinely inspired Saint…"
 meMA.Ode6C13.text = "Divinely inspired Saint, even today * as of old, you cure the ills and diseases * of soul and body. The grace of the Spirit * and healing gift was entrusted to you by God. * Apostle Paul referred to you * as beloved physician, O holy Luke."
 
-meMA.Ode6C1T.ode = miscellanea_en_US_goadedes.misc.Ode6
-meMA.Ode6C1T.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode6C1T.ode = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.ode
+meMA.Ode6C1T.mode = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.mode
 meMA.Ode6C1T.melody = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.name
 meMA.Ode6C1T.incipit = "The Lord God regarded you…"
 meMA.Ode6C1T.text = "The Lord God regarded you, all-blameless one, * when He came and was renewing my essence, * O Theotokos; and He who is mighty * indeed has done those great things for you, as you said. * And also through you He saved me * from corruption, as God in His love for man."
 
-meMA.Ode6H.ode = miscellanea_en_US_goadedes.misc.Ode6
-meMA.Ode6H.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode6H.ode = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.ode
+meMA.Ode6H.mode = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.mode
 meMA.Ode6H.greekmelody = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.greekname
 meMA.Ode6H.melody = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.melody
 meMA.Ode6H.incipit = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.incipit
 meMA.Ode6H.text = he.h.m8_en_US_goadedes.heHE.TinDeisinEkcheo.text
 
-meMA.Kontakion1.mode = miscellanea_en_US_goadedes.misc.Mode4
+meMA.Kontakion1.mode = he.a.m4_en_US_goadedes.heAU.EpefanisSimeron.mode
 meMA.Kontakion1.greekmelody = he.a.m4_en_US_goadedes.heAU.EpefanisSimeron.greekname
 meMA.Kontakion1.melody = he.a.m4_en_US_goadedes.heAU.EpefanisSimeron.name
 meMA.Kontakion1.incipit = "…"
@@ -288,131 +288,131 @@ meMA.Kontakion1.text = ""
 
 meMA.Oikos1.text = ""
 
-meMA.Ode7C11.ode = miscellanea_en_US_goadedes.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode7C11.ode = he.h.m8_en_US_goadedes.heHE.PaidesEvraion.ode
+meMA.Ode7C11.mode = he.h.m8_en_US_goadedes.heHE.PaidesEvraion.mode
 meMA.Ode7C11.greekmelody = he.h.m8_en_US_goadedes.heHE.PaidesEvraion.greekname
 meMA.Ode7C11.melody = he.h.m8_en_US_goadedes.heHE.PaidesEvraion.name
 meMA.Ode7C11.incipit = "Oh, how the Master…"
 meMA.Ode7C11.text = "Oh, how the Master, having risen * from the sepulcher, appeared to His disciples, * to Cleopas and Luke! They saw Him, and they cried out, “Blessed are You, O Lord, the God * of our fathers to the ages.”"
 
-meMA.Ode7C12.ode = miscellanea_en_US_goadedes.misc.Ode7
-meMA.Ode7C12.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode7C12.ode = he.h.m8_en_US_goadedes.heHE.PaidesEvraion.ode
+meMA.Ode7C12.mode = he.h.m8_en_US_goadedes.heHE.PaidesEvraion.mode
 meMA.Ode7C12.melody = he.h.m8_en_US_goadedes.heHE.PaidesEvraion.name
 meMA.Ode7C12.incipit = "You had the Logos…"
 meMA.Ode7C12.text = "You had the Logos going with you, * as you walked the path of life as His Apostle. * And He opened to you, O Luke, the gates of heaven. * And you are singing, “Blessed are you, * Lord my God, unto the ages!”"
 
-meMA.Ode7C13.ode = miscellanea_en_US_goadedes.misc.Ode7
-meMA.Ode7C13.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode7C13.ode = he.h.m8_en_US_goadedes.heHE.PaidesEvraion.ode
+meMA.Ode7C13.mode = he.h.m8_en_US_goadedes.heHE.PaidesEvraion.mode
 meMA.Ode7C13.melody = he.h.m8_en_US_goadedes.heHE.PaidesEvraion.name
 meMA.Ode7C13.incipit = "Luke, you became…"
 meMA.Ode7C13.text = "Luke, you became the Holy Spirit’s * human harp that played the God-inspired music * and illumined and taught the people all to cry out, * “Blessed are You, O Lord, the God * of our fathers to the ages.”"
 
-meMA.Ode7C1T.ode = miscellanea_en_US_goadedes.misc.Ode7
-meMA.Ode7C1T.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode7C1T.ode = he.h.m8_en_US_goadedes.heHE.PaidesEvraion.ode
+meMA.Ode7C1T.mode = he.h.m8_en_US_goadedes.heHE.PaidesEvraion.mode
 meMA.Ode7C1T.melody = he.h.m8_en_US_goadedes.heHE.PaidesEvraion.name
 meMA.Ode7C1T.incipit = "Mother of God…"
 meMA.Ode7C1T.text = "Mother of God, you were saluted * by the Archangel, who said, “Rejoice!” O Virgin. * We the faithful extol your childbirth and cry out: * Blessed is the fruit of your womb, * O all-pure and holy Lady."
 
-meMA.Ode8C11.ode = miscellanea_en_US_goadedes.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode8C11.ode = he.h.m8_en_US_goadedes.heHE.TonEnOreiAgio.ode
+meMA.Ode8C11.mode = he.h.m8_en_US_goadedes.heHE.TonEnOreiAgio.mode
 meMA.Ode8C11.greekmelody = he.h.m8_en_US_goadedes.heHE.TonEnOreiAgio.greekname
 meMA.Ode8C11.melody = he.h.m8_en_US_goadedes.heHE.TonEnOreiAgio.name
 meMA.Ode8C11.incipit = "We the faithful receive…"
 meMA.Ode8C11.text = "We the faithful receive the books you authored * as if God-inscribed tablets, O Apostle, * and we delight in grace’s enlightenment, * as we praise Lord and exalt Him beyond measure, unto all the ages."
 
-meMA.Ode8C12.ode = miscellanea_en_US_goadedes.misc.Ode8
-meMA.Ode8C12.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode8C12.ode = he.h.m8_en_US_goadedes.heHE.TonEnOreiAgio.ode
+meMA.Ode8C12.mode = he.h.m8_en_US_goadedes.heHE.TonEnOreiAgio.mode
 meMA.Ode8C12.melody = he.h.m8_en_US_goadedes.heHE.TonEnOreiAgio.name
 meMA.Ode8C12.incipit = "To enlighten the people…"
 meMA.Ode8C12.text = "To enlighten the people and to teach them * all the doctrines of grace, the Holy Spirit * used your tongue as an instrument, Apostle Luke. * Now they praise Lord and exalt Him beyond measure, unto all the ages."
 
-meMA.Ode8C13.ode = miscellanea_en_US_goadedes.misc.Ode8
-meMA.Ode8C13.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode8C13.ode = he.h.m8_en_US_goadedes.heHE.TonEnOreiAgio.ode
+meMA.Ode8C13.mode = he.h.m8_en_US_goadedes.heHE.TonEnOreiAgio.mode
 meMA.Ode8C13.melody = he.h.m8_en_US_goadedes.heHE.TonEnOreiAgio.name
 meMA.Ode8C13.incipit = "O Evangelist Luke…"
 meMA.Ode8C13.text = "O Evangelist Luke, as the yoke-fellow * and companion of Paul the theologian, * the two of you were bound together honorably, * as you praise Lord and exalt Him beyond measure, unto all the ages."
 
-meMA.Ode8C14.ode = miscellanea_en_US_goadedes.misc.Ode8
-meMA.Ode8C14.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode8C14.ode = he.h.m8_en_US_goadedes.heHE.TonEnOreiAgio.ode
+meMA.Ode8C14.mode = he.h.m8_en_US_goadedes.heHE.TonEnOreiAgio.mode
 meMA.Ode8C14.melody = he.h.m8_en_US_goadedes.heHE.TonEnOreiAgio.name
 meMA.Ode8C14.incipit = "With your words…"
 meMA.Ode8C14.text = "With your words, like a net that God had woven, * O Apostle, you caught those who were captives * of pagan error and led them to the light of faith, * as they praise Lord and exalt Him beyond measure, unto all the ages."
 
-meMA.Ode8C1T.ode = miscellanea_en_US_goadedes.misc.Ode8
-meMA.Ode8C1T.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode8C1T.ode = he.h.m8_en_US_goadedes.heHE.TonEnOreiAgio.ode
+meMA.Ode8C1T.mode = he.h.m8_en_US_goadedes.heHE.TonEnOreiAgio.mode
 meMA.Ode8C1T.melody = he.h.m8_en_US_goadedes.heHE.TonEnOreiAgio.name
 meMA.Ode8C1T.incipit = "By Elizabeth you were called…"
 meMA.Ode8C1T.text = "By Elizabeth you were called the Mother * of the Lord, as she proved to be a prophet * being pregnant with the Baptist and Forerunner, * saying, “Praise Lord and exalt Him beyond measure, unto all the ages.”"
 
-meMA.Ode8H.ode = miscellanea_en_US_goadedes.misc.Ode8
-meMA.Ode8H.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode8H.ode = he.h.m8_en_US_goadedes.heHE.TonEnOreiAgio.ode
+meMA.Ode8H.mode = he.h.m8_en_US_goadedes.heHE.TonEnOreiAgio.mode
 meMA.Ode8H.greekmelody = he.h.m8_en_US_goadedes.heHE.TonEnOreiAgio.greekname
 meMA.Ode8H.melody = he.h.m8_en_US_goadedes.heHE.TonEnOreiAgio.melody
 meMA.Ode8H.incipit = he.h.m8_en_US_goadedes.heHE.TonEnOreiAgio.incipit
 meMA.Ode8H.text = he.h.m8_en_US_goadedes.heHE.TonEnOreiAgio.text
 
-meMA.Ode9C11.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode9C11.ode = he.h.m8_en_US_goadedes.heHE.OrousParilthes.ode
+meMA.Ode9C11.mode = he.h.m8_en_US_goadedes.heHE.OrousParilthes.mode
 meMA.Ode9C11.greekmelody = he.h.m8_en_US_goadedes.heHE.OrousParilthes.greekname
 meMA.Ode9C11.melody = he.h.m8_en_US_goadedes.heHE.OrousParilthes.name
 meMA.Ode9C11.incipit = "Luke, you attained…"
 meMA.Ode9C11.text = "Luke, you attained to the ultimate * of all things desired, O all-holy Evangelist. * Apostle, you have clearly obtained a blessed end, * seeing the truth, no longer * in mirrors dimly, but now face to face."
 
-meMA.Ode9C12.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9C12.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode9C12.ode = he.h.m8_en_US_goadedes.heHE.OrousParilthes.ode
+meMA.Ode9C12.mode = he.h.m8_en_US_goadedes.heHE.OrousParilthes.mode
 meMA.Ode9C12.melody = he.h.m8_en_US_goadedes.heHE.OrousParilthes.name
 meMA.Ode9C12.incipit = "Luke, in the world…"
 meMA.Ode9C12.text = "Luke, in the world you were radiant * like the sun, and now all inspired you are standing near * the Trinity on high with Paul, O theologian. * As you both now behold God, * we faithful never cease to magnify you."
 
-meMA.Ode9C13.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9C13.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode9C13.ode = he.h.m8_en_US_goadedes.heHE.OrousParilthes.ode
+meMA.Ode9C13.mode = he.h.m8_en_US_goadedes.heHE.OrousParilthes.mode
 meMA.Ode9C13.melody = he.h.m8_en_US_goadedes.heHE.OrousParilthes.name
 meMA.Ode9C13.incipit = "Luke, pray for us…"
 meMA.Ode9C13.text = "Luke, pray for us who are praising you, * that we may be gladdened by luminous rays from you, * all-blessed Saint, and ask God for peace in all the world, * O holy theologian, * and we will never cease to magnify you."
 
-meMA.Ode9C14.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9C14.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode9C14.ode = he.h.m8_en_US_goadedes.heHE.OrousParilthes.ode
+meMA.Ode9C14.mode = he.h.m8_en_US_goadedes.heHE.OrousParilthes.mode
 meMA.Ode9C14.melody = he.h.m8_en_US_goadedes.heHE.OrousParilthes.name
 meMA.Ode9C14.incipit = "Luke, as you stand…"
 meMA.Ode9C14.text = "Luke, as you stand near the King of all, * you are decorated with God-given dignity; * the halo of divine beauty was awarded you. * And now, O theologian, * we faithful never cease to magnify you."
 
-meMA.Ode9C1T.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9C1T.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode9C1T.ode = he.h.m8_en_US_goadedes.heHE.OrousParilthes.ode
+meMA.Ode9C1T.mode = he.h.m8_en_US_goadedes.heHE.OrousParilthes.mode
 meMA.Ode9C1T.melody = he.h.m8_en_US_goadedes.heHE.OrousParilthes.name
 meMA.Ode9C1T.incipit = "You received the Word…"
 meMA.Ode9C1T.text = "You received the Word who was without flesh, * wishing to refashion my nature as He so willed. * He took on flesh, O Virgin, and you gave birth to Him. * Therefore, O Theotokos, * we faithful never cease to magnify you."
 
-meMA.Ode9H.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9H.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode9H.ode = he.h.m8_en_US_goadedes.heHE.OrousParilthes.ode
+meMA.Ode9H.mode = he.h.m8_en_US_goadedes.heHE.OrousParilthes.mode
 meMA.Ode9H.greekmelody = he.h.m8_en_US_goadedes.heHE.OrousParilthes.greekname
 meMA.Ode9H.melody = he.h.m8_en_US_goadedes.heHE.OrousParilthes.melody
 meMA.Ode9H.incipit = he.h.m8_en_US_goadedes.heHE.OrousParilthes.incipit
 meMA.Ode9H.text = he.h.m8_en_US_goadedes.heHE.OrousParilthes.text
 
-meMA.Exaposteilarion1.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.Exaposteilarion1.mode = he.a.m2_en_US_goadedes.heAU.ToisMathitaisSynelthomen.mode
 meMA.Exaposteilarion1.greekmelody = he.a.m2_en_US_goadedes.heAU.ToisMathitaisSynelthomen.greekname
 meMA.Exaposteilarion1.melody = he.a.m2_en_US_goadedes.heAU.ToisMathitaisSynelthomen.name
 meMA.Exaposteilarion1.incipit = "…"
 meMA.Exaposteilarion1.text = ""
 
-meMA.ExapTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode2
+meMA.ExapTheotokion.mode = he.a.m2_en_US_goadedes.heAU.ToisMathitaisSynelthomen.mode
 meMA.ExapTheotokion.melody = he.a.m2_en_US_goadedes.heAU.ToisMathitaisSynelthomen.name
 meMA.ExapTheotokion.incipit = "…"
 meMA.ExapTheotokion.text = ""
 
 meMA.Lauds1.note = ""
-meMA.Lauds1.mode = miscellanea_en_US_goadedes.misc.Mode1
+meMA.Lauds1.mode = he.a.m1_en_US_goadedes.heAU.NefelinSeFotos.mode
 meMA.Lauds1.greekmelody = he.a.m1_en_US_goadedes.heAU.NefelinSeFotos.greekname
 meMA.Lauds1.melody = he.a.m1_en_US_goadedes.heAU.NefelinSeFotos.name
 meMA.Lauds1.incipit = "…"
 meMA.Lauds1.text = ""
 
-meMA.Lauds2.mode = miscellanea_en_US_goadedes.misc.Mode1
+meMA.Lauds2.mode = he.a.m1_en_US_goadedes.heAU.NefelinSeFotos.mode
 meMA.Lauds2.melody = he.a.m1_en_US_goadedes.heAU.NefelinSeFotos.name
 meMA.Lauds2.incipit = "…"
 meMA.Lauds2.text = ""
 
-meMA.Lauds3.mode = miscellanea_en_US_goadedes.misc.Mode1
+meMA.Lauds3.mode = he.a.m1_en_US_goadedes.heAU.NefelinSeFotos.mode
 meMA.Lauds3.melody = he.a.m1_en_US_goadedes.heAU.NefelinSeFotos.name
 meMA.Lauds3.incipit = "…"
 meMA.Lauds3.text = ""
@@ -466,24 +466,24 @@ alt1.meVE.LityGlory.melody = miscellanea_en_US_goadedes.misc.Idiomelon
 alt1.meVE.LityGlory.incipit = "…"
 alt1.meVE.LityGlory.text = ""
 
-alt1.meVE.LityBoth.mode = miscellanea_en_US_goadedes.misc.Mode8
+alt1.meVE.LityBoth.mode = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.mode
 alt1.meVE.LityBoth.melody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.name
 alt1.meVE.LityBoth.incipit = "…"
 alt1.meVE.LityBoth.text = ""
 
-alt1.meVE.Apolytikion3.mode = miscellanea_en_US_goadedes.misc.Mode1
+alt1.meVE.Apolytikion3.mode = he.a.m1_en_US_goadedes.heAU.TisErimouPolitis.mode
 alt1.meVE.Apolytikion3.greekmelody = he.a.m1_en_US_goadedes.heAU.TisErimouPolitis.greekname
 alt1.meVE.Apolytikion3.melody = he.a.m1_en_US_goadedes.heAU.TisErimouPolitis.name
 alt1.meVE.Apolytikion3.incipit = "…"
 alt1.meVE.Apolytikion3.text = ""
 
-alt1.meMA.Kathisma11.mode = miscellanea_en_US_goadedes.misc.Mode8
+alt1.meMA.Kathisma11.mode = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.mode
 alt1.meMA.Kathisma11.greekmelody = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.greekname
 alt1.meMA.Kathisma11.melody = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.name
 alt1.meMA.Kathisma11.incipit = "…"
 alt1.meMA.Kathisma11.text = ""
 
-alt1.meMA.Kathisma12.mode = miscellanea_en_US_goadedes.misc.Mode8
+alt1.meMA.Kathisma12.mode = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.mode
 alt1.meMA.Kathisma12.greekmelody = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.greekname
 alt1.meMA.Kathisma12.melody = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.name
 alt1.meMA.Kathisma12.incipit = "…"
@@ -494,25 +494,25 @@ alt1.meMA.Kathisma1T.melody = me.m06.d29_en_US_goadedes.meMA.Kathisma2T.melody
 alt1.meMA.Kathisma1T.incipit = me.m06.d29_en_US_goadedes.meMA.Kathisma2T.incipit
 alt1.meMA.Kathisma1T.text = me.m06.d29_en_US_goadedes.meMA.Kathisma2T.text
 
-alt1.meMA.Kathisma21.mode = miscellanea_en_US_goadedes.misc.Mode4
+alt1.meMA.Kathisma21.mode = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.mode
 alt1.meMA.Kathisma21.greekmelody = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.greekname
 alt1.meMA.Kathisma21.melody = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.name
 alt1.meMA.Kathisma21.incipit = "…"
 alt1.meMA.Kathisma21.text = ""
 
-alt1.meMA.Kathisma2T.mode = miscellanea_en_US_goadedes.misc.Mode4
+alt1.meMA.Kathisma2T.mode = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.mode
 alt1.meMA.Kathisma2T.greekmelody = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.greekname
 alt1.meMA.Kathisma2T.melody = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.melody
 alt1.meMA.Kathisma2T.incipit = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.incipit
 alt1.meMA.Kathisma2T.text = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.text
 
-alt1.meMA.Kathisma31.mode = miscellanea_en_US_goadedes.misc.Mode8
+alt1.meMA.Kathisma31.mode = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.mode
 alt1.meMA.Kathisma31.greekmelody = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.greekname
 alt1.meMA.Kathisma31.melody = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.name
 alt1.meMA.Kathisma31.incipit = "…"
 alt1.meMA.Kathisma31.text = ""
 
-alt1.meMA.Kathisma32.mode = miscellanea_en_US_goadedes.misc.Mode8
+alt1.meMA.Kathisma32.mode = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.mode
 alt1.meMA.Kathisma32.greekmelody = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.greekname
 alt1.meMA.Kathisma32.melody = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.name
 alt1.meMA.Kathisma32.incipit = "…"
@@ -538,18 +538,18 @@ alt1.meMA.PostGospelIdiomelon.melody = ""
 alt1.meMA.PostGospelIdiomelon.incipit = me.m10.d18_en_US_goadedes.meVE.AposGlory.incipit
 alt1.meMA.PostGospelIdiomelon.text = me.m10.d18_en_US_goadedes.meVE.AposGlory.text
 
-alt1.meMA.Lauds1.mode = miscellanea_en_US_goadedes.misc.Mode1
+alt1.meMA.Lauds1.mode = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.mode
 alt1.meMA.Lauds1.greekmelody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.greekname
 alt1.meMA.Lauds1.melody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.name
 alt1.meMA.Lauds1.incipit = "…"
 alt1.meMA.Lauds1.text = ""
 
-alt1.meMA.Lauds2.mode = miscellanea_en_US_goadedes.misc.Mode1
+alt1.meMA.Lauds2.mode = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.mode
 alt1.meMA.Lauds2.melody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.name
 alt1.meMA.Lauds2.incipit = "…"
 alt1.meMA.Lauds2.text = ""
 
-alt1.meMA.Lauds3.mode = miscellanea_en_US_goadedes.misc.Mode1
+alt1.meMA.Lauds3.mode = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.mode
 alt1.meMA.Lauds3.melody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.name
 alt1.meMA.Lauds3.incipit = "…"
 alt1.meMA.Lauds3.text = ""

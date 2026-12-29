@@ -15,17 +15,17 @@ ocSV.Dogmatic.melody = ""
 ocSV.Dogmatic.incipit = "What a grand mystery…"
 ocSV.Dogmatic.text = "What a grand mystery! I see the miracles, I proclaim the divinity, and I do not deny the humanity. For Emmanuel opened the gates of His mother’s organs, and as benevolent God He did not rupture the seals of her virginity. He came out of the womb as He had through hearing entered it. He was incarnate as He was conceived. Impassibly He entered, ineffably He came out, even as the Prophet said of old, “This gate shall remain shut; it shall not be opened, and no one shall enter by it,” except the Lord, the God of Israel alone, who has the great mercy."
 
-ocSV.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode2
+ocSV.Aposticha1.mode = he.a.m2_en_US_goadedes.heAU.OteEkTouXylou.mode
 ocSV.Aposticha1.melody = he.a.m2_en_US_goadedes.heAU.OteEkTouXylou.name
 ocSV.Aposticha1.incipit = "…"
 ocSV.Aposticha1.text = ""
 
-ocSV.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode2
+ocSV.Aposticha2.mode = he.a.m2_en_US_goadedes.heAU.OteEkTouXylou.mode
 ocSV.Aposticha2.melody = he.a.m2_en_US_goadedes.heAU.OteEkTouXylou.name
 ocSV.Aposticha2.incipit = "…"
 ocSV.Aposticha2.text = ""
 
-ocSV.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode2
+ocSV.Aposticha3.mode = he.a.m2_en_US_goadedes.heAU.OteEkTouXylou.mode
 ocSV.Aposticha3.melody = he.a.m2_en_US_goadedes.heAU.OteEkTouXylou.name
 ocSV.Aposticha3.incipit = "…"
 ocSV.Aposticha3.text = ""
@@ -252,13 +252,13 @@ ocMO.Ode6T.melody = he.h.m2_en_US_goadedes.heHE.EnAvyssoPtaismaton.name
 ocMO.Ode6T.incipit = "…"
 ocMO.Ode6T.text = ""
 
-ocMO.Kathisma21.mode = miscellanea_en_US_goadedes.misc.Mode2
+ocMO.Kathisma21.mode = he.a.m2_en_US_goadedes.heAU.EfsplagchniasYparchousa.mode
 ocMO.Kathisma21.greekmelody = he.a.m2_en_US_goadedes.heAU.EfsplagchniasYparchousa.greekname
 ocMO.Kathisma21.melody = he.a.m2_en_US_goadedes.heAU.EfsplagchniasYparchousa.name
 ocMO.Kathisma21.incipit = "We implore You to buoy us…"
 ocMO.Kathisma21.text = "We implore You to buoy us, O Lord, * in the sea of Your compassion and love, and accept us. * Look upon the people glorifying You, * and receive the songs of those who pray to You, * O all-holy Trinity, the one unoriginate * God of all, in whom we hope, * that You will forgive us our iniquities."
 
-ocMO.Kathisma22.mode = miscellanea_en_US_goadedes.misc.Mode2
+ocMO.Kathisma22.mode = he.a.m2_en_US_goadedes.heAU.EfsplagchniasYparchousa.mode
 ocMO.Kathisma22.melody = he.a.m2_en_US_goadedes.heAU.EfsplagchniasYparchousa.name
 ocMO.Kathisma22.incipit = "As the Mother of God, you bore…"
 ocMO.Kathisma22.text = "As the Mother of God, you bore the source * of compassion, good Lady, and you are sympathetic. * We the faithful seek assistance first from you. * You assuage our sorrows and you comfort us. * And now we all pray to you with faith to deliver us * from every evil and woe. * We are blest in having your exceptional help."
@@ -685,7 +685,7 @@ ocMA.OdeS6C32.melody = he.h.m2_en_US_goadedes.heHE.IchouRimatonDeiseos.name
 ocMA.OdeS6C32.incipit = "…"
 ocMA.OdeS6C32.text = ""
 
-ocMA.Kontakion.mode = miscellanea_en_US_goadedes.misc.Mode2
+ocMA.Kontakion.mode = he.a.m2_en_US_goadedes.heAU.TaAnoZiton.mode
 ocMA.Kontakion.melody = he.a.m2_en_US_goadedes.heAU.TaAnoZiton.name
 ocMA.Kontakion.incipit = "Omnipotent Lord…"
 ocMA.Kontakion.text = "Omnipotent Lord, You rose from the sepulcher. * The netherworld saw the miracle and was stupefied, * for the dead were also raised. * But creation saw it and rejoiced with You; * Adam also greatly rejoiced. * O my Savior, the world forever sings Your praise."
@@ -912,42 +912,42 @@ ocMA.ApolTheotokion.melody = ""
 ocMA.ApolTheotokion.incipit = ho.ho03_en_US_goadedes.hoMA.SunTroparion1.incipit
 ocMA.ApolTheotokion.text = ho.ho03_en_US_goadedes.hoMA.SunTroparion1.text
 
-ocLI.Beatitudes1.mode = miscellanea_en_US_goadedes.misc.Mode2
+ocLI.Beatitudes1.mode = he.h.m2_en_US_goadedes.heHE.SyToLogoSouKyrie.mode
 ocLI.Beatitudes1.melody = he.h.m2_en_US_goadedes.heHE.SyToLogoSouKyrie.name
 ocLI.Beatitudes1.incipit = "…"
 ocLI.Beatitudes1.text = ""
 
-ocLI.Beatitudes2.mode = miscellanea_en_US_goadedes.misc.Mode2
+ocLI.Beatitudes2.mode = he.h.m2_en_US_goadedes.heHE.SyToLogoSouKyrie.mode
 ocLI.Beatitudes2.melody = he.h.m2_en_US_goadedes.heHE.SyToLogoSouKyrie.name
 ocLI.Beatitudes2.incipit = "…"
 ocLI.Beatitudes2.text = ""
 
-ocLI.Beatitudes3.mode = miscellanea_en_US_goadedes.misc.Mode2
+ocLI.Beatitudes3.mode = he.h.m2_en_US_goadedes.heHE.SyToLogoSouKyrie.mode
 ocLI.Beatitudes3.melody = he.h.m2_en_US_goadedes.heHE.SyToLogoSouKyrie.name
 ocLI.Beatitudes3.incipit = "…"
 ocLI.Beatitudes3.text = ""
 
-ocLI.Beatitudes4.mode = miscellanea_en_US_goadedes.misc.Mode2
+ocLI.Beatitudes4.mode = he.h.m2_en_US_goadedes.heHE.SyToLogoSouKyrie.mode
 ocLI.Beatitudes4.melody = he.h.m2_en_US_goadedes.heHE.SyToLogoSouKyrie.name
 ocLI.Beatitudes4.incipit = "…"
 ocLI.Beatitudes4.text = ""
 
-ocLI.Beatitudes5.mode = miscellanea_en_US_goadedes.misc.Mode2
+ocLI.Beatitudes5.mode = he.h.m2_en_US_goadedes.heHE.SyToLogoSouKyrie.mode
 ocLI.Beatitudes5.melody = he.h.m2_en_US_goadedes.heHE.SyToLogoSouKyrie.name
 ocLI.Beatitudes5.incipit = "…"
 ocLI.Beatitudes5.text = ""
 
-ocLI.Beatitudes6.mode = miscellanea_en_US_goadedes.misc.Mode2
+ocLI.Beatitudes6.mode = he.h.m2_en_US_goadedes.heHE.SyToLogoSouKyrie.mode
 ocLI.Beatitudes6.melody = he.h.m2_en_US_goadedes.heHE.SyToLogoSouKyrie.name
 ocLI.Beatitudes6.incipit = "…"
 ocLI.Beatitudes6.text = ""
 
-ocLI.BeatitudesTr.mode = miscellanea_en_US_goadedes.misc.Mode2
+ocLI.BeatitudesTr.mode = he.h.m2_en_US_goadedes.heHE.SyToLogoSouKyrie.mode
 ocLI.BeatitudesTr.melody = he.h.m2_en_US_goadedes.heHE.SyToLogoSouKyrie.name
 ocLI.BeatitudesTr.incipit = "…"
 ocLI.BeatitudesTr.text = ""
 
-ocLI.BeatitudesT.mode = miscellanea_en_US_goadedes.misc.Mode2
+ocLI.BeatitudesT.mode = he.h.m2_en_US_goadedes.heHE.SyToLogoSouKyrie.mode
 ocLI.BeatitudesT.melody = he.h.m2_en_US_goadedes.heHE.SyToLogoSouKyrie.name
 ocLI.BeatitudesT.incipit = "…"
 ocLI.BeatitudesT.text = ""

@@ -2,39 +2,39 @@ A_Resource_Whose_Name = oc.m5.d3_en_US_goadedes
 
 ocBK.ModeNaked = miscellanea_en_US_goadedes.misc.Mode5.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.Stichera1.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera1.greekmelody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.greekname
 ocVE.Stichera1.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera1.incipit = "Savior, soften my hardness of heart…"
 ocVE.Stichera1.text = "Savior, soften my hardness of heart, * which has resulted from demonic activity, * and grant me torrential tears of saving repentance, that I * may lament my many grave iniquities, * and also that I may be * purified of polluted thoughts, * and be released from the darkness of forgetfulness, * and be lifted up to perception of what is good. * Hear me when I call out to You. * Be gracious to me, O Lord, * and set me free from the passions that are oppressing my wretched soul, * that I might in You find * some relief from my afflictions and always do Your will."
 
-ocVE.Stichera2.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.Stichera2.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera2.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera2.incipit = "Good Lord, I say my prayers…"
 ocVE.Stichera2.text = "Good Lord, I say my prayers with my lips * that are polluted, and I lift filthy hands to You. * My heart is completely buried beneath depraved evil thoughts, * and my eyes are blinded, wretched that I am. * The passions have darkened the soul I carry about with me, * and the unseemly pleasures cover me all around, * hateful that I am, and from these I have no relief. * Stretch out Your undefiled hands to me, tender-loving God. * I pray You, Savior, to cleanse me from the impurity of my sins * and many offences, * and from coming trials save me, O sympathetic Lord."
 
-ocVE.Stichera3.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.Stichera3.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera3.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera3.incipit = "…"
 ocVE.Stichera3.text = ""
 
-ocVE.Stichera4.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.Stichera4.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera4.greekmelody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.greekname
 ocVE.Stichera4.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera4.incipit = "…"
 ocVE.Stichera4.text = "There is a torrent, terribly strong, * born of the violent storm of passions, that pours into * my heart, and it inundates me, and it is forcing me down * into the abyss of darkness and despair. * O Forerunner, come to me. Be attentive invisibly, * and by the power of your God-given sympathy, * make that torrent dry up and totally disappear; * and in its place open to me the flood gates of grace divine, * that irrigate all the senses, the heart and mind and the intellect; * through which may I bring forth * fruits of mercy and salvation, O holy Baptist John."
 
-ocVE.Stichera5.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.Stichera5.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera5.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.Stichera6.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera6.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera6.incipit = "…"
 ocVE.Stichera6.text = ""
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.SticTheotokion.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocVE.SticTheotokion.greekmelody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.greekname
 ocVE.SticTheotokion.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocVE.SticTheotokion.incipit = "…"
@@ -60,7 +60,7 @@ ocVE.AposTheotokion.melody = ""
 ocVE.AposTheotokion.incipit = "…"
 ocVE.AposTheotokion.text = ""
 
-ocVE.ApolTheotokionVM.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.ApolTheotokionVM.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocVE.ApolTheotokionVM.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocVE.ApolTheotokionVM.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocVE.ApolTheotokionVM.incipit = "…"
@@ -76,7 +76,7 @@ ocMA.Kathisma12.melody = ""
 ocMA.Kathisma12.incipit = oc.m5.d2_en_US_goadedes.ocMA.Kathisma12.incipit
 ocMA.Kathisma12.text = oc.m5.d2_en_US_goadedes.ocMA.Kathisma12.text
 
-ocMA.Kathisma13.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMA.Kathisma13.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma13.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma13.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma13.incipit = "Holy Virgin, we call you…"
@@ -87,25 +87,25 @@ ocMA.Kathisma21.melody = ""
 ocMA.Kathisma21.incipit = "O my soul, lament…"
 ocMA.Kathisma21.text = "O my soul, lament your laziness. Make it your purpose to repent before you die. Stay away from worldly distractions. Cling to God who is good, and He will save you, as He alone is benevolent."
 
-ocMA.Kathisma22.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMA.Kathisma22.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma22.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma22.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma22.incipit = "Come, all we who have sinned…"
 ocMA.Kathisma22.text = "Come, all we who have sinned, let listen to the voice * of the Lord and supreme Shepherd, who appeared on earth * for our sake and was incarnate and became a man, * calling all who are like me, sorry sinners, to repent, * saying, “Take courage and fear not. * for minimal is the effort, but sweet is the reward on high.”"
 
-ocMA.Kathisma23.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMA.Kathisma23.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma23.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma23.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma23.incipit = "…"
 ocMA.Kathisma23.text = ""
 
-ocMA.Kathisma31.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMA.Kathisma31.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma31.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma31.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma31.incipit = "When the barrenness plaguing…"
 ocMA.Kathisma31.text = "When the barrenness plaguing Elizabeth was loosed, * then the Archangel Gabriel went and said, “Rejoice!” * to the Virgin, who conceived and remained a virgin still. * The holy Forerunner was leaping for joy in the womb, * when he perceived that his Master * and God had become incarnate * in the virgin womb for the salvation of all."
 
-ocMA.Kathisma32.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMA.Kathisma32.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma32.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma32.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma32.incipit = "…"

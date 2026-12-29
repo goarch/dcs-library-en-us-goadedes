@@ -37,7 +37,7 @@ heGA.ChristotitaEkdidachtheis.text2 = "Intercede with Christ our God, entreating
 // For one unnamed Martyr
 heGA.OMartysSouKyrie.name = "Your Martyr, O Lord."
 heGA.OMartysSouKyrie.incipit = "Your Martyr, O Lord…"
-heGA.OMartysSouKyrie.mode = miscellanea_en_US_goadedes.misc.Mode4
+heGA.OMartysSouKyrie.mode = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.mode
 heGA.OMartysSouKyrie.greekmelody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.greekname
 heGA.OMartysSouKyrie.melody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.name
 heGA.OMartysSouKyrie.text = "Your Martyr, O Lord, was worthily awarded by You * the crown of incorruption, in that he contested for You our immortal God. * Since he possessed Your power, he defeated the tyrants, * dashing the demons’ powerless displays of defiance. * O Christ God, at his fervent entreaties, save our souls."
@@ -45,7 +45,7 @@ heGA.OMartysSouKyrie.text = "Your Martyr, O Lord, was worthily awarded by You * 
 // For several unnamed Martyrs
 heGA.OiMartyresSouKyrie.name = "Your Martyrs, O Lord."
 heGA.OiMartyresSouKyrie.incipit = "Your Martyrs, O Lord…"
-heGA.OiMartyresSouKyrie.mode = miscellanea_en_US_goadedes.misc.Mode4
+heGA.OiMartyresSouKyrie.mode = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.mode
 heGA.OiMartyresSouKyrie.greekmelody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.greekname
 heGA.OiMartyresSouKyrie.melody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.name
 heGA.OiMartyresSouKyrie.text = "Your Martyrs, O Lord, were worthily awarded by You * the crowns of incorruption, in that they contested for You our immortal God. * Since they possessed Your power, they defeated the tyrants, * dashing the demons’ powerless displays of defiance. * O Christ God, at their fervent entreaties, save our souls."
@@ -53,7 +53,7 @@ heGA.OiMartyresSouKyrie.text = "Your Martyrs, O Lord, were worthily awarded by Y
 // For one unnamed woman Martyr
 heGA.IAmnasSou.name = "Your maiden Martyr."
 heGA.IAmnasSou.incipit = "Your maiden Martyr, like a lamb…"
-heGA.IAmnasSou.mode = miscellanea_en_US_goadedes.misc.Mode4
+heGA.IAmnasSou.mode = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.mode
 heGA.IAmnasSou.greekmelody = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.greekname
 heGA.IAmnasSou.melody = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.name
 heGA.IAmnasSou.text = "Your maiden Martyr, like a lamb, cries out, “O Jesus, for You, * my pure Bridegroom, I long; and seeking You I compete; * and I am crucified and buried with You in Your baptism. * I suffer for Your sake, that I may reign with You. * I die for You that I may also live in You. * Accept me as an unblemished sacrifice * as I offer myself to You with love.” * At her entreaties and intercessions, * save our souls, O Merciful Lord."
@@ -76,7 +76,7 @@ heGA.KaiTroponMetochos.text2 = "Intercede with Christ our God, beseeching Him to
 // For one named ascetic man. Insert name with comma. See Automelon: he.a.m1_en_US_goadedes.heAU.TisErimouPolitis.text
 heGA.TisErimouPolitis.name = "As a citizen of the desert."
 heGA.TisErimouPolitis.incipit = "As a citizen of the desert…"
-heGA.TisErimouPolitis.mode = miscellanea_en_US_goadedes.misc.Mode1
+heGA.TisErimouPolitis.mode = he.a.m1_en_US_goadedes.heAU.TisErimouPolitis.mode
 heGA.TisErimouPolitis.greekmelody = he.a.m1_en_US_goadedes.heAU.TisErimouPolitis.greekname
 heGA.TisErimouPolitis.melody = miscellanea_en_US_goadedes.misc.Automelon
 heGA.TisErimouPolitis.text1 = "As a citizen of the desert and an angel incarnate * and a wonder-worker you shone forth, O"

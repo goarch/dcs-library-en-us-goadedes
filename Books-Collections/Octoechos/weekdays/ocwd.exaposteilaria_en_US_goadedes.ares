@@ -4,84 +4,84 @@ ocwdMA.Exaposteilaria.title = ""
 ocwdMA.Exaposteilaria.title2 = ""
 
 ocwdMA.ExapMonTitle = ""
-ocwdMA.ExapMon1.mode = miscellanea_en_US_goadedes.misc.Mode2
+ocwdMA.ExapMon1.mode = he.a.m2_en_US_goadedes.heAU.GynaikesAkoutisthite.mode
 ocwdMA.ExapMon1.greekmelody = he.a.m2_en_US_goadedes.heAU.GynaikesAkoutisthite.greekname
 ocwdMA.ExapMon1.melody = he.a.m2_en_US_goadedes.heAU.GynaikesAkoutisthite.name
 ocwdMA.ExapMon1.incipit = da.d2_en_US_goadedes.daMA.Exaposteilarion1.incipit
 ocwdMA.ExapMon1.text = da.d2_en_US_goadedes.daMA.Exaposteilarion1.text
 
-ocwdMA.ExapMonTh.mode = miscellanea_en_US_goadedes.misc.Mode2
+ocwdMA.ExapMonTh.mode = he.a.m2_en_US_goadedes.heAU.GynaikesAkoutisthite.mode
 ocwdMA.ExapMonTh.greekmelody = he.a.m2_en_US_goadedes.heAU.GynaikesAkoutisthite.greekname
 ocwdMA.ExapMonTh.melody = he.a.m2_en_US_goadedes.heAU.GynaikesAkoutisthite.name
 ocwdMA.ExapMonTh.incipit = da.d2_en_US_goadedes.daMA.ExapTheotokion1.incipit
 ocwdMA.ExapMonTh.text = da.d2_en_US_goadedes.daMA.ExapTheotokion1.text
 
 ocwdMA.ExapTueTitle = ""
-ocwdMA.ExapTue1.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocwdMA.ExapTue1.mode = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.mode
 ocwdMA.ExapTue1.greekmelody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.greekname
 ocwdMA.ExapTue1.melody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.name
 ocwdMA.ExapTue1.incipit = da.d3_en_US_goadedes.daMA.Exaposteilarion1.incipit
 ocwdMA.ExapTue1.text = da.d3_en_US_goadedes.daMA.Exaposteilarion1.text
 
-ocwdMA.ExapTueTh.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocwdMA.ExapTueTh.mode = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.mode
 ocwdMA.ExapTueTh.greekmelody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.greekname
 ocwdMA.ExapTueTh.melody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.name
 ocwdMA.ExapTueTh.incipit = da.d3_en_US_goadedes.daMA.ExapTheotokion1.incipit
 ocwdMA.ExapTueTh.text = da.d3_en_US_goadedes.daMA.ExapTheotokion1.text
 
 ocwdMA.ExapWedTitle = ""
-ocwdMA.ExapWed1.mode = miscellanea_en_US_goadedes.misc.Mode2
+ocwdMA.ExapWed1.mode = he.a.m2_en_US_goadedes.heAU.GynaikesAkoutisthite.mode
 ocwdMA.ExapWed1.greekmelody = he.a.m2_en_US_goadedes.heAU.GynaikesAkoutisthite.greekname
 ocwdMA.ExapWed1.melody = he.a.m2_en_US_goadedes.heAU.GynaikesAkoutisthite.name
 ocwdMA.ExapWed1.incipit = da.d4_en_US_goadedes.daMA.Exaposteilarion1.incipit
 ocwdMA.ExapWed1.text = da.d4_en_US_goadedes.daMA.Exaposteilarion1.text
 
-ocwdMA.ExapWedTh.mode = miscellanea_en_US_goadedes.misc.Mode2
+ocwdMA.ExapWedTh.mode = he.a.m2_en_US_goadedes.heAU.GynaikesAkoutisthite.mode
 ocwdMA.ExapWedTh.greekmelody = he.a.m2_en_US_goadedes.heAU.GynaikesAkoutisthite.greekname
 ocwdMA.ExapWedTh.melody = he.a.m2_en_US_goadedes.heAU.GynaikesAkoutisthite.name
 ocwdMA.ExapWedTh.incipit = da.d4_en_US_goadedes.daMA.ExapTheotokion1.incipit
 ocwdMA.ExapWedTh.text = da.d4_en_US_goadedes.daMA.ExapTheotokion1.text
 
 ocwdMA.ExapThuTitle = ""
-ocwdMA.ExapThu1.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocwdMA.ExapThu1.mode = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.mode
 ocwdMA.ExapThu1.greekmelody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.greekname
 ocwdMA.ExapThu1.melody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.name
 ocwdMA.ExapThu1.incipit = da.d5_en_US_goadedes.daMA.Exaposteilarion2.incipit
 ocwdMA.ExapThu1.text = da.d5_en_US_goadedes.daMA.Exaposteilarion2.text
 
-ocwdMA.ExapThuTh.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocwdMA.ExapThuTh.mode = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.mode
 ocwdMA.ExapThuTh.greekmelody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.greekname
 ocwdMA.ExapThuTh.melody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.name
 ocwdMA.ExapThuTh.incipit = da.d5_en_US_goadedes.daMA.ExapTheotokion2.incipit
 ocwdMA.ExapThuTh.text = da.d5_en_US_goadedes.daMA.ExapTheotokion2.text
 
 ocwdMA.ExapFriTitle = ""
-ocwdMA.ExapFri1.mode = miscellanea_en_US_goadedes.misc.Mode2
+ocwdMA.ExapFri1.mode = he.a.m2_en_US_goadedes.heAU.TonMathitonOrontonSe.mode
 ocwdMA.ExapFri1.greekmelody = he.a.m2_en_US_goadedes.heAU.TonMathitonOrontonSe.greekname
 ocwdMA.ExapFri1.melody = he.a.m2_en_US_goadedes.heAU.TonMathitonOrontonSe.name
 ocwdMA.ExapFri1.incipit = me.m09.d14_en_US_goadedes.meMA.Exaposteilarion1.incipit
 ocwdMA.ExapFri1.text = me.m09.d14_en_US_goadedes.meMA.Exaposteilarion1.text
 
-ocwdMA.ExapFriTh.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocwdMA.ExapFriTh.mode = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.mode
 ocwdMA.ExapFriTh.greekmelody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.greekname
 ocwdMA.ExapFriTh.melody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.name
 ocwdMA.ExapFriTh.incipit = da.d6_en_US_goadedes.daMA.ExapTheotokion2.incipit
 ocwdMA.ExapFriTh.text = da.d6_en_US_goadedes.daMA.ExapTheotokion2.text
 
 ocwdMA.ExapSatTitle = ""
-ocwdMA.ExapSat1.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocwdMA.ExapSat1.mode = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.mode
 ocwdMA.ExapSat1.greekmelody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.greekname
 ocwdMA.ExapSat1.melody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.melody
 ocwdMA.ExapSat1.incipit = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.incipit
 ocwdMA.ExapSat1.text = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.text
 
-ocwdMA.ExapSat2.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocwdMA.ExapSat2.mode = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.mode
 ocwdMA.ExapSat2.greekmelody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.greekname
 ocwdMA.ExapSat2.melody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.name
 ocwdMA.ExapSat2.incipit = da.d7_en_US_goadedes.daMA.Exaposteilarion2.incipit
 ocwdMA.ExapSat2.text = da.d7_en_US_goadedes.daMA.Exaposteilarion2.text
 
-ocwdMA.ExapSatTh.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocwdMA.ExapSatTh.mode = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.mode
 ocwdMA.ExapSatTh.greekmelody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.greekname
 ocwdMA.ExapSatTh.melody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.name
 ocwdMA.ExapSatTh.incipit = da.d7_en_US_goadedes.daMA.ExapTheotokion1.incipit

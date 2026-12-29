@@ -2,51 +2,51 @@ A_Resource_Whose_Name = oc.m4.d2_en_US_goadedes
 
 ocBK.ModeNaked = miscellanea_en_US_goadedes.misc.Mode4.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocVE.Stichera1.mode = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.mode
 ocVE.Stichera1.greekmelody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.greekname
 ocVE.Stichera1.melody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.name
 ocVE.Stichera1.incipit = "…"
 ocVE.Stichera1.text = ""
 
-ocVE.Stichera2.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocVE.Stichera2.mode = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.mode
 ocVE.Stichera2.melody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.name
 ocVE.Stichera2.incipit = "…"
 ocVE.Stichera2.text = ""
 
-ocVE.Stichera3.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocVE.Stichera3.mode = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.mode
 ocVE.Stichera3.melody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.name
 ocVE.Stichera3.incipit = "…"
 ocVE.Stichera3.text = ""
 
-ocVE.Stichera4.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocVE.Stichera4.mode = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.mode
 ocVE.Stichera4.greekmelody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.greekname
 ocVE.Stichera4.melody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.name
 ocVE.Stichera4.incipit = "…"
 ocVE.Stichera4.text = ""
 
-ocVE.Stichera5.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocVE.Stichera5.mode = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.mode
 ocVE.Stichera5.melody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocVE.Stichera6.mode = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.mode
 ocVE.Stichera6.melody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.name
 ocVE.Stichera6.incipit = "…"
 ocVE.Stichera6.text = ""
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocVE.SticTheotokion.mode = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.mode
 ocVE.SticTheotokion.greekmelody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.greekname
 ocVE.SticTheotokion.melody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.name
 ocVE.SticTheotokion.incipit = "…"
 ocVE.SticTheotokion.text = ""
 
-ocVE.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocVE.Aposticha1.mode = he.a.m4_en_US_goadedes.heAU.IthelonDakrysinExaleipsai.mode
 ocVE.Aposticha1.greekmelody = he.a.m4_en_US_goadedes.heAU.IthelonDakrysinExaleipsai.greekname
 ocVE.Aposticha1.melody = he.a.m4_en_US_goadedes.heAU.IthelonDakrysinExaleipsai.melody
 ocVE.Aposticha1.incipit = he.a.m4_en_US_goadedes.heAU.IthelonDakrysinExaleipsai.incipit
 ocVE.Aposticha1.text = he.a.m4_en_US_goadedes.heAU.IthelonDakrysinExaleipsai.text
 
-ocVE.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocVE.Aposticha2.mode = he.a.m4_en_US_goadedes.heAU.IthelonDakrysinExaleipsai.mode
 ocVE.Aposticha2.greekmelody = he.a.m4_en_US_goadedes.heAU.IthelonDakrysinExaleipsai.greekname
 ocVE.Aposticha2.melody = he.a.m4_en_US_goadedes.heAU.IthelonDakrysinExaleipsai.name
 ocVE.Aposticha2.incipit = "…"
@@ -82,13 +82,13 @@ ocMA.Kathisma13.melody = ""
 ocMA.Kathisma13.incipit = "…"
 ocMA.Kathisma13.text = ""
 
-ocMA.Kathisma21.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocMA.Kathisma21.mode = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.mode
 ocMA.Kathisma21.greekmelody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.greekname
 ocMA.Kathisma21.melody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.name
 ocMA.Kathisma21.incipit = "O brethren, let us quickly go…"
 ocMA.Kathisma21.text = "O brethren, let us quickly go into the bridal hall with Christ, * and let us all together hear the blessed voice of our God * addressing each one of us, * “Welcome, all you who truly love the heavenly glory, * come and enjoy the banquet with the wise and prudent Virgins.” * Our lamps will be shining brightly through our faith and works of charity."
 
-ocMA.Kathisma22.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocMA.Kathisma22.mode = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.mode
 ocMA.Kathisma22.greekmelody = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.greekname
 ocMA.Kathisma22.melody = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.name
 ocMA.Kathisma22.incipit = "Meditate on this…"
@@ -99,7 +99,7 @@ ocMA.Kathisma23.melody = ""
 ocMA.Kathisma23.incipit = "…"
 ocMA.Kathisma23.text = ""
 
-ocMA.Kathisma31.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocMA.Kathisma31.mode = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.mode
 ocMA.Kathisma31.greekmelody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.greekname
 ocMA.Kathisma31.melody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.name
 ocMA.Kathisma31.incipit = "The bodiless hosts…"

@@ -2,39 +2,39 @@ A_Resource_Whose_Name = oc.m3.d5_en_US_goadedes
 
 ocBK.ModeNaked = miscellanea_en_US_goadedes.misc.Mode3.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocVE.Stichera1.mode = he.a.m3_en_US_goadedes.heAU.MegaliTonMartyronSou.mode
 ocVE.Stichera1.greekmelody = he.a.m3_en_US_goadedes.heAU.MegaliTonMartyronSou.greekname
 ocVE.Stichera1.melody = he.a.m3_en_US_goadedes.heAU.MegaliTonMartyronSou.name
 ocVE.Stichera1.incipit = "We pray to You…"
 ocVE.Stichera1.text = "We pray to You, our only merciful, benevolent, * and loving Lord, that You grant Your peace to Your people, * through Your venerable Apostles’ intercessions, * and from afflictions rescue us all who faithfully * worship You and extol You."
 
-ocVE.Stichera2.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocVE.Stichera2.mode = he.a.m3_en_US_goadedes.heAU.MegaliTonMartyronSou.mode
 ocVE.Stichera2.melody = he.a.m3_en_US_goadedes.heAU.MegaliTonMartyronSou.name
 ocVE.Stichera2.incipit = "Eye-witnesses of God…"
 ocVE.Stichera2.text = "Eye-witnesses of God, I pray you to deliver me * from arrows of the devil, extinguishing his wiles. * As I wither in my sins as in a furnace, * grant me the refreshment of the Holy Spirit’s dew, * O divine benefactors."
 
-ocVE.Stichera3.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocVE.Stichera3.mode = he.a.m3_en_US_goadedes.heAU.MegaliTonMartyronSou.mode
 ocVE.Stichera3.melody = he.a.m3_en_US_goadedes.heAU.MegaliTonMartyronSou.name
 ocVE.Stichera3.incipit = "…"
 ocVE.Stichera3.text = ""
 
-ocVE.Stichera4.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocVE.Stichera4.mode = he.a.m3_en_US_goadedes.heAU.MegaliTonMartyronSou.mode
 ocVE.Stichera4.greekmelody = he.a.m3_en_US_goadedes.heAU.MegaliTonMartyronSou.greekname
 ocVE.Stichera4.melody = he.a.m3_en_US_goadedes.heAU.MegaliTonMartyronSou.name
 ocVE.Stichera4.incipit = "Thrice-blessed father Nicholas…"
 ocVE.Stichera4.text = "Thrice-blessed father Nicholas, you have become for us * a magnificent life-saver, for you save and rescue * those who pray to you from dangers, necessity, and trials, * diseases and all calamities, * and unseen adversaries."
 
-ocVE.Stichera5.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocVE.Stichera5.mode = he.a.m3_en_US_goadedes.heAU.MegaliTonMartyronSou.mode
 ocVE.Stichera5.melody = he.a.m3_en_US_goadedes.heAU.MegaliTonMartyronSou.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocVE.Stichera6.mode = he.a.m3_en_US_goadedes.heAU.MegaliTonMartyronSou.mode
 ocVE.Stichera6.melody = he.a.m3_en_US_goadedes.heAU.MegaliTonMartyronSou.name
 ocVE.Stichera6.incipit = "…"
 ocVE.Stichera6.text = ""
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocVE.SticTheotokion.mode = he.a.m3_en_US_goadedes.heAU.MegaliTonMartyronSou.mode
 ocVE.SticTheotokion.greekmelody = he.a.m3_en_US_goadedes.heAU.MegaliTonMartyronSou.greekname
 ocVE.SticTheotokion.melody = he.a.m3_en_US_goadedes.heAU.MegaliTonMartyronSou.name
 ocVE.SticTheotokion.incipit = "…"
@@ -55,7 +55,7 @@ ocVE.Aposticha3.melody = ""
 ocVE.Aposticha3.incipit = "…"
 ocVE.Aposticha3.text = ""
 
-ocVE.AposTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocVE.AposTheotokion.mode = he.a.m3_en_US_goadedes.heAU.MegaliTonMartyronSou.mode
 ocVE.AposTheotokion.greekmelody = he.a.m3_en_US_goadedes.heAU.MegaliTonMartyronSou.greekname
 ocVE.AposTheotokion.melody = he.a.m3_en_US_goadedes.heAU.MegaliTonMartyronSou.name
 ocVE.AposTheotokion.incipit = "…"
@@ -66,43 +66,43 @@ ocVE.ApolTheotokionVM.melody = ""
 ocVE.ApolTheotokionVM.incipit = "…"
 ocVE.ApolTheotokionVM.text = ""
 
-ocMA.Kathisma11.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocMA.Kathisma11.mode = he.a.m3_en_US_goadedes.heAU.TinOraiotita.mode
 ocMA.Kathisma11.greekmelody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.greekname
 ocMA.Kathisma11.melody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.name
 ocMA.Kathisma11.incipit = "You made the memory…"
 ocMA.Kathisma11.text = "You made the memory of Your Apostles all * a splendid feast that shines with glowing light and joy. * Being almighty, You enabled them to imitate Your Passion, O Lord. * Valiantly they overcame the devil’s might and defeated him. * Henceforth they received the grace * of miraculous healing and cures. * Accept their prayers for us, and to Your people * grant peace, O benevolent God."
 
-ocMA.Kathisma12.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocMA.Kathisma12.mode = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.mode
 ocMA.Kathisma12.greekmelody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.greekname
 ocMA.Kathisma12.melody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.name
 ocMA.Kathisma12.incipit = "The Apostles went…"
 ocMA.Kathisma12.text = "The Apostles went and irrigated * all the earth with streams of God the Logos; * and the Faith sprouted forth like an ear of grain; * and the entire world became filled with it; * for they cut down all the weeds of idolatry. * They presented many people to Christ our God, * baptizing them in the uncreated Trinity."
 
-ocMA.Kathisma13.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocMA.Kathisma13.mode = he.a.m3_en_US_goadedes.heAU.TinOraiotita.mode
 ocMA.Kathisma13.greekmelody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.greekname
 ocMA.Kathisma13.melody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.name
 ocMA.Kathisma13.incipit = "Bringing to mind…"
 ocMA.Kathisma13.text = "Bringing to mind how rich is your immeasurable * concern and sympathy, and the invincible * power and might that you possess, * O Lady, I have run to you * under your protective veil. * In distress I am suffering, * and I am beside myself; * from the depths of my heart I weep * and cry to you, O Virgin Theotokos: * Save me, your unworthy servant, save me, I pray."
 
-ocMA.Kathisma21.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocMA.Kathisma21.mode = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.mode
 ocMA.Kathisma21.greekmelody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.greekname
 ocMA.Kathisma21.melody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.name
 ocMA.Kathisma21.incipit = "…"
 ocMA.Kathisma21.text = ""
 
-ocMA.Kathisma22.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocMA.Kathisma22.mode = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.mode
 ocMA.Kathisma22.greekmelody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.greekname
 ocMA.Kathisma22.melody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.name
 ocMA.Kathisma22.incipit = "The illustrious holy Apostles…"
 ocMA.Kathisma22.text = "The illustrious holy Apostles, * who saw God, shone forth in works promoting * Orthodoxy and extinguished the errant deceit * of false religion, enriching the whole wide world * with true religion, adorning the churches with cheer. * Now to Christ God they earnestly pray He grant * His peace and great mercy to all who believe."
 
-ocMA.Kathisma23.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocMA.Kathisma23.mode = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.mode
 ocMA.Kathisma23.greekmelody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.greekname
 ocMA.Kathisma23.melody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.name
 ocMA.Kathisma23.incipit = "I am drowning…"
 ocMA.Kathisma23.text = "I am drowning in the sea of passions. * I rely on your ocean of mercy * and implore you, Theotokos, to help me please. * O all-immaculate Virgin, extend your hand * save me your servant as your Son rescued Peter of old. * Have mercy on my soul that is sinking * beneath the billow of my many sins."
 
-ocMA.Kathisma31.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocMA.Kathisma31.mode = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.mode
 ocMA.Kathisma31.greekmelody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.greekname
 ocMA.Kathisma31.melody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.name
 ocMA.Kathisma31.incipit = "We extol you…"
@@ -113,7 +113,7 @@ ocMA.Kathisma32.melody = ""
 ocMA.Kathisma32.incipit = "…"
 ocMA.Kathisma32.text = ""
 
-ocMA.Kathisma33.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocMA.Kathisma33.mode = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.mode
 ocMA.Kathisma33.greekmelody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.greekname
 ocMA.Kathisma33.melody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.name
 ocMA.Kathisma33.incipit = "We declare that you are…"
@@ -644,25 +644,25 @@ octrMA.Triadic3.mode = miscellanea_en_US_goadedes.misc.Mode3
 octrMA.Triadic3.incipit = oc.m3.d2_en_US_goadedes.octrMA.Triadic3.incipit
 octrMA.Triadic3.text = oc.m3.d2_en_US_goadedes.octrMA.Triadic3.text
 
-octrMA.Kathisma11.mode = miscellanea_en_US_goadedes.misc.Mode3
+octrMA.Kathisma11.mode = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.mode
 octrMA.Kathisma11.greekmelody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.greekname
 octrMA.Kathisma11.melody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.name
 octrMA.Kathisma11.incipit = "…"
 octrMA.Kathisma11.text = ""
 
-octrMA.Kathisma12.mode = miscellanea_en_US_goadedes.misc.Mode3
+octrMA.Kathisma12.mode = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.mode
 octrMA.Kathisma12.greekmelody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.greekname
 octrMA.Kathisma12.melody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.name
 octrMA.Kathisma12.incipit = oc.m3.d5_en_US_goadedes.ocMA.Kathisma21.incipit
 octrMA.Kathisma12.text = oc.m3.d5_en_US_goadedes.ocMA.Kathisma21.text
 
-octrMA.Kathisma1T.mode = miscellanea_en_US_goadedes.misc.Mode3
+octrMA.Kathisma1T.mode = he.a.m3_en_US_goadedes.heAU.TinOraiotita.mode
 octrMA.Kathisma1T.greekmelody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.greekname
 octrMA.Kathisma1T.melody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.name
 octrMA.Kathisma1T.incipit = "…"
 octrMA.Kathisma1T.text = ""
 
-octrMA.Ode7Martyricon.mode = miscellanea_en_US_goadedes.misc.Mode3
+octrMA.Ode7Martyricon.mode = he.a.m3_en_US_goadedes.heAU.TinOraiotita.mode
 octrMA.Ode7Martyricon.greekmelody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.greekname
 octrMA.Ode7Martyricon.melody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.name
 octrMA.Ode7Martyricon.incipit = oc.m3.d4_en_US_goadedes.ocMA.Kathisma32.incipit

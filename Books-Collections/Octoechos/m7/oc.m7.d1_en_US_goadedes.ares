@@ -15,7 +15,7 @@ ocSV.Dogmatic.melody = ""
 ocSV.Dogmatic.incipit = "…"
 ocSV.Dogmatic.text = ""
 
-ocSV.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode7
+ocSV.Aposticha1.mode = he.a.m7_en_US_goadedes.heAU.KatafronisantesPanton.mode
 ocSV.Aposticha1.melody = he.a.m7_en_US_goadedes.heAU.KatafronisantesPanton.name
 ocSV.Aposticha1.incipit = "…"
 ocSV.Aposticha1.text = ""
@@ -83,7 +83,7 @@ ocVE.SticTheotokion.melody = ""
 ocVE.SticTheotokion.incipit = "O Theotokos, you became a mother…"
 ocVE.SticTheotokion.text = "O Theotokos, you became a mother in a manner passing nature. You remained a virgin in a manner passing speech and thought, and no language is capable of explaining the marvel of your childbirth. O Virgin pure, as conception was a paradox, incomprehensible is the manner of birth; for where God wills, the order of nature yields. And now, all we who know you, the Mother of God, earnestly implore you: Intercede with Him for the salvation of our souls."
 
-ocVE.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode7
+ocVE.Aposticha1.mode = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.mode
 ocVE.Aposticha1.greekmelody = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.greekname
 ocVE.Aposticha1.melody = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.name
 ocVE.Aposticha1.incipit = "You raised the human race…"
@@ -174,13 +174,13 @@ ocMO.Ode3T.melody = he.h.m7_en_US_goadedes.heHE.OKatArchasTousOuranous.notmetere
 ocMO.Ode3T.incipit = "O Logos of God…"
 ocMO.Ode3T.text = "O Logos of God, You immutably became like mortals in all things, and You came forth from a pure Virgin. You revealed to all that the Godhead is thrice-radiant, one in essence, and three corresponding hypostases."
 
-ocMO.Kathisma11.mode = miscellanea_en_US_goadedes.misc.Mode7
+ocMO.Kathisma11.mode = he.a.m7_en_US_goadedes.heAU.ODiEmeAnaschomenos.mode
 ocMO.Kathisma11.greekmelody = he.a.m7_en_US_goadedes.heAU.ODiEmeAnaschomenos.greekname
 ocMO.Kathisma11.melody = he.a.m7_en_US_goadedes.heAU.ODiEmeAnaschomenos.name
 ocMO.Kathisma11.incipit = "Have mercy, O Holy Trinity…"
 ocMO.Kathisma11.text = "Have mercy, O Holy Trinity, * on us Your servants, for we have sinned. * Receive us now, as we are penitent, * and forgive us our sins, O Compassionate."
 
-ocMO.Kathisma12.mode = miscellanea_en_US_goadedes.misc.Mode7
+ocMO.Kathisma12.mode = he.a.m7_en_US_goadedes.heAU.ODiEmeAnaschomenos.mode
 ocMO.Kathisma12.melody = he.a.m7_en_US_goadedes.heAU.ODiEmeAnaschomenos.name
 ocMO.Kathisma12.incipit = "O Theotokos, do good…"
 ocMO.Kathisma12.text = "O Theotokos, do good to us, * for our souls are afflicted with sins; * and from our offenses deliver us, * who extol you, the all-pure Bride of God."
@@ -248,7 +248,7 @@ ocMO.Ode6T.melody = he.h.m7_en_US_goadedes.heHE.NaftionToSalo.notmetered
 ocMO.Ode6T.incipit = "The Logos…"
 ocMO.Ode6T.text = "The Logos, like another Daystar, before the ages was begotten from the Father the Daystar, and in latter times unutterably rose from the Virgin. He taught that incomprehensible God is one nature in three persons."
 
-ocMO.Kathisma21.mode = miscellanea_en_US_goadedes.misc.Mode7
+ocMO.Kathisma21.mode = he.a.m7_en_US_goadedes.heAU.PyrosFoteinoteron.mode
 ocMO.Kathisma21.greekmelody = he.a.m7_en_US_goadedes.heAU.PyrosFoteinoteron.greekname
 ocMO.Kathisma21.melody = he.a.m7_en_US_goadedes.heAU.PyrosFoteinoteron.name
 ocMO.Kathisma21.incipit = "Consubstantial Trinity…"

@@ -23,34 +23,34 @@ meHO.commemorations = ""
 meHO.note1 = ""
 meHO.note2 = ""
 
-meVE.Stichera01.mode = miscellanea_en_US_goadedes.misc.Mode6
+meVE.Stichera01.mode = he.a.m6_en_US_goadedes.heAU.IApegnosmeni.mode
 meVE.Stichera01.greekmelody = he.a.m6_en_US_goadedes.heAU.IApegnosmeni.greekname
 meVE.Stichera01.melody = he.a.m6_en_US_goadedes.heAU.IApegnosmeni.name
 meVE.Stichera01.incipit = "Patriarch Germanus…"
 meVE.Stichera01.text = "Patriarch Germanus the Second aptly * summed up the seven Councils of the Fathers, * which convened at different times and various locations, * into a single rule and canon, * confirming and defending * in word and written correspondence * their disciplines and doctrines. * He called the Fathers who came before him * his fellow shepherds of the flock, as they intercede * with Christ the Lord, that He save our souls."
 
-meVE.Stichera02.mode = miscellanea_en_US_goadedes.misc.Mode6
+meVE.Stichera02.mode = he.a.m6_en_US_goadedes.heAU.IApegnosmeni.mode
 meVE.Stichera02.melody = he.a.m6_en_US_goadedes.heAU.IApegnosmeni.name
 meVE.Stichera02.incipit = "Seven was ordained…"
 meVE.Stichera02.text = "Seven was set to be a holy number * in the Law of Moses, which was a shadow. * The sons of the Hebrews strictly keep it and observe it. * Whereas the Church's Holy Fathers * convened in seven Councils, * where they decreed the sacred doctrines * of the Faith, as inspired * by God who finished His work creating * the universe in six days and blessed the seventh day, * thus making seven more honorable."
 
-meVE.Stichera03.mode = miscellanea_en_US_goadedes.misc.Mode6
+meVE.Stichera03.mode = he.a.m6_en_US_goadedes.heAU.IApegnosmeni.mode
 meVE.Stichera03.melody = he.a.m6_en_US_goadedes.heAU.IApegnosmeni.name
 meVE.Stichera03.incipit = "O thrice-blessed Fathers…"
 meVE.Stichera03.text = "O thrice-blessed Fathers, you taught the doctrine * to all that the Trinity has created * the universe, proving this from all that is existing. * For mystical reasons convening * holy Councils, in number * three plus four, you were the defenders * of the Orthodox teachings, * that the elements are four in number, * demonstrating that the Trinity created them * and also fashioned the universe."
 
-meVE.Stichera04.mode = miscellanea_en_US_goadedes.misc.Mode6
+meVE.Stichera04.mode = he.a.m6_en_US_goadedes.heAU.IApegnosmeni.mode
 meVE.Stichera04.greekmelody = he.a.m6_en_US_goadedes.heAU.IApegnosmeni.greekname
 meVE.Stichera04.melody = he.a.m6_en_US_goadedes.heAU.IApegnosmeni.name
 meVE.Stichera04.incipit = "Just one bow…"
 meVE.Stichera04.text = "Just one bow of famous Prophet Elisha * would have sufficed for the resuscitation * of the Shunammite woman's son, who lay dead and unbreathing. * Nevertheless he bent over * seven times and he raised him, * as if foreseeing as a prophet * your seven holy Councils, * by which you revived the death of God the Logos, * O Fathers, and terminated Arius * and all infected with heresy."
 
-meVE.Stichera05.mode = miscellanea_en_US_goadedes.misc.Mode6
+meVE.Stichera05.mode = he.a.m6_en_US_goadedes.heAU.IApegnosmeni.mode
 meVE.Stichera05.melody = he.a.m6_en_US_goadedes.heAU.IApegnosmeni.name
 meVE.Stichera05.incipit = "Venerable Fathers…"
 meVE.Stichera05.text = "Venerable Fathers, with skill and wisdom * you mended the garment of Christ the Savior * that heretics like wild baying dogs rent asunder, * for you could not at all endure it * to see your Master naked, * like Shem and Japheth were unwilling * to see their father naked. * Like they shamed their disrespectful brother, * you, O Saints, put to shame maniacal Arius * and all those who agreed with him."
 
-meVE.Stichera06.mode = miscellanea_en_US_goadedes.misc.Mode6
+meVE.Stichera06.mode = he.a.m6_en_US_goadedes.heAU.IApegnosmeni.mode
 meVE.Stichera06.melody = he.a.m6_en_US_goadedes.heAU.IApegnosmeni.name
 meVE.Stichera06.incipit = "Fathers, being true…"
 meVE.Stichera06.text = "Fathers, being true and genuine shepherds, * in every age, from the flock of the Savior * you drove out all heresies, especially their leaders; * for by remaining unrepentant, * and deceiving the faithful, * they were like vicious wolves in sheepskins. * O Saints, when you superbly * expelled those thrice-wretched men you stripped them * of the sheepskins of their offices. And therefore now * we celebrate you and call you blest."
@@ -92,126 +92,126 @@ meMA.C1.poet = poets_en_US_goadedes.po.Theofanous
 meMA.C1.title = titles_en_US_goadedes.ti.CanonFathers
 meMA.C1.verse = prayers_en_US_goadedes.pr.verse_SaintsM.text
 
-meMA.Ode1C11.ode = miscellanea_en_US_goadedes.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode1C11.ode = he.h.m8_en_US_goadedes.heHE.ArmatilatinFarao.ode
+meMA.Ode1C11.mode = he.h.m8_en_US_goadedes.heHE.ArmatilatinFarao.mode
 meMA.Ode1C11.greekmelody = he.h.m8_en_US_goadedes.heHE.ArmatilatinFarao.greekname
 meMA.Ode1C11.melody = he.h.m8_en_US_goadedes.heHE.ArmatilatinFarao.name
 meMA.Ode1C11.incipit = "As I aspire to extol…"
 meMA.Ode1C11.text = "As I aspire to extol with hymns of praise the seventh gathering * of the holy fathers, Lord, I pray You grant to me * the Holy Spirit’s seven gifts, that endowed them with wisdom, * like tongues of fire, and they stifled all * prattle and heretical blasphemies."
 
-meMA.Ode1C12.ode = miscellanea_en_US_goadedes.misc.Ode1
-meMA.Ode1C12.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode1C12.ode = he.h.m8_en_US_goadedes.heHE.ArmatilatinFarao.ode
+meMA.Ode1C12.mode = he.h.m8_en_US_goadedes.heHE.ArmatilatinFarao.mode
 meMA.Ode1C12.melody = he.h.m8_en_US_goadedes.heHE.ArmatilatinFarao.name
 meMA.Ode1C12.incipit = "The number seven…"
 meMA.Ode1C12.text = "The number seven has a special place among the other numerals. * For in the beginning, it was on the seventh day * that God was finished with His work of creation and rested. * Now the Seventh Ecumenical * Council put an end to all heresies."
 
-meMA.Ode1C13.ode = miscellanea_en_US_goadedes.misc.Ode1
-meMA.Ode1C13.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode1C13.ode = he.h.m8_en_US_goadedes.heHE.ArmatilatinFarao.ode
+meMA.Ode1C13.mode = he.h.m8_en_US_goadedes.heHE.ArmatilatinFarao.mode
 meMA.Ode1C13.melody = he.h.m8_en_US_goadedes.heHE.ArmatilatinFarao.name
 meMA.Ode1C13.incipit = "Centuries prior in Nicea…"
 meMA.Ode1C13.text = "Centuries prior in Nicea, Arius, that foe of God, was rebuked; * and the Holy Fathers, using their pastoral staff, * directed the entire Church to the Orthodox doctrines. * Now their successors are there again, * and they have disgraced the Iconoclasts."
 
-meMA.Ode1C1T.ode = miscellanea_en_US_goadedes.misc.Ode1
-meMA.Ode1C1T.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode1C1T.ode = he.h.m8_en_US_goadedes.heHE.ArmatilatinFarao.ode
+meMA.Ode1C1T.mode = he.h.m8_en_US_goadedes.heHE.ArmatilatinFarao.mode
 meMA.Ode1C1T.melody = he.h.m8_en_US_goadedes.heHE.ArmatilatinFarao.name
 meMA.Ode1C1T.incipit = "Now we faithfully confess…"
 meMA.Ode1C1T.text = "Today we faithfully confess the Orthodox doctrines the Fathers taught, * that the Virgin carried in her womb and painlessly * gave birth to the nonphysical God incarnate, whose image * we now depict; and we honor it * with a sacred kiss, venerating it."
 
-meMA.Ode3C11.ode = miscellanea_en_US_goadedes.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode3C11.ode = he.h.m8_en_US_goadedes.heHE.OStereosasKatArchas.ode
+meMA.Ode3C11.mode = he.h.m8_en_US_goadedes.heHE.OStereosasKatArchas.mode
 meMA.Ode3C11.greekmelody = he.h.m8_en_US_goadedes.heHE.OStereosasKatArchas.greekname
 meMA.Ode3C11.melody = he.h.m8_en_US_goadedes.heHE.OStereosasKatArchas.name
 meMA.Ode3C11.incipit = "So that the undivided Church…"
 meMA.Ode3C11.text = "So that the undivided Church * of Christ be one and unshaken, * holy Bishops of the Orthodox faithful, * who were truly God-inspired, * unseated baneful heretics, * whose wish was to unsettle * the Church of Christ, like the Antichrist."
 
-meMA.Ode3C12.ode = miscellanea_en_US_goadedes.misc.Ode3
-meMA.Ode3C12.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode3C12.ode = he.h.m8_en_US_goadedes.heHE.OStereosasKatArchas.ode
+meMA.Ode3C12.mode = he.h.m8_en_US_goadedes.heHE.OStereosasKatArchas.mode
 meMA.Ode3C12.melody = he.h.m8_en_US_goadedes.heHE.OStereosasKatArchas.name
 meMA.Ode3C12.incipit = "The holy fathers cleared…"
 meMA.Ode3C12.text = "The holy fathers cleared the streams * that all the heresies muddied; * and they draw now from the springs of salvation, * and they satisfy the thirst * of people who belong to Christ, * with teachings, as with water, * Orthodox doctrines revealed by God."
 
-meMA.Ode3C13.ode = miscellanea_en_US_goadedes.misc.Ode3
-meMA.Ode3C13.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode3C13.ode = he.h.m8_en_US_goadedes.heHE.OStereosasKatArchas.ode
+meMA.Ode3C13.mode = he.h.m8_en_US_goadedes.heHE.OStereosasKatArchas.mode
 meMA.Ode3C13.melody = he.h.m8_en_US_goadedes.heHE.OStereosasKatArchas.name
 meMA.Ode3C13.incipit = "Against disparagers of Christ…"
 meMA.Ode3C13.text = "Against disparagers of Christ, * in the illustrious city * of Nicea, the seventh holy Council * of the father who were friends * of Christ condemned the heretics. * The council was endorsed by * emperors Constantine and Irene."
 
-meMA.Ode3C1T.ode = miscellanea_en_US_goadedes.misc.Ode3
-meMA.Ode3C1T.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode3C1T.ode = he.h.m8_en_US_goadedes.heHE.OStereosasKatArchas.ode
+meMA.Ode3C1T.mode = he.h.m8_en_US_goadedes.heHE.OStereosasKatArchas.mode
 meMA.Ode3C1T.melody = he.h.m8_en_US_goadedes.heHE.OStereosasKatArchas.name
 meMA.Ode3C1T.incipit = "Let every heretic…"
 meMA.Ode3C1T.text = "Let every heretic be gone * and burn in hell fire forever, * who refuses to venerate the icon * of the Mother of our God, * and who does not confess that she * gave birth to Christ the Logos, * who is in nature both God and man."
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_goadedes.misc.Mode4
+meMA.Ode3Kathisma1.mode = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.greekname
 meMA.Ode3Kathisma1.melody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.name
 meMA.Ode3Kathisma1.incipit = me.m07.dHF_en_US_goadedes.meMA.Ode3Kathisma1.incipit
 meMA.Ode3Kathisma1.text = "O thrice blessed Fathers, you speak words inspired by God. * Illustrious, splendid stars are you of truth, and you shine, * enlightening all the world, * melting ungodly teachings of garrulous blasphemers, * extinguishing the fiery confusion of defamers. * We pray you, O hierarchs of Christ, * intercede with Him to save us."
 
-meMA.Ode3KathismaT.mode = miscellanea_en_US_goadedes.misc.Mode4
+meMA.Ode3KathismaT.mode = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.mode
 meMA.Ode3KathismaT.melody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.name
 meMA.Ode3KathismaT.incipit = "Immaculate Virgin Mother…"
 meMA.Ode3KathismaT.text = "Immaculate Virgin Mother, quickly come to our aid, * and save us from enemies who do not venerate you * but rather speak blasphemies. * Crush all the idle chatter of heretical people. * Let them know that you only are the true Theotokos, * who save, by your intercessions, the Orthodox everywhere."
 
-meMA.Ode4C11.ode = miscellanea_en_US_goadedes.misc.Ode4
-meMA.Ode4C11.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode4C11.ode = he.h.m8_en_US_goadedes.heHE.SyMouIschys.ode
+meMA.Ode4C11.mode = he.h.m8_en_US_goadedes.heHE.SyMouIschys.mode
 meMA.Ode4C11.greekmelody = he.h.m8_en_US_goadedes.heHE.SyMouIschys.greekname
 meMA.Ode4C11.melody = he.h.m8_en_US_goadedes.heHE.SyMouIschys.name
 meMA.Ode4C11.incipit = "The word of God…"
 meMA.Ode4C11.text = "The word of God * was both the arrow and cutting sword * for the godly fathers, who have utterly defeated all recalcitrant foes, * who refuse to honor the sacred sign of the Cross of Christ, * as well as His depictions and those of the all-holy * Theotokos and icons of all the Saints."
 
-meMA.Ode4C12.ode = miscellanea_en_US_goadedes.misc.Ode4
-meMA.Ode4C12.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode4C12.ode = he.h.m8_en_US_goadedes.heHE.SyMouIschys.ode
+meMA.Ode4C12.mode = he.h.m8_en_US_goadedes.heHE.SyMouIschys.mode
 meMA.Ode4C12.melody = he.h.m8_en_US_goadedes.heHE.SyMouIschys.name
 meMA.Ode4C12.incipit = "As we recall…"
 meMA.Ode4C12.text = "As we recall, * the walls of Jericho tumbled down, * when the seven trumpets sounded on the seventh time around. Now all heresies * are reduced to chaos, by the seven Ecumenical * Councils of holy fathers, the Spirit’s seven trumpets, * resounding with Orthodox theology."
 
-meMA.Ode4C13.ode = miscellanea_en_US_goadedes.misc.Ode4
-meMA.Ode4C13.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode4C13.ode = he.h.m8_en_US_goadedes.heHE.SyMouIschys.ode
+meMA.Ode4C13.mode = he.h.m8_en_US_goadedes.heHE.SyMouIschys.mode
 meMA.Ode4C13.melody = he.h.m8_en_US_goadedes.heHE.SyMouIschys.name
 meMA.Ode4C13.incipit = "Burning with zeal…"
 meMA.Ode4C13.text = "Burning with zeal, * Elijah long ago put to death * priests of Baal. Now in imitation of his godly zeal, the inspired host * of the holy fathers robustly challenges heresy, * by publicly decreeing relative veneration * of the icon of Christ and of all the saints."
 
-meMA.Ode4C1T.ode = miscellanea_en_US_goadedes.misc.Ode4
-meMA.Ode4C1T.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode4C1T.ode = he.h.m8_en_US_goadedes.heHE.SyMouIschys.ode
+meMA.Ode4C1T.mode = he.h.m8_en_US_goadedes.heHE.SyMouIschys.mode
 meMA.Ode4C1T.melody = he.h.m8_en_US_goadedes.heHE.SyMouIschys.name
 meMA.Ode4C1T.incipit = "You are my hope…"
 meMA.Ode4C1T.text = "You are my hope, * you are my pilot, you are my port. * I extol you, all-pure Virgin Mary, who without a man conceived the divine * Logos of the Father, when He took flesh, and gave birth to Him. * Wholeheartedly I honor and venerate your icon, * for the strength that you give has empowered me."
 
-meMA.Ode5C11.ode = miscellanea_en_US_goadedes.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode5C11.ode = he.h.m8_en_US_goadedes.heHE.InaTiMeAposo.ode
+meMA.Ode5C11.mode = he.h.m8_en_US_goadedes.heHE.InaTiMeAposo.mode
 meMA.Ode5C11.greekmelody = he.h.m8_en_US_goadedes.heHE.InaTiMeAposo.greekname
 meMA.Ode5C11.melody = he.h.m8_en_US_goadedes.heHE.InaTiMeAposo.name
 meMA.Ode5C11.incipit = "When the Orthodox fathers…"
 meMA.Ode5C11.text = "When the Orthodox fathers * had deliberated with sublime intelligence, * they condemned the people * who were teaching the blasphemous heresy * of iconoclasm, and they decreed that we should rightly * venerate the depiction of Christ our God."
 
-meMA.Ode5C12.ode = miscellanea_en_US_goadedes.misc.Ode5
-meMA.Ode5C12.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode5C12.ode = he.h.m8_en_US_goadedes.heHE.InaTiMeAposo.ode
+meMA.Ode5C12.mode = he.h.m8_en_US_goadedes.heHE.InaTiMeAposo.mode
 meMA.Ode5C12.melody = he.h.m8_en_US_goadedes.heHE.InaTiMeAposo.name
 meMA.Ode5C12.incipit = "On this day of salvation…"
 meMA.Ode5C12.text = "On this day of salvation * that has now arrived, it is a time to celebrate. * So let us be joyful, * and with hearts full joy, let us pray to Christ: * “At the intercessions of the Seventh Council’s fathers, * grant us peace, in Your love for humanity.”"
 
-meMA.Ode5C1T.ode = miscellanea_en_US_goadedes.misc.Ode5
-meMA.Ode5C1T.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode5C1T.ode = he.h.m8_en_US_goadedes.heHE.InaTiMeAposo.ode
+meMA.Ode5C1T.mode = he.h.m8_en_US_goadedes.heHE.InaTiMeAposo.mode
 meMA.Ode5C1T.melody = he.h.m8_en_US_goadedes.heHE.InaTiMeAposo.name
 meMA.Ode5C1T.incipit = "In His love and compassion…"
 meMA.Ode5C1T.text = "In His love and compassion, * without change the Son of God was from the Virgin born. * He assumed our nature, * which was not His before, but He made His own. * He who is in essence uncircumscribed has now accepted * to appear in a form that is circumscribed."
 
-meMA.Ode6C11.ode = miscellanea_en_US_goadedes.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode6C11.ode = he.h.m8_en_US_goadedes.heHE.IlasthitiMoiSotir.ode
+meMA.Ode6C11.mode = he.h.m8_en_US_goadedes.heHE.IlasthitiMoiSotir.mode
 meMA.Ode6C11.greekmelody = he.h.m8_en_US_goadedes.heHE.IlasthitiMoiSotir.greekname
 meMA.Ode6C11.melody = he.h.m8_en_US_goadedes.heHE.IlasthitiMoiSotir.name
 meMA.Ode6C11.incipit = "Let mountains sprinkle…"
 meMA.Ode6C11.text = "Let mountains sprinkle sweet wine, * and let the hills gird themselves with joy. * For now expelled are the hosts * of ungodly heretics, * who taught the most venomous and bitter rejection * of Church’s holy images."
 
-meMA.Ode6C12.ode = miscellanea_en_US_goadedes.misc.Ode6
-meMA.Ode6C12.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode6C12.ode = he.h.m8_en_US_goadedes.heHE.IlasthitiMoiSotir.ode
+meMA.Ode6C12.mode = he.h.m8_en_US_goadedes.heHE.IlasthitiMoiSotir.mode
 meMA.Ode6C12.melody = he.h.m8_en_US_goadedes.heHE.IlasthitiMoiSotir.name
 meMA.Ode6C12.incipit = "Let heaven and earth…"
 meMA.Ode6C12.text = "Let heaven and earth rejoice * today, and together celebrate * the holy daughter of God * and her splendid majesty. * For now she is magnified as she has deposed them * who had formerly diminished her."
 
-meMA.Ode6C1T.ode = miscellanea_en_US_goadedes.misc.Ode6
-meMA.Ode6C1T.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode6C1T.ode = he.h.m8_en_US_goadedes.heHE.IlasthitiMoiSotir.ode
+meMA.Ode6C1T.mode = he.h.m8_en_US_goadedes.heHE.IlasthitiMoiSotir.mode
 meMA.Ode6C1T.melody = he.h.m8_en_US_goadedes.heHE.IlasthitiMoiSotir.name
 meMA.Ode6C1T.incipit = "Without mother was the Son…"
 meMA.Ode6C1T.text = "Without mother was the Son * from God the Father eternally. * Without father He was born * from His Mother. Thereby He * has regenerated me. So I kiss the icons * of the Mother and the Son she bore."
@@ -223,93 +223,93 @@ meMA.Kontakion1.text = ""
 
 meMA.Oikos1.text = ""
 
-meMA.Ode7C11.ode = miscellanea_en_US_goadedes.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode7C11.ode = he.h.m8_en_US_goadedes.heHE.TheouSynkatavasin.ode
+meMA.Ode7C11.mode = he.h.m8_en_US_goadedes.heHE.TheouSynkatavasin.mode
 meMA.Ode7C11.greekmelody = he.h.m8_en_US_goadedes.heHE.TheouSynkatavasin.greekname
 meMA.Ode7C11.melody = he.h.m8_en_US_goadedes.heHE.TheouSynkatavasin.name
 meMA.Ode7C11.incipit = "The dogmas of godly men…"
 meMA.Ode7C11.text = "The dogmas of godly men * utterly vanquished leaders of heresy, * for they taught that the honor * shown to an image goes to the prototype, * and thus agreed with what Basil the Great had said. * We sing, “O God of our fathers, blessed are You!”"
 
-meMA.Ode7C12.ode = miscellanea_en_US_goadedes.misc.Ode7
-meMA.Ode7C12.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode7C12.ode = he.h.m8_en_US_goadedes.heHE.TheouSynkatavasin.ode
+meMA.Ode7C12.mode = he.h.m8_en_US_goadedes.heHE.TheouSynkatavasin.mode
 meMA.Ode7C12.melody = he.h.m8_en_US_goadedes.heHE.TheouSynkatavasin.name
 meMA.Ode7C12.incipit = "The churches are beautified…"
 meMA.Ode7C12.text = "The churches are beautified * and decorated with holy icons again. * Now the people assemble * inside these churches and sing their praise to the Lord, * who, more than all men, is handsome and beautiful. * They sing, “O God of our fathers, blessed are You!”"
 
-meMA.Ode7C13.ode = miscellanea_en_US_goadedes.misc.Ode7
-meMA.Ode7C13.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode7C13.ode = he.h.m8_en_US_goadedes.heHE.TheouSynkatavasin.ode
+meMA.Ode7C13.mode = he.h.m8_en_US_goadedes.heHE.TheouSynkatavasin.mode
 meMA.Ode7C13.melody = he.h.m8_en_US_goadedes.heHE.TheouSynkatavasin.name
 meMA.Ode7C13.incipit = "The light has shone…"
 meMA.Ode7C13.text = "The light has shone forth again. * Banished is darkness along with heretics. * Everywhere now the churches * are filled with light, and the people joyfully * extol the Giver of light, namely Christ the Lord. * They sing, “O God of our fathers, blessed are You!”"
 
-meMA.Ode7C1T.ode = miscellanea_en_US_goadedes.misc.Ode7
-meMA.Ode7C1T.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode7C1T.ode = he.h.m8_en_US_goadedes.heHE.TheouSynkatavasin.ode
+meMA.Ode7C1T.mode = he.h.m8_en_US_goadedes.heHE.TheouSynkatavasin.mode
 meMA.Ode7C1T.melody = he.h.m8_en_US_goadedes.heHE.TheouSynkatavasin.name
 meMA.Ode7C1T.incipit = "Our Lady immaculate…"
 meMA.Ode7C1T.text = "Our Lady immaculate * is for all people salvation’s singular hope, * as the one who has mothered * in wondrous manner the King of kings, namely Christ. * When she is shown holding Him as a babe in arms, * we venerate them together, as the fathers decreed."
 
-meMA.Ode8C11.ode = miscellanea_en_US_goadedes.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode8C11.ode = he.h.m8_en_US_goadedes.heHE.EptaplasiosKaminon.ode
+meMA.Ode8C11.mode = he.h.m8_en_US_goadedes.heHE.EptaplasiosKaminon.mode
 meMA.Ode8C11.greekmelody = he.h.m8_en_US_goadedes.heHE.EptaplasiosKaminon.greekname
 meMA.Ode8C11.melody = he.h.m8_en_US_goadedes.heHE.EptaplasiosKaminon.name
 meMA.Ode8C11.incipit = "Rightly has the assembly…"
 meMA.Ode8C11.text = "Rightly has the assembly of holy fathers decreed for us * worshipers of God that Christ’s depiction be restored * and taught the appropriate relative veneration of it. * We Orthodox Christians, as obedient children, * each year observe their feast day in the Church, and with longing * we venerate the icon of Christ with holy kisses."
 
-meMA.Ode8C12.ode = miscellanea_en_US_goadedes.misc.Ode8
-meMA.Ode8C12.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode8C12.ode = he.h.m8_en_US_goadedes.heHE.EptaplasiosKaminon.ode
+meMA.Ode8C12.mode = he.h.m8_en_US_goadedes.heHE.EptaplasiosKaminon.mode
 meMA.Ode8C12.melody = he.h.m8_en_US_goadedes.heHE.EptaplasiosKaminon.name
 meMA.Ode8C12.incipit = "Ferociously the arrogant…"
 meMA.Ode8C12.text = "Ferociously the arrogant subjugated the humble saints * and forbade the virtuous from pious practices. * They cited them to malign and criticize their godly deeds. * But the holy fathers, who convened in Nicea * the holy Seventh Council, seven times more ferocious, * definitively toppled their arrogance forever."
 
-meMA.Ode8C13.ode = miscellanea_en_US_goadedes.misc.Ode8
-meMA.Ode8C13.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode8C13.ode = he.h.m8_en_US_goadedes.heHE.EptaplasiosKaminon.ode
+meMA.Ode8C13.mode = he.h.m8_en_US_goadedes.heHE.EptaplasiosKaminon.mode
 meMA.Ode8C13.melody = he.h.m8_en_US_goadedes.heHE.EptaplasiosKaminon.name
 meMA.Ode8C13.incipit = "For those with minds…"
 meMA.Ode8C13.text = "For those with minds of wise old men, as the Psalmist said, whips and blows * of those with the mind of children were a childish barb. * And utterly weakened by the might of God were the many tongues * of those who blasphemed and set their mouth against heaven. * And now the correct doctrine can be known by all people: * the Father Son and Spirit, the cause of all and one God."
 
-meMA.Ode8C1T.ode = miscellanea_en_US_goadedes.misc.Ode8
-meMA.Ode8C1T.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode8C1T.ode = he.h.m8_en_US_goadedes.heHE.EptaplasiosKaminon.ode
+meMA.Ode8C1T.mode = he.h.m8_en_US_goadedes.heHE.EptaplasiosKaminon.mode
 meMA.Ode8C1T.melody = he.h.m8_en_US_goadedes.heHE.EptaplasiosKaminon.name
 meMA.Ode8C1T.incipit = "Lady, our God and Fashioner…"
 meMA.Ode8C1T.text = "Lady, our God and Fashioner, in His mercy, was willingly * fashioned as infant in your pure and virgin womb. * And when He was born of you, He kept you pure and wholly intact. * He cleansed and restored the distorted divine image. * And now in His depictions He conforms to your nature, * for He is truly human, remaining God in nature."
 
-meMA.Ode9C11.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode9C11.ode = he.h.m8_en_US_goadedes.heHE.ExestiEpiTouto.ode
+meMA.Ode9C11.mode = he.h.m8_en_US_goadedes.heHE.ExestiEpiTouto.mode
 meMA.Ode9C11.greekmelody = he.h.m8_en_US_goadedes.heHE.ExestiEpiTouto.greekname
 meMA.Ode9C11.melody = he.h.m8_en_US_goadedes.heHE.ExestiEpiTouto.name
 meMA.Ode9C11.incipit = "O incomprehensible, only God…"
 meMA.Ode9C11.text = "O incomprehensible, only God, * You are great in Your might and Your counsel, mighty King of all, * Ruler of the universe; and You hold * the world together. Reinforce the Orthodox faith in Your holy Church, * at the earnest entreaties of the glorious fathers, * who have exposed and banned all heresy."
 
-meMA.Ode9C12.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9C12.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode9C12.ode = he.h.m8_en_US_goadedes.heHE.ExestiEpiTouto.ode
+meMA.Ode9C12.mode = he.h.m8_en_US_goadedes.heHE.ExestiEpiTouto.mode
 meMA.Ode9C12.melody = he.h.m8_en_US_goadedes.heHE.ExestiEpiTouto.name
 meMA.Ode9C12.incipit = "O Saints, your minds…"
 meMA.Ode9C12.text = "O Saints, your minds were heavenly while on earth. * You are worthy of great veneration, for you taught that Christ’s * image should be relatively revered. * The shadow being laid aside, as well as the covering of the flesh, * in heaven you are granted the superior blessings: * you see Him face to face in person now."
 
-meMA.Ode9C13.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9C13.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode9C13.ode = he.h.m8_en_US_goadedes.heHE.ExestiEpiTouto.ode
+meMA.Ode9C13.mode = he.h.m8_en_US_goadedes.heHE.ExestiEpiTouto.mode
 meMA.Ode9C13.melody = he.h.m8_en_US_goadedes.heHE.ExestiEpiTouto.name
 meMA.Ode9C13.incipit = "To chasten us…"
 meMA.Ode9C13.text = "To chasten us, O Master, You have allowed * foreign forces to come and attack us on our native land. * Crush all forms of terror they aim at us, * and for our country be our great ally, insofar as we trust in You, * omnific Lord and Savior, heeding the intercessions * of all the fathers, whom we celebrate."
 
-meMA.Ode9C1T.ode = miscellanea_en_US_goadedes.misc.Ode9
-meMA.Ode9C1T.mode = miscellanea_en_US_goadedes.misc.Mode8
+meMA.Ode9C1T.ode = he.h.m8_en_US_goadedes.heHE.ExestiEpiTouto.ode
+meMA.Ode9C1T.mode = he.h.m8_en_US_goadedes.heHE.ExestiEpiTouto.mode
 meMA.Ode9C1T.melody = he.h.m8_en_US_goadedes.heHE.ExestiEpiTouto.name
 meMA.Ode9C1T.incipit = "Your awe-inspiring childbirth…"
 meMA.Ode9C1T.text = "Your awe-inspiring childbirth is too sublime * for superior minds of the bodiless to comprehend * and for human reason to understand. * O Virgin, supernaturally you gave birth to God when He took on flesh. * And so when we depict you with Him, O Theotokos, * we magnify you as the Mother of God."
 
-meMA.Exaposteilarion1.mode = miscellanea_en_US_goadedes.misc.Mode3
+meMA.Exaposteilarion1.mode = he.a.m3_en_US_goadedes.heAU.EnPnevmatiToIero.mode
 meMA.Exaposteilarion1.greekmelody = he.a.m3_en_US_goadedes.heAU.EnPnevmatiToIero.greekname
 meMA.Exaposteilarion1.melody = he.a.m3_en_US_goadedes.heAU.EnPnevmatiToIero.name
 meMA.Exaposteilarion1.incipit = "…"
 meMA.Exaposteilarion1.text = ""
 
-meMA.ExapTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode3
+meMA.ExapTheotokion.mode = he.a.m3_en_US_goadedes.heAU.EnPnevmatiToIero.mode
 meMA.ExapTheotokion.melody = he.a.m3_en_US_goadedes.heAU.EnPnevmatiToIero.name
 meMA.ExapTheotokion.incipit = "…"
 meMA.ExapTheotokion.text = ""
 
-meMA.Lauds1.mode = miscellanea_en_US_goadedes.misc.Mode6
+meMA.Lauds1.mode = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.mode
 meMA.Lauds1.greekmelody = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.greekname
 meMA.Lauds1.melody = he.a.m6_en_US_goadedes.heAU.OlinApothemenoi.name
 meMA.Lauds1.incipit = me.m07.dHF_en_US_goadedes.meMA.Lauds1.incipit

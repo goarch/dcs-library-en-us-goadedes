@@ -2,18 +2,18 @@ A_Resource_Whose_Name = oc.m5.d7_en_US_goadedes
 
 ocBK.ModeNaked = miscellanea_en_US_goadedes.misc.Mode5.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.Stichera1.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera1.greekmelody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.greekname
 ocVE.Stichera1.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera1.incipit = "Spare me, who now implore You…"
 ocVE.Stichera1.text = "Spare me, who now implore You, O Christ, * when You command it and my soul will be parted from * my body, since it was You, Lord, who in Your wisdom as God * joined the earth and spirit and created man. * I pray You to rescue me from invisible enemies, * when they attack me and attempt to lay hold of me, * and to do me harm, and to catch and devour me. * Please count me worthy to attain refreshment forevermore, * where there is no pain, nor sighing, nor any sorry, but only joy, * where there is the water * of delight and voices echo of those who celebrate."
 
-ocVE.Stichera2.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.Stichera2.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera2.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera2.incipit = "Fearing my final hour…"
 ocVE.Stichera2.text = "Fearing my final hour, O Lord, * when frightful demons will be fiercely attacking me, * with pain in my sorry soul, I cry out to You and implore: * Crush the traps and hurdles they will lay for me, * by Your divine power, O God and Master, I pray to You, * and please do not let me, Your servant, be victimized * by their wickedness, lest they gleefully injure me. * See how dejected I become. Take notice of my distress, * and free my pitiful soul from the pain and sorrow afflicting me, * in Your great compassion, O my God, as He who gives the great mercy to the world."
 
-ocVE.Stichera3.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.Stichera3.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera3.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera3.incipit = "…"
 ocVE.Stichera3.text = ""
@@ -58,7 +58,7 @@ ocVE.AposTheotokion.melody = ""
 ocVE.AposTheotokion.incipit = "…"
 ocVE.AposTheotokion.text = ""
 
-ocVE.ApolTheotokionVM.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.ApolTheotokionVM.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocVE.ApolTheotokionVM.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocVE.ApolTheotokionVM.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocVE.ApolTheotokionVM.incipit = oc.m5.d1_en_US_goadedes.ocVE.ApolTheotokionVM.incipit
@@ -66,7 +66,7 @@ ocVE.ApolTheotokionVM.text = oc.m5.d1_en_US_goadedes.ocVE.ApolTheotokionVM.text
 
 ocMA.MM.Alleluia.text = properties_en_US_goadedes.media.key
 
-ocMA.Kathisma11.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMA.Kathisma11.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma11.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma11.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma11.incipit = oc.m5.d3_en_US_goadedes.ocMA.Kathisma32.incipit
@@ -82,7 +82,7 @@ ocMA.Kathisma13.melody = ""
 ocMA.Kathisma13.incipit = oc.m5.d5_en_US_goadedes.ocMA.Kathisma32.incipit
 ocMA.Kathisma13.text = oc.m5.d5_en_US_goadedes.ocMA.Kathisma32.text
 
-ocMA.Kathisma14.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMA.Kathisma14.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma14.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma14.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma14.incipit = oc.m5.d1_en_US_goadedes.ocVE.ApolTheotokionVM.incipit
@@ -98,7 +98,7 @@ ocMA.Kathisma22.melody = ""
 ocMA.Kathisma22.incipit = "O Savior, let Your servants repose…"
 ocMA.Kathisma22.text = "O Savior, let Your servants repose with the righteous, and let them dwell in Your courts, according to the Scriptures. Overlook their voluntary and involuntary offenses, every sin committed knowingly or unknowingly, benevolent Lord."
 
-ocMA.Kathisma23.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMA.Kathisma23.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma23.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma23.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma23.incipit = "You conceived and you carried…"
@@ -649,25 +649,25 @@ ocMA.LaudsTheotokion.melody = ""
 ocMA.LaudsTheotokion.incipit = "…"
 ocMA.LaudsTheotokion.text = ""
 
-ocMA.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMA.Aposticha1.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocMA.Aposticha1.greekmelody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.greekname
 ocMA.Aposticha1.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocMA.Aposticha1.incipit = "Settle the souls…"
 ocMA.Aposticha1.text = "Settle the souls of those who have passed * where the resplendence of Your countenance shines on them, * to lie down in greenest pastures, O most compassionate Christ, * beside the still waters of divine delight. * And grant them to be at rest in the bosom of Abraham, * there where Your light is most especially visible, * and the fountains of Your benevolence overflow, * there where the choirs of the just continually celebrate, * ever extolling Your goodness, in exultation and songs of joy. * We pray You have mercy * on Your servants and You grant them to dwell with all Your saints."
 
-ocMA.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMA.Aposticha2.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocMA.Aposticha2.greekmelody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.greekname
 ocMA.Aposticha2.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocMA.Aposticha2.incipit = "…"
 ocMA.Aposticha2.text = ""
 
-ocMA.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMA.Aposticha3.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocMA.Aposticha3.greekmelody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.greekname
 ocMA.Aposticha3.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocMA.Aposticha3.incipit = "…"
 ocMA.Aposticha3.text = ""
 
-ocMA.AposTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMA.AposTheotokion.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocMA.AposTheotokion.greekmelody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.greekname
 ocMA.AposTheotokion.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocMA.AposTheotokion.incipit = "…"
@@ -760,7 +760,7 @@ octrMA.Kathisma12.melody = ""
 octrMA.Kathisma12.incipit = oc.m5.d7_en_US_goadedes.ocMA.Kathisma12.incipit
 octrMA.Kathisma12.text = oc.m5.d7_en_US_goadedes.ocMA.Kathisma12.text
 
-octrMA.Kathisma13.mode = miscellanea_en_US_goadedes.misc.Mode5
+octrMA.Kathisma13.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 octrMA.Kathisma13.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 octrMA.Kathisma13.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 octrMA.Kathisma13.incipit = "…"

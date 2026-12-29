@@ -2,39 +2,39 @@ A_Resource_Whose_Name = oc.m7.d5_en_US_goadedes
 
 ocBK.ModeNaked = miscellanea_en_US_goadedes.misc.Mode7.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_goadedes.misc.Mode7
+ocVE.Stichera1.mode = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.mode
 ocVE.Stichera1.greekmelody = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.greekname
 ocVE.Stichera1.melody = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.name
 ocVE.Stichera1.incipit = "The words and proclamation…"
 ocVE.Stichera1.text = "The words and proclamation of Your most holy * Apostles went forth to the ends of the world. * Glory to You, O Lord!"
 
-ocVE.Stichera2.mode = miscellanea_en_US_goadedes.misc.Mode7
+ocVE.Stichera2.mode = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.mode
 ocVE.Stichera2.melody = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.name
 ocVE.Stichera2.incipit = "As you are the aroma…"
 ocVE.Stichera2.text = "As you are the aroma of God the Logos, * grant to me the sweet fragrance of the Spirit, * all-honored Apostles of Christ."
 
-ocVE.Stichera3.mode = miscellanea_en_US_goadedes.misc.Mode7
+ocVE.Stichera3.mode = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.mode
 ocVE.Stichera3.melody = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.name
 ocVE.Stichera3.incipit = "…"
 ocVE.Stichera3.text = ""
 
-ocVE.Stichera4.mode = miscellanea_en_US_goadedes.misc.Mode7
+ocVE.Stichera4.mode = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.mode
 ocVE.Stichera4.greekmelody = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.greekname
 ocVE.Stichera4.melody = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.name
 ocVE.Stichera4.incipit = "O father, once through earnest…"
 ocVE.Stichera4.text = "O father, once through earnest prayer you delivered * the generals who awaited execution. * Likewise now deliver us."
 
-ocVE.Stichera5.mode = miscellanea_en_US_goadedes.misc.Mode7
+ocVE.Stichera5.mode = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.mode
 ocVE.Stichera5.melody = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_goadedes.misc.Mode7
+ocVE.Stichera6.mode = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.mode
 ocVE.Stichera6.melody = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.name
 ocVE.Stichera6.incipit = "…"
 ocVE.Stichera6.text = ""
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode7
+ocVE.SticTheotokion.mode = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.mode
 ocVE.SticTheotokion.greekmelody = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.greekname
 ocVE.SticTheotokion.melody = he.a.m7_en_US_goadedes.heAU.OukEtiKolyometha.name
 ocVE.SticTheotokion.incipit = "…"
@@ -589,7 +589,7 @@ ocMA.Aposticha3.melody = ""
 ocMA.Aposticha3.incipit = "The medaled Martyrs strove…"
 ocMA.Aposticha3.text = "The medaled Martyrs strove and aimed for one and the same goal, and they found the same way, namely death for the sake of Christ. They grasped at the torments, as if they were treasures, and they competed to see who would be first to die. They said to one another, “If we don’t die now, we will die in any case, as everyone who is born must do. So let us make a virtue of necessity. Let each of us make his own what is common to all, and let us purchase life with death.” O God, at their intercessions, have mercy on us."
 
-ocMA.AposTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode7
+ocMA.AposTheotokion.mode = he.a.m7_en_US_goadedes.heAU.SimeronGrigoreiOIoudas.mode
 ocMA.AposTheotokion.greekmelody = he.a.m7_en_US_goadedes.heAU.SimeronGrigoreiOIoudas.greekname
 ocMA.AposTheotokion.melody = he.a.m7_en_US_goadedes.heAU.SimeronGrigoreiOIoudas.name
 ocMA.AposTheotokion.incipit = "I have become a lair…"

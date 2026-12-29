@@ -15,17 +15,17 @@ ocSV.Dogmatic.melody = ""
 ocSV.Dogmatic.incipit = "…"
 ocSV.Dogmatic.text = ""
 
-ocSV.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocSV.Aposticha1.mode = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.mode
 ocSV.Aposticha1.melody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.name
 ocSV.Aposticha1.incipit = "…"
 ocSV.Aposticha1.text = ""
 
-ocSV.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocSV.Aposticha2.mode = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.mode
 ocSV.Aposticha2.melody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.name
 ocSV.Aposticha2.incipit = "…"
 ocSV.Aposticha2.text = ""
 
-ocSV.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocSV.Aposticha3.mode = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.mode
 ocSV.Aposticha3.melody = he.a.m8_en_US_goadedes.heAU.OTouParadoxou.name
 ocSV.Aposticha3.incipit = "…"
 ocSV.Aposticha3.text = ""
@@ -173,13 +173,13 @@ ocMO.Ode3T.melody = he.h.m8_en_US_goadedes.heHE.OStereosasKatArchas.name
 ocMO.Ode3T.incipit = "…"
 ocMO.Ode3T.text = ""
 
-ocMO.Kathisma11.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMO.Kathisma11.mode = he.a.m8_en_US_goadedes.heAU.ToProstachthen.mode
 ocMO.Kathisma11.greekmelody = he.a.m8_en_US_goadedes.heAU.ToProstachthen.greekname
 ocMO.Kathisma11.melody = he.a.m8_en_US_goadedes.heAU.ToProstachthen.name
 ocMO.Kathisma11.incipit = "We the believers now extol…"
 ocMO.Kathisma11.text = "We the believers now extol the great and mighty deeds * of the tri-solar God and Maker of the universe. * By a simple command God created everything: * the choirs of the angelic orders on high, * the ranks of the Church’s hierarchy on earth; * so that all sing together, “Holy, Holy, Holy are You! * We praise and we glorify * Your dominion, most benevolent God.”"
 
-ocMO.Kathisma12.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMO.Kathisma12.mode = he.a.m8_en_US_goadedes.heAU.ToProstachthen.mode
 ocMO.Kathisma12.melody = he.a.m8_en_US_goadedes.heAU.ToProstachthen.name
 ocMO.Kathisma12.incipit = "Mother of never changing God…"
 ocMO.Kathisma12.text = "Mother of never changing God, my heart is ever * subject to change, and tends to sin, for I am careless * and the devil assaults me with cunning temptations. * Good Lady, I pray you strengthen my weakened soul, * imploring Your Son and Master on my behalf. * And with gratitude I will sing, “O Mary, Mother of our God, * have mercy on the flock that you have been given, O all-blameless one.”"
@@ -259,13 +259,13 @@ ocMO.Ode6T.melody = he.h.m8_en_US_goadedes.heHE.IlasthitiMoiSotir.name
 ocMO.Ode6T.incipit = "…"
 ocMO.Ode6T.text = ""
 
-ocMO.Kathisma21.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMO.Kathisma21.mode = he.a.m8_en_US_goadedes.heAU.ToProstachthen.mode
 ocMO.Kathisma21.greekmelody = he.a.m8_en_US_goadedes.heAU.ToProstachthen.greekname
 ocMO.Kathisma21.melody = he.a.m8_en_US_goadedes.heAU.ToProstachthen.name
 ocMO.Kathisma21.incipit = "As we confess our faith…"
 ocMO.Kathisma21.text = "As we confess our faith in God, the Holy Trinity, * simple, unmingled, indivisible, immutable, * unoriginate Father, Son, and Holy Spirit, * the three consubstantial persons, in nature one, * we sing with the holy angels, “Holy are You, * Father, Son, and the Spirit, the all-holy and divine, * be merciful to us whom You * have created in Your image, O Lord.”"
 
-ocMO.Kathisma22.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMO.Kathisma22.mode = he.a.m8_en_US_goadedes.heAU.ToProstachthen.mode
 ocMO.Kathisma22.melody = he.a.m8_en_US_goadedes.heAU.ToProstachthen.name
 ocMO.Kathisma22.incipit = "…"
 ocMO.Kathisma22.text = ""
@@ -335,19 +335,19 @@ ocMO.Ode9T.text = ""
 
 ocMA.MM.GodIsTheLord.text = properties_en_US_goadedes.media.key
 
-ocMA.Kathisma11.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMA.Kathisma11.mode = he.a.m8_en_US_goadedes.heAU.AnestisEkNekron.mode
 ocMA.Kathisma11.greekmelody = he.a.m8_en_US_goadedes.heAU.AnestisEkNekron.greekname
 ocMA.Kathisma11.melody = he.a.m8_en_US_goadedes.heAU.AnestisEkNekron.melody
 ocMA.Kathisma11.incipit = he.a.m8_en_US_goadedes.heAU.AnestisEkNekron.incipit
 ocMA.Kathisma11.text = he.a.m8_en_US_goadedes.heAU.AnestisEkNekron.text
 
-ocMA.Kathisma12.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMA.Kathisma12.mode = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.mode
 ocMA.Kathisma12.greekmelody = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.greekname
 ocMA.Kathisma12.melody = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.name
 ocMA.Kathisma12.incipit = "Having risen indeed…"
 ocMA.Kathisma12.text = "Having risen indeed from the tomb, O Lord, * as recorded in Scripture, You told the devout * women to proclaim Your resurrection to the Apostles. * Then Peter came out and he ran to the tomb; * he was amazed beholding the light in the sepulcher. * Looking in he saw that Your holy body was missing; * the napkin and linen cloths were by themselves, lying separately. * Then he believed it and cried aloud, * “Glory to You, Christ God, for You save all people, O Savior! * You are the reflection of the Father’s glory!”"
 
-ocMA.Kathisma13.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMA.Kathisma13.mode = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.mode
 ocMA.Kathisma13.greekmelody = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.greekname
 ocMA.Kathisma13.melody = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.name
 ocMA.Kathisma13.incipit = "Let us sing hymns…"
@@ -358,7 +358,7 @@ ocMA.Kathisma21.melody = ""
 ocMA.Kathisma21.incipit = "Human beings put a seal…"
 ocMA.Kathisma21.text = "Human beings put a seal on Your tomb; an Angel rolled the stone away from its door. Women saw You risen from the dead, O Savior, and they brought the joyful news to Your disciples in Zion, that You the life of all had risen, and that the bonds of death were shattered. Glory to You, O Lord!"
 
-ocMA.Kathisma22.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMA.Kathisma22.mode = he.a.m8_en_US_goadedes.heAU.AnestisEkNekron.mode
 ocMA.Kathisma22.greekmelody = he.a.m8_en_US_goadedes.heAU.AnestisEkNekron.greekname
 ocMA.Kathisma22.melody = he.a.m8_en_US_goadedes.heAU.AnestisEkNekron.name
 ocMA.Kathisma22.incipit = "The women who were taking…"
@@ -963,23 +963,23 @@ ocMA.MM.Lauds01.text = properties_en_US_goadedes.media.key
 ocMA.MM.Lauds02.text = properties_en_US_goadedes.media.key
 ocMA.MM.LaudsStichologia.text = ""
 
-ocMA.Lauds1.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMA.Lauds1.mode = he.a.m8_en_US_goadedes.heAU.KyrieEiKaiKritirio.mode
 ocMA.Lauds1.greekmelody = he.a.m8_en_US_goadedes.heAU.KyrieEiKaiKritirio.greekname
 ocMA.Lauds1.melody = he.a.m8_en_US_goadedes.heAU.KyrieEiKaiKritirio.melody
 ocMA.Lauds1.incipit = he.a.m8_en_US_goadedes.heAU.KyrieEiKaiKritirio.incipit
 ocMA.Lauds1.text = he.a.m8_en_US_goadedes.heAU.KyrieEiKaiKritirio.text
 
-ocMA.Lauds2.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMA.Lauds2.mode = he.a.m8_en_US_goadedes.heAU.KyrieEiKaiKritirio.mode
 ocMA.Lauds2.melody = he.a.m8_en_US_goadedes.heAU.KyrieEiKaiKritirio.name
 ocMA.Lauds2.incipit = "Lord, even though You were buried…"
 ocMA.Lauds2.text = "Lord, even though You were buried as a mortal * in a sepulcher by Jewish men, * yet a guard of soldiers was watching * over You as though a sleeping king. * As the treasure house of life, * they made it secure with a seal. * But You rose, and You have granted * our souls incorruptibility."
 
-ocMA.Lauds3.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMA.Lauds3.mode = he.a.m8_en_US_goadedes.heAU.KyrieEiKaiKritirio.mode
 ocMA.Lauds3.melody = he.a.m8_en_US_goadedes.heAU.KyrieEiKaiKritirio.name
 ocMA.Lauds3.incipit = "Lord, You have given…"
 ocMA.Lauds3.text = "Lord, You have given us Your Cross as a weapon * against the devil, our enemy. * He is gripped with fear and he trembles, * for he cannot bear to see its might, * because it raises the dead; * it neutralized the power of death. * Therefore we worship You and honor * Your burial and resurrection."
 
-ocMA.Lauds4.mode = miscellanea_en_US_goadedes.misc.Mode8
+ocMA.Lauds4.mode = he.a.m8_en_US_goadedes.heAU.OAngelosSouKyrie.mode
 ocMA.Lauds4.greekmelody = he.a.m8_en_US_goadedes.heAU.OAngelosSouKyrie.greekname
 ocMA.Lauds4.melody = he.a.m8_en_US_goadedes.heAU.OAngelosSouKyrie.melody
 ocMA.Lauds4.incipit = he.a.m8_en_US_goadedes.heAU.OAngelosSouKyrie.incipit

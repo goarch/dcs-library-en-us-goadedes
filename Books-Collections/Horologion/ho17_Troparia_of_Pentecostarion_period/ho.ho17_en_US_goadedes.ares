@@ -2,20 +2,20 @@ A_Resource_Whose_Name = ho.ho17_en_US_goadedes
 
 hoD127.Apolytikion2.title = titles_en_US_goadedes.ti.Saints
 hoD127.Apolytikion2.poet = poets_en_US_goadedes.po.NikodimouAgioreitou
-hoD127.Apolytikion2.mode = miscellanea_en_US_goadedes.misc.Mode1
+hoD127.Apolytikion2.mode = he.a.m1_en_US_goadedes.heAU.TouLithouSfragisthentos.mode
 hoD127.Apolytikion2.melody = he.a.m1_en_US_goadedes.heAU.TouLithouSfragisthentos.name
 hoD127.Apolytikion2.text = ""
 
 hoD127.Apolytikion3.title = titles_en_US_goadedes.ti.Saints
 hoD127.Apolytikion3.poet = ""
-hoD127.Apolytikion3.mode = miscellanea_en_US_goadedes.misc.Mode1
+hoD127.Apolytikion3.mode = he.a.m1_en_US_goadedes.heAU.TisErimouPolitis.mode
 hoD127.Apolytikion3.melody = he.a.m1_en_US_goadedes.heAU.TisErimouPolitis.name
 hoD127.Apolytikion3.incipit = "…"
 hoD127.Apolytikion3.text = ""
 
 hoD127.Kontakion2.title = titles_en_US_goadedes.ti.Saints
 hoD127.Kontakion2.poet = ""
-hoD127.Kontakion2.mode = miscellanea_en_US_goadedes.misc.Mode4
+hoD127.Kontakion2.mode = he.a.m4_en_US_goadedes.heAU.OYpsotheisEnToStavro.mode
 hoD127.Kontakion2.melody = he.a.m4_en_US_goadedes.heAU.OYpsotheisEnToStavro.name
 hoD127.Kontakion2.incipit = "…"
 hoD127.Kontakion2.text = ""

@@ -14,7 +14,7 @@ hoD06.GeneralApolytikion1.name = ""
 
 hoD08.Apolytikion2.title = "For Virgin Martyr Kalliope."
 hoD08.Apolytikion2.poet = poets_en_US_goadedes.po.GerasimouMonachouMikragiannanitou
-hoD08.Apolytikion2.mode = miscellanea_en_US_goadedes.misc.Mode1
+hoD08.Apolytikion2.mode = he.a.m1_en_US_goadedes.heAU.TisErimouPolitis.mode
 hoD08.Apolytikion2.greekmelody = he.a.m1_en_US_goadedes.heAU.TisErimouPolitis.greekname
 hoD08.Apolytikion2.melody = he.a.m1_en_US_goadedes.heAU.TisErimouPolitis.name
 hoD08.Apolytikion2.incipit = "O beautiful maiden Kalliopi…"
@@ -22,7 +22,7 @@ hoD08.Apolytikion2.text = "O beautiful maiden Kalliopi, extolled by all, * you l
 
 hoD11.Apolytikion3.title = ""
 hoD11.Apolytikion3.poet = poets_en_US_goadedes.po.GerasimouMonachouMikragiannanitou
-hoD11.Apolytikion3.mode = miscellanea_en_US_goadedes.misc.Mode4
+hoD11.Apolytikion3.mode = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.mode
 hoD11.Apolytikion3.greekmelody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.greekname
 hoD11.Apolytikion3.melody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.name
 hoD11.Apolytikion3.incipit = "…"

@@ -55,7 +55,7 @@ peVE.AposGlory.melody = pe.d110_en_US_goadedes.peVE.Lity5.melody
 peVE.AposGlory.incipit = pe.d110_en_US_goadedes.peVE.Lity5.incipit
 peVE.AposGlory.text = pe.d110_en_US_goadedes.peVE.Lity5.text
 
-peMA.Kathisma11.mode = miscellanea_en_US_goadedes.misc.Mode2
+peMA.Kathisma11.mode = he.a.m2_en_US_goadedes.heAU.TaAnoZiton.mode
 peMA.Kathisma11.greekmelody = he.a.m2_en_US_goadedes.heAU.TaAnoZiton.greekname
 peMA.Kathisma11.melody = he.a.m2_en_US_goadedes.heAU.TaAnoZiton.name
 peMA.Kathisma11.incipit = "…"

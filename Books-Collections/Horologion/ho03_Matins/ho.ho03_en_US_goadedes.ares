@@ -189,56 +189,56 @@ hoMA.ExapMon1.melody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.melody
 hoMA.ExapMon1.incipit = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.incipit
 hoMA.ExapMon1.text = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.text
 
-hoMA.ExapMonTh.mode = miscellanea_en_US_goadedes.misc.Mode3
+hoMA.ExapMonTh.mode = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.mode
 hoMA.ExapMonTh.melody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.name
 hoMA.ExapMonTh.incipit = da.d7_en_US_goadedes.daMA.ExapTheotokion1.incipit
 hoMA.ExapMonTh.text = da.d7_en_US_goadedes.daMA.ExapTheotokion1.text
 
 hoMA.ExapTueTitle = "On Tuesday"
-hoMA.ExapTue1.mode = miscellanea_en_US_goadedes.misc.Mode3
+hoMA.ExapTue1.mode = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.mode
 hoMA.ExapTue1.melody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.name
 hoMA.ExapTue1.incipit = da.d3_en_US_goadedes.daMA.Exaposteilarion1.incipit
 hoMA.ExapTue1.text = da.d3_en_US_goadedes.daMA.Exaposteilarion1.text
 
-hoMA.ExapTueTh.mode = miscellanea_en_US_goadedes.misc.Mode3
+hoMA.ExapTueTh.mode = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.mode
 hoMA.ExapTueTh.melody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.name
 hoMA.ExapTueTh.incipit = da.d7_en_US_goadedes.daMA.ExapTheotokion1.incipit
 hoMA.ExapTueTh.text = da.d7_en_US_goadedes.daMA.ExapTheotokion1.text
 
 hoMA.ExapWedFriTitle = "On Wednesday and Friday"
-hoMA.ExapWedFri1.mode = miscellanea_en_US_goadedes.misc.Mode2
+hoMA.ExapWedFri1.mode = he.a.m2_en_US_goadedes.heAU.TonMathitonOrontonSe.mode
 hoMA.ExapWedFri1.melody = he.a.m2_en_US_goadedes.heAU.TonMathitonOrontonSe.name
 hoMA.ExapWedFri1.incipit = me.m09.d14_en_US_goadedes.meMA.Exaposteilarion1.incipit
 hoMA.ExapWedFri1.text = me.m09.d14_en_US_goadedes.meMA.Exaposteilarion1.text
 
-hoMA.ExapWedFriTh.mode = miscellanea_en_US_goadedes.misc.Mode3
+hoMA.ExapWedFriTh.mode = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.mode
 hoMA.ExapWedFriTh.melody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.name
 hoMA.ExapWedFriTh.incipit = da.d6_en_US_goadedes.daMA.ExapTheotokion2.incipit
 hoMA.ExapWedFriTh.text = da.d6_en_US_goadedes.daMA.ExapTheotokion2.text
 
 hoMA.ExapThuTitle = "On Thursday"
-hoMA.ExapThu1.mode = miscellanea_en_US_goadedes.misc.Mode2
+hoMA.ExapThu1.mode = he.a.m2_en_US_goadedes.heAU.GynaikesAkoutisthite.mode
 hoMA.ExapThu1.melody = he.a.m2_en_US_goadedes.heAU.GynaikesAkoutisthite.name
 hoMA.ExapThu1.incipit = "…"
 hoMA.ExapThu1.text = ""
 
-hoMA.ExapThu2.mode = miscellanea_en_US_goadedes.misc.Mode2
+hoMA.ExapThu2.mode = he.a.m2_en_US_goadedes.heAU.GynaikesAkoutisthite.mode
 hoMA.ExapThu2.melody = he.a.m2_en_US_goadedes.heAU.GynaikesAkoutisthite.name
 hoMA.ExapThu2.incipit = me.m12.d06_en_US_goadedes.meMA.Exaposteilarion1.incipit
 hoMA.ExapThu2.text = me.m12.d06_en_US_goadedes.meMA.Exaposteilarion1.text
 
-hoMA.ExapThuTh.mode = miscellanea_en_US_goadedes.misc.Mode2
+hoMA.ExapThuTh.mode = he.a.m2_en_US_goadedes.heAU.GynaikesAkoutisthite.mode
 hoMA.ExapThuTh.melody = he.a.m2_en_US_goadedes.heAU.GynaikesAkoutisthite.name
 hoMA.ExapThuTh.incipit = "O Mary, you indeed became…"
 hoMA.ExapThuTh.text = "O Mary, you indeed became * the censer made of purest gold, * the uncontainable Holy * Trinity’s all-holy vessel. * The Father was well pleased in you; * the Son came down and dwelt in you; * for when the all-holy Spirit * overshadowed you, O Maiden, * He made you the Theotokos."
 
 hoMA.ExapSatTitle = "On Saturday"
-hoMA.ExapSat1.mode = miscellanea_en_US_goadedes.misc.Mode3
+hoMA.ExapSat1.mode = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.mode
 hoMA.ExapSat1.melody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.name
 hoMA.ExapSat1.incipit = da.d7_en_US_goadedes.daMA.Exaposteilarion2.incipit
 hoMA.ExapSat1.text = da.d7_en_US_goadedes.daMA.Exaposteilarion2.text
 
-hoMA.ExapSatTh.mode = miscellanea_en_US_goadedes.misc.Mode2
+hoMA.ExapSatTh.mode = he.a.m2_en_US_goadedes.heAU.TonMathitonOrontonSe.mode
 hoMA.ExapSatTh.melody = he.a.m2_en_US_goadedes.heAU.TonMathitonOrontonSe.name
 hoMA.ExapSatTh.incipit = da.d7_en_US_goadedes.daMA.ExapTheotokion2.incipit
 hoMA.ExapSatTh.text = da.d7_en_US_goadedes.daMA.ExapTheotokion2.text

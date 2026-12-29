@@ -8,7 +8,7 @@ hoD08.GeneralApolytikion1.name = ""
 
 hoD10.Apolytikion1.title = titles_en_US_goadedes.ti.Martyrs
 hoD10.Apolytikion1.poet = ""
-hoD10.Apolytikion1.mode = miscellanea_en_US_goadedes.misc.Mode8
+hoD10.Apolytikion1.mode = he.a.m8_en_US_goadedes.heAU.ToProstachthen.mode
 hoD10.Apolytikion1.greekmelody = he.a.m8_en_US_goadedes.heAU.ToProstachthen.greekname
 hoD10.Apolytikion1.melody = he.a.m8_en_US_goadedes.heAU.ToProstachthen.name
 hoD10.Apolytikion1.incipit = oc.m8.d4_en_US_goadedes.ocMA.Kathisma32.incipit
@@ -16,7 +16,7 @@ hoD10.Apolytikion1.text = oc.m8.d4_en_US_goadedes.ocMA.Kathisma32.text
 
 hoD10.Kontakion1.title = titles_en_US_goadedes.ti.Martyrs
 hoD10.Kontakion1.poet = ""
-hoD10.Kontakion1.mode = miscellanea_en_US_goadedes.misc.Mode1
+hoD10.Kontakion1.mode = he.a.m1_en_US_goadedes.heAU.ChorosAngelikos.mode
 hoD10.Kontakion1.greekmelody = he.a.m1_en_US_goadedes.heAU.ChorosAngelikos.greekname
 hoD10.Kontakion1.melody = he.a.m1_en_US_goadedes.heAU.ChorosAngelikos.name
 hoD10.Kontakion1.incipit = "…"
@@ -26,7 +26,7 @@ hoD16.GeneralApolytikion1.name = ""
 
 hoD17.Kontakion3.title = titles_en_US_goadedes.ti.Hierarch
 hoD17.Kontakion3.poet = ""
-hoD17.Kontakion3.mode = miscellanea_en_US_goadedes.misc.Mode3
+hoD17.Kontakion3.mode = he.a.m3_en_US_goadedes.heAU.IParthenosSimeron.mode
 hoD17.Kontakion3.greekmelody = he.a.m3_en_US_goadedes.heAU.IParthenosSimeron.greekname
 hoD17.Kontakion3.melody = he.a.m3_en_US_goadedes.heAU.IParthenosSimeron.name
 hoD17.Kontakion3.incipit = "…"
@@ -36,7 +36,7 @@ hoD20.GeneralApolytikion2.name = ""
 
 hoD20.Apolytikion3.title = titles_en_US_goadedes.ti.SaintM
 hoD20.Apolytikion3.poet = ""
-hoD20.Apolytikion3.mode = miscellanea_en_US_goadedes.misc.Mode3
+hoD20.Apolytikion3.mode = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.mode
 hoD20.Apolytikion3.greekmelody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.greekname
 hoD20.Apolytikion3.melody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.name
 hoD20.Apolytikion3.text = ""

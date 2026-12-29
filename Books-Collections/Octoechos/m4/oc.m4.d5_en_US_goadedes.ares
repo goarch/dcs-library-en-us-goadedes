@@ -2,39 +2,39 @@ A_Resource_Whose_Name = oc.m4.d5_en_US_goadedes
 
 ocBK.ModeNaked = miscellanea_en_US_goadedes.misc.Mode4.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocVE.Stichera1.mode = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.mode
 ocVE.Stichera1.greekmelody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.greekname
 ocVE.Stichera1.melody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.name
 ocVE.Stichera1.incipit = "With conviction unshakable…"
 ocVE.Stichera1.text = "With conviction unshakable, you enlisted to war against * the demonic foe, and you fought courageously. * For putting on the full armor of the Spirit, you stood secure * and defeated all the might * of the demons and took away all their spoils from them; * for you rescued the souls of human beings, O all-glorious Apostles. * Therefore we honor you evermore."
 
-ocVE.Stichera2.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocVE.Stichera2.mode = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.mode
 ocVE.Stichera2.melody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.name
 ocVE.Stichera2.incipit = "When they spread out…"
 ocVE.Stichera2.text = "When they spread out the net of faith * with the sign of cross, O Christ, * Your divine Apostles, the twelve and all the rest, * caught all the nations and brought them to the knowledge of You, O God, * and they dried the salty seas * of the passions and ignorance. * So I pray to You: * Call me back from the ocean of transgressions, by their holy intercessions, * which You at all time accept from them."
 
-ocVE.Stichera3.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocVE.Stichera3.mode = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.mode
 ocVE.Stichera3.melody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.name
 ocVE.Stichera3.incipit = "…"
 ocVE.Stichera3.text = ""
 
-ocVE.Stichera4.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocVE.Stichera4.mode = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.mode
 ocVE.Stichera4.greekmelody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.greekname
 ocVE.Stichera4.melody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.name
 ocVE.Stichera4.incipit = "With divine myrrh…"
 ocVE.Stichera4.text = "With divine myrrh, the grace divine * of the Spirit anointed you, * O all-holy Nicholas, Myra’s hierarch. * And by your virtues you filled the world with fragrant perfume, O Saint. * Now you drive away the stench * of the passions whenever you offer fragrant prayers. * For this reason we loyally extol you, * and we celebrate your sacred * and ever-venerable memory."
 
-ocVE.Stichera5.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocVE.Stichera5.mode = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.mode
 ocVE.Stichera5.melody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocVE.Stichera6.mode = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.mode
 ocVE.Stichera6.melody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.name
 ocVE.Stichera6.incipit = "…"
 ocVE.Stichera6.text = ""
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocVE.SticTheotokion.mode = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.mode
 ocVE.SticTheotokion.greekmelody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.greekname
 ocVE.SticTheotokion.melody = he.a.m4_en_US_goadedes.heAU.OsGennaionEnMartysi.name
 ocVE.SticTheotokion.incipit = "…"
@@ -70,43 +70,43 @@ ocMA.Kathisma11.melody = ""
 ocMA.Kathisma11.incipit = "…"
 ocMA.Kathisma11.text = ""
 
-ocMA.Kathisma12.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocMA.Kathisma12.mode = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.mode
 ocMA.Kathisma12.greekmelody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.greekname
 ocMA.Kathisma12.melody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.name
 ocMA.Kathisma12.incipit = "You made Your Disciples shine…"
 ocMA.Kathisma12.text = "You made Your Disciples shine like luminaries, O Christ, * throughout the entire earth, for they illumined many souls * by preaching Your word to them. * Idolatry’s deception was through them eliminated, * and the world has been enlightened with Your true Christian doctrines. * We pray You save our souls, by their entreaties on our behalf."
 
-ocMA.Kathisma13.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocMA.Kathisma13.mode = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.mode
 ocMA.Kathisma13.greekmelody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.greekname
 ocMA.Kathisma13.melody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.name
 ocMA.Kathisma13.incipit = "…"
 ocMA.Kathisma13.text = ""
 
-ocMA.Kathisma21.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocMA.Kathisma21.mode = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.mode
 ocMA.Kathisma21.greekmelody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.greekname
 ocMA.Kathisma21.melody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.name
 ocMA.Kathisma21.incipit = "The sound of your proclamation…"
 ocMA.Kathisma21.text = "The sound of your proclamation went throughout all the earth, * O glorious Apostles, and it proved that error’s unwise * so-called wisdom was foolishness. * It drew up many people from the sea of deception * and showed to all the safe and certain path to salvation. * Therefore now we worthily praise you and call you blessed."
 
-ocMA.Kathisma22.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocMA.Kathisma22.mode = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.mode
 ocMA.Kathisma22.greekmelody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.greekname
 ocMA.Kathisma22.melody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.name
 ocMA.Kathisma22.incipit = "You made Your Disciples…"
 ocMA.Kathisma22.text = "You made Your Disciples heralds of the Faith in the world. * You guided all nations through them to the knowledge of You, * our Savior, O Christ our God. * Scattering it widely, they sowed the seed of true religion, * enlightening all people with the rays of their preaching. * We pray You, at their entreaties save our souls."
 
-ocMA.Kathisma23.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocMA.Kathisma23.mode = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.mode
 ocMA.Kathisma23.greekmelody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.greekname
 ocMA.Kathisma23.melody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.name
 ocMA.Kathisma23.incipit = "O Lady, please hear…"
 ocMA.Kathisma23.text = "O Lady, please hear the prayer of me your servant who cries * to you from the depths of my afflicted soul, that you grant * forgiveness of my many sins. * For you are my defender. Day and night you protect me. * Free me from the fire of hell, all-holy Theotokos, * and grant that I may stand at the right of your Son and God."
 
-ocMA.Kathisma31.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocMA.Kathisma31.mode = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.mode
 ocMA.Kathisma31.greekmelody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.greekname
 ocMA.Kathisma31.melody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.name
 ocMA.Kathisma31.incipit = "Come quickly and rescue us…"
 ocMA.Kathisma31.text = "Come quickly and rescue us, O father Nicholas, * and save us from adversities and from all dangers and threats * against us your supplicants. * We know you speak with candor to our God and Creator. * Please hurry to respond each time we faithfully invoke you. * And now we pray you grant us your protection and patronage."
 
-ocMA.Kathisma32.mode = miscellanea_en_US_goadedes.misc.Mode4
+ocMA.Kathisma32.mode = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.mode
 ocMA.Kathisma32.greekmelody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.greekname
 ocMA.Kathisma32.melody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.name
 ocMA.Kathisma32.incipit = he.ga_en_US_goadedes.heGA.OiMartyresSouKyrie.incipit
@@ -660,13 +660,13 @@ octrMA.Triadic3.mode = miscellanea_en_US_goadedes.misc.Mode4
 octrMA.Triadic3.incipit = oc.m4.d2_en_US_goadedes.octrMA.Triadic3.incipit
 octrMA.Triadic3.text = oc.m4.d2_en_US_goadedes.octrMA.Triadic3.text
 
-octrMA.Kathisma11.mode = miscellanea_en_US_goadedes.misc.Mode4
+octrMA.Kathisma11.mode = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.mode
 octrMA.Kathisma11.greekmelody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.greekname
 octrMA.Kathisma11.melody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.name
 octrMA.Kathisma11.incipit = oc.m4.d5_en_US_goadedes.ocMA.Kathisma12.incipit
 octrMA.Kathisma11.text = oc.m4.d5_en_US_goadedes.ocMA.Kathisma12.text
 
-octrMA.Kathisma12.mode = miscellanea_en_US_goadedes.misc.Mode4
+octrMA.Kathisma12.mode = he.a.m4_en_US_goadedes.heAU.OYpsotheisEnToStavro.mode
 octrMA.Kathisma12.greekmelody = he.a.m4_en_US_goadedes.heAU.OYpsotheisEnToStavro.greekname
 octrMA.Kathisma12.melody = he.a.m4_en_US_goadedes.heAU.OYpsotheisEnToStavro.name
 octrMA.Kathisma12.incipit = "Even as Moses…"
@@ -677,7 +677,7 @@ octrMA.Kathisma1T.melody = ""
 octrMA.Kathisma1T.incipit = oc.m4.d3_en_US_goadedes.ocMA.Kathisma13.incipit
 octrMA.Kathisma1T.text = oc.m4.d3_en_US_goadedes.ocMA.Kathisma13.text
 
-octrMA.Ode7Martyricon.mode = miscellanea_en_US_goadedes.misc.Mode4
+octrMA.Ode7Martyricon.mode = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.mode
 octrMA.Ode7Martyricon.greekmelody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.greekname
 octrMA.Ode7Martyricon.melody = he.a.m4_en_US_goadedes.heAU.TachyProkatalave.name
 octrMA.Ode7Martyricon.incipit = oc.m4.d3_en_US_goadedes.ocMA.Kathisma32.incipit

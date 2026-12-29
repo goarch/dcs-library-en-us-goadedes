@@ -109,19 +109,19 @@ peVE.Apolytikion1.melody = ""
 peVE.Apolytikion1.incipit = "…"
 peVE.Apolytikion1.text = ""
 
-peMA.Kathisma11.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Kathisma11.mode = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.mode
 peMA.Kathisma11.greekmelody = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.greekname
 peMA.Kathisma11.melody = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.name
 peMA.Kathisma11.incipit = "…"
 peMA.Kathisma11.text = ""
 
-peMA.Kathisma21.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Kathisma21.mode = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.mode
 peMA.Kathisma21.greekmelody = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.greekname
 peMA.Kathisma21.melody = he.a.m4_en_US_goadedes.heAU.KateplagiIosif.name
 peMA.Kathisma21.incipit = "…"
 peMA.Kathisma21.text = ""
 
-peMA.Kathisma31.mode = miscellanea_en_US_goadedes.misc.Mode8
+peMA.Kathisma31.mode = he.a.m8_en_US_goadedes.heAU.ToProstachthen.mode
 peMA.Kathisma31.greekmelody = he.a.m8_en_US_goadedes.heAU.ToProstachthen.greekname
 peMA.Kathisma31.melody = he.a.m8_en_US_goadedes.heAU.ToProstachthen.name
 peMA.Kathisma31.incipit = "…"
@@ -167,28 +167,28 @@ peMA.C2.acrostic.line2.text = "another Advocate, from the Father’s bosom"
 peMA.C2.acrostic.line3.text = "to those on earth in fiery tongues, sign of"
 peMA.C2.acrostic.line4.text = "inherent Godhead, and grace to the translator."
 
-peMA.Ode1C1H.ode = miscellanea_en_US_goadedes.misc.Ode1
-peMA.Ode1C1H.mode = miscellanea_en_US_goadedes.misc.Mode7
+peMA.Ode1C1H.ode = he.h.m7_en_US_goadedes.heHE.PontoEkalypse.ode
+peMA.Ode1C1H.mode = he.h.m7_en_US_goadedes.heHE.PontoEkalypse.mode
 peMA.Ode1C1H.greekmelody = he.h.m7_en_US_goadedes.heHE.PontoEkalypse.greekname
 peMA.Ode1C1H.melody = he.h.m7_en_US_goadedes.heHE.PontoEkalypse.melody
 peMA.Ode1C1H.incipit = he.h.m7_en_US_goadedes.heHE.PontoEkalypse.incipit
 peMA.Ode1C1H.text = he.h.m7_en_US_goadedes.heHE.PontoEkalypse.text
 
-peMA.Ode1C11.ode = miscellanea_en_US_goadedes.misc.Ode1
-peMA.Ode1C11.mode = miscellanea_en_US_goadedes.misc.Mode7
+peMA.Ode1C11.ode = he.h.m7_en_US_goadedes.heHE.PontoEkalypse.ode
+peMA.Ode1C11.mode = he.h.m7_en_US_goadedes.heHE.PontoEkalypse.mode
 peMA.Ode1C11.greekmelody = he.h.m7_en_US_goadedes.heHE.PontoEkalypse.greekname
 peMA.Ode1C11.melody = he.h.m7_en_US_goadedes.heHE.PontoEkalypse.name
 peMA.Ode1C11.incipit = "Christ, You have done…"
 peMA.Ode1C11.text = "Christ, You have done what You once promised Your Disciples, * for You sent out the Paraclete Spirit and You shone * light into the world, O Lord who love mankind."
 
-peMA.Ode1C12.ode = miscellanea_en_US_goadedes.misc.Ode1
-peMA.Ode1C12.mode = miscellanea_en_US_goadedes.misc.Mode7
+peMA.Ode1C12.ode = he.h.m7_en_US_goadedes.heHE.PontoEkalypse.ode
+peMA.Ode1C12.mode = he.h.m7_en_US_goadedes.heHE.PontoEkalypse.mode
 peMA.Ode1C12.melody = he.h.m7_en_US_goadedes.heHE.PontoEkalypse.name
 peMA.Ode1C12.incipit = "That which of old…"
 peMA.Ode1C12.text = "That which of old was proclaimed in the Law and Prophets * was fulfilled; for today was the Holy Spirit’s divine * grace was poured on all have believed in Christ."
 
-peMA.Ode1C2H.ode = miscellanea_en_US_goadedes.misc.Ode1
-peMA.Ode1C2H.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode1C2H.ode = he.h.m4_en_US_goadedes.heHE.TheioKalyftheis.ode
+peMA.Ode1C2H.mode = he.h.m4_en_US_goadedes.heHE.TheioKalyftheis.mode
 peMA.Ode1C2H.greekmelody = he.h.m4_en_US_goadedes.heHE.TheioKalyftheis.greekname
 peMA.Ode1C2H.melody = he.h.m4_en_US_goadedes.heHE.TheioKalyftheis.melody
 peMA.Ode1C2H.incipit = he.h.m4_en_US_goadedes.heHE.TheioKalyftheis.incipit
@@ -209,8 +209,8 @@ peMA.Ode1C2H5.text = he.h.m4_en_US_goadedes.heHE.TheioKalyftheis5.text
 peMA.Ode1C2H5a.text = he.h.m4_en_US_goadedes.heHE.TheioKalyftheis5a.text
 peMA.Ode1C2H5b.text = he.h.m4_en_US_goadedes.heHE.TheioKalyftheis5b.text
 
-peMA.Ode1C21.ode = miscellanea_en_US_goadedes.misc.Ode1
-peMA.Ode1C21.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode1C21.ode = he.h.m4_en_US_goadedes.heHE.TheioKalyftheis.ode
+peMA.Ode1C21.mode = he.h.m4_en_US_goadedes.heHE.TheioKalyftheis.mode
 peMA.Ode1C21.greekmelody = he.h.m4_en_US_goadedes.heHE.TheioKalyftheis.greekname
 peMA.Ode1C21.melody = he.h.m4_en_US_goadedes.heHE.TheioKalyftheis.name
 peMA.Ode1C21.incipit = "So said the divine mouth…"
@@ -231,8 +231,8 @@ peMA.Ode1C215.text = "From My love you shall thus never be separated.”"
 peMA.Ode1C215a.text = "F"
 peMA.Ode1C215b.text = "rom My love you shall thus never be separated.”"
 
-peMA.Ode1C22.ode = miscellanea_en_US_goadedes.misc.Ode1
-peMA.Ode1C22.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode1C22.ode = he.h.m4_en_US_goadedes.heHE.TheioKalyftheis.ode
+peMA.Ode1C22.mode = he.h.m4_en_US_goadedes.heHE.TheioKalyftheis.mode
 peMA.Ode1C22.melody = he.h.m4_en_US_goadedes.heHE.TheioKalyftheis.name
 peMA.Ode1C22.incipit = "God the Father’s Definition…"
 peMA.Ode1C22.text = "God the Father’s Definition, Christ the Logos, * On completing His work, granted joy to His friends, * Distributing the Spirit, as He had promised, * Yes, with a rush of mighty wind and tongues of fire. * Oh, how He strengthens hearts to be calm and untroubled!"
@@ -252,22 +252,22 @@ peMA.Ode1C225.text = "Oh, how He strengthens hearts to be calm and untroubled!"
 peMA.Ode1C225a.text = "O"
 peMA.Ode1C225b.text = "h, how He strengthens hearts to be calm and untroubled!"
 
-peMA.Ode3C1H.ode = miscellanea_en_US_goadedes.misc.Ode3
-peMA.Ode3C1H.mode = miscellanea_en_US_goadedes.misc.Mode7
+peMA.Ode3C1H.ode = he.h.m7_en_US_goadedes.heHE.TinExYpsousDynamin.ode
+peMA.Ode3C1H.mode = he.h.m7_en_US_goadedes.heHE.TinExYpsousDynamin.mode
 peMA.Ode3C1H.greekmelody = he.h.m7_en_US_goadedes.heHE.TinExYpsousDynamin.greekname
 peMA.Ode3C1H.melody = he.h.m7_en_US_goadedes.heHE.TinExYpsousDynamin.melody
 peMA.Ode3C1H.incipit = he.h.m7_en_US_goadedes.heHE.TinExYpsousDynamin.incipit
 peMA.Ode3C1H.text = he.h.m7_en_US_goadedes.heHE.TinExYpsousDynamin.text
 
-peMA.Ode3C11.ode = miscellanea_en_US_goadedes.misc.Ode3
-peMA.Ode3C11.mode = miscellanea_en_US_goadedes.misc.Mode7
+peMA.Ode3C11.ode = he.h.m7_en_US_goadedes.heHE.TinExYpsousDynamin.ode
+peMA.Ode3C11.mode = he.h.m7_en_US_goadedes.heHE.TinExYpsousDynamin.mode
 peMA.Ode3C11.greekmelody = he.h.m7_en_US_goadedes.heHE.TinExYpsousDynamin.greekname
 peMA.Ode3C11.melody = he.h.m7_en_US_goadedes.heHE.TinExYpsousDynamin.name
 peMA.Ode3C11.incipit = "When the grace and power…"
 peMA.Ode3C11.text = "When the grace and power of the Holy Spirit came, * it united in holy concord * the language that was divided of old * when men badly agreed. It gives understanding * and knowledge of the Trinity to the believers, * in which we are confirmed in faith."
 
-peMA.Ode3C2H.ode = miscellanea_en_US_goadedes.misc.Ode3
-peMA.Ode3C2H.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode3C2H.ode = he.h.m4_en_US_goadedes.heHE.ErrixeGastros.ode
+peMA.Ode3C2H.mode = he.h.m4_en_US_goadedes.heHE.ErrixeGastros.mode
 peMA.Ode3C2H.greekmelody = he.h.m4_en_US_goadedes.heHE.ErrixeGastros.greekname
 peMA.Ode3C2H.melody = he.h.m4_en_US_goadedes.heHE.ErrixeGastros.melody
 peMA.Ode3C2H.incipit = he.h.m4_en_US_goadedes.heHE.ErrixeGastros.incipit
@@ -288,8 +288,8 @@ peMA.Ode3C2H5.text = he.h.m4_en_US_goadedes.heHE.ErrixeGastros5.text
 peMA.Ode3C2H5a.text = he.h.m4_en_US_goadedes.heHE.ErrixeGastros5a.text
 peMA.Ode3C2H5b.text = he.h.m4_en_US_goadedes.heHE.ErrixeGastros5b.text
 
-peMA.Ode3C21.ode = miscellanea_en_US_goadedes.misc.Ode3
-peMA.Ode3C21.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode3C21.ode = he.h.m4_en_US_goadedes.heHE.ErrixeGastros.ode
+peMA.Ode3C21.mode = he.h.m4_en_US_goadedes.heHE.ErrixeGastros.mode
 peMA.Ode3C21.greekmelody = he.h.m4_en_US_goadedes.heHE.ErrixeGastros.greekname
 peMA.Ode3C21.melody = he.h.m4_en_US_goadedes.heHE.ErrixeGastros.name
 peMA.Ode3C21.incipit = "Truly incomprehensible…"
@@ -310,8 +310,8 @@ peMA.Ode3C215.text = "People from the deep and dark night of ignorance."
 peMA.Ode3C215a.text = "P"
 peMA.Ode3C215b.text = "eople from the deep and dark night of ignorance."
 
-peMA.Ode3C22.ode = miscellanea_en_US_goadedes.misc.Ode3
-peMA.Ode3C22.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode3C22.ode = he.h.m4_en_US_goadedes.heHE.ErrixeGastros.ode
+peMA.Ode3C22.mode = he.h.m4_en_US_goadedes.heHE.ErrixeGastros.mode
 peMA.Ode3C22.melody = he.h.m4_en_US_goadedes.heHE.ErrixeGastros.name
 peMA.Ode3C22.incipit = "Immortal, almighty…"
 peMA.Ode3C22.text = "Immortal, almighty, the light-creating Splendor * Receives by procession from Light unbegotten * Its being. Now Its fiery sound reveals that It is * The consubstantial Beacon of God the Father’s * Authority through the Son, to the nations in Zion."
@@ -331,34 +331,34 @@ peMA.Ode3C225.text = "Authority through the Son, to the nations in Zion."
 peMA.Ode3C225a.text = "A"
 peMA.Ode3C225b.text = "uthority through the Son, to the nations in Zion."
 
-peMA.Ode3Kathisma1.mode = miscellanea_en_US_goadedes.misc.Mode8
+peMA.Ode3Kathisma1.mode = he.a.m8_en_US_goadedes.heAU.ToProstachthen.mode
 peMA.Ode3Kathisma1.greekmelody = he.a.m8_en_US_goadedes.heAU.ToProstachthen.greekname
 peMA.Ode3Kathisma1.melody = he.a.m8_en_US_goadedes.heAU.ToProstachthen.name
 peMA.Ode3Kathisma1.incipit = "The Savior’s friends…"
 peMA.Ode3Kathisma1.text = "The Savior’s friends, who loved Him very much, were filled with joy, * receiving courage, they who formerly were frightened, * on this day, when the Holy Spirit from on high descended * upon the Disciples’ house in the upper room, * with each speaking to the people in different tongues. * For the tongues that appeared as fire were distributed to them, * and they were not consumed by the flames, * but instead were refreshed by them."
 
-peMA.Ode4C1H.ode = miscellanea_en_US_goadedes.misc.Ode4
-peMA.Ode4C1H.mode = miscellanea_en_US_goadedes.misc.Mode7
+peMA.Ode4C1H.ode = he.h.m7_en_US_goadedes.heHE.KatanoonOProfitis.ode
+peMA.Ode4C1H.mode = he.h.m7_en_US_goadedes.heHE.KatanoonOProfitis.mode
 peMA.Ode4C1H.greekmelody = he.h.m7_en_US_goadedes.heHE.KatanoonOProfitis.greekname
 peMA.Ode4C1H.melody = he.h.m7_en_US_goadedes.heHE.KatanoonOProfitis.melody
 peMA.Ode4C1H.incipit = he.h.m7_en_US_goadedes.heHE.KatanoonOProfitis.incipit
 peMA.Ode4C1H.text = he.h.m7_en_US_goadedes.heHE.KatanoonOProfitis.text
 
-peMA.Ode4C11.ode = miscellanea_en_US_goadedes.misc.Ode4
-peMA.Ode4C11.mode = miscellanea_en_US_goadedes.misc.Mode7
+peMA.Ode4C11.ode = he.h.m7_en_US_goadedes.heHE.KatanoonOProfitis.ode
+peMA.Ode4C11.mode = he.h.m7_en_US_goadedes.heHE.KatanoonOProfitis.mode
 peMA.Ode4C11.greekmelody = he.h.m7_en_US_goadedes.heHE.KatanoonOProfitis.greekname
 peMA.Ode4C11.melody = he.h.m7_en_US_goadedes.heHE.KatanoonOProfitis.name
 peMA.Ode4C11.incipit = "Today the Comforter Spirit…"
 peMA.Ode4C11.text = "Today the Comforter Spirit, who through the Law had been declared * and who spoke in the Prophets * of old to the imperfect, is recognized as true God * by those were eyewitnesses and ministers of the Word."
 
-peMA.Ode4C12.ode = miscellanea_en_US_goadedes.misc.Ode4
-peMA.Ode4C12.mode = miscellanea_en_US_goadedes.misc.Mode7
+peMA.Ode4C12.ode = he.h.m7_en_US_goadedes.heHE.KatanoonOProfitis.ode
+peMA.Ode4C12.mode = he.h.m7_en_US_goadedes.heHE.KatanoonOProfitis.mode
 peMA.Ode4C12.melody = he.h.m7_en_US_goadedes.heHE.KatanoonOProfitis.name
 peMA.Ode4C12.incipit = "Bearing the sign…"
 peMA.Ode4C12.text = "Bearing the sign of the Godhead, on the Apostles as if fire * the Spirit was divided; * and in the foreign languages He was manifested, * coming as divine might from the Father of His own accord."
 
-peMA.Ode4C2H.ode = miscellanea_en_US_goadedes.misc.Ode4
-peMA.Ode4C2H.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode4C2H.ode = he.h.m4_en_US_goadedes.heHE.AnaxAnakton.ode
+peMA.Ode4C2H.mode = he.h.m4_en_US_goadedes.heHE.AnaxAnakton.mode
 peMA.Ode4C2H.greekmelody = he.h.m4_en_US_goadedes.heHE.AnaxAnakton.greekname
 peMA.Ode4C2H.melody = he.h.m4_en_US_goadedes.heHE.AnaxAnakton.melody
 peMA.Ode4C2H.incipit = he.h.m4_en_US_goadedes.heHE.AnaxAnakton.incipit
@@ -379,8 +379,8 @@ peMA.Ode4C2H5.text = he.h.m4_en_US_goadedes.heHE.AnaxAnakton5.text
 peMA.Ode4C2H5a.text = he.h.m4_en_US_goadedes.heHE.AnaxAnakton5a.text
 peMA.Ode4C2H5b.text = he.h.m4_en_US_goadedes.heHE.AnaxAnakton5b.text
 
-peMA.Ode4C21.ode = miscellanea_en_US_goadedes.misc.Ode4
-peMA.Ode4C21.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode4C21.ode = he.h.m4_en_US_goadedes.heHE.AnaxAnakton.ode
+peMA.Ode4C21.mode = he.h.m4_en_US_goadedes.heHE.AnaxAnakton.mode
 peMA.Ode4C21.greekmelody = he.h.m4_en_US_goadedes.heHE.AnaxAnakton.greekname
 peMA.Ode4C21.melody = he.h.m4_en_US_goadedes.heHE.AnaxAnakton.name
 peMA.Ode4C21.incipit = "Regarding the divine bath…"
@@ -401,8 +401,8 @@ peMA.Ode4C215.text = "On this day You complete it with the Spirit’s fire."
 peMA.Ode4C215a.text = "O"
 peMA.Ode4C215b.text = "n this day You complete it with the Spirit’s fire."
 
-peMA.Ode4C22.ode = miscellanea_en_US_goadedes.misc.Ode4
-peMA.Ode4C22.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode4C22.ode = he.h.m4_en_US_goadedes.heHE.AnaxAnakton.ode
+peMA.Ode4C22.mode = he.h.m4_en_US_goadedes.heHE.AnaxAnakton.mode
 peMA.Ode4C22.melody = he.h.m4_en_US_goadedes.heHE.AnaxAnakton.name
 peMA.Ode4C22.incipit = "Creation all bends the knee…"
 peMA.Ode4C22.text = "Creation all bends the knee to the Advocate * And the Father’s Son and the consubstantial Father, * The three hypostases in the single essence, * Eternal, unapproachable, infallible. * For the Spirit’s grace has shone as light and knowledge."
@@ -422,8 +422,8 @@ peMA.Ode4C225.text = "For the Spirit’s grace has shone as light and knowledge.
 peMA.Ode4C225a.text = "F"
 peMA.Ode4C225b.text = "or the Spirit’s grace has shone as light and knowledge."
 
-peMA.Ode4C23.ode = miscellanea_en_US_goadedes.misc.Ode4
-peMA.Ode4C23.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode4C23.ode = he.h.m4_en_US_goadedes.heHE.AnaxAnakton.ode
+peMA.Ode4C23.mode = he.h.m4_en_US_goadedes.heHE.AnaxAnakton.mode
 peMA.Ode4C23.melody = he.h.m4_en_US_goadedes.heHE.AnaxAnakton.name
 peMA.Ode4C23.incipit = "Ritually worship God…"
 peMA.Ode4C23.text = "Ritually worship God, the Holy Trinity, * O all you servants of the tri-solar essence. * Munificent Christ supernaturally perfects * The faithful; and lighting the way to salvation, * He richly supplies all the grace of the Spirit."
@@ -443,22 +443,22 @@ peMA.Ode4C235.text = "He richly supplies all the grace of the Spirit."
 peMA.Ode4C235a.text = "H"
 peMA.Ode4C235b.text = "e richly supplies all the grace of the Spirit."
 
-peMA.Ode5C1H.ode = miscellanea_en_US_goadedes.misc.Ode5
-peMA.Ode5C1H.mode = miscellanea_en_US_goadedes.misc.Mode7
+peMA.Ode5C1H.ode = he.h.m7_en_US_goadedes.heHE.ToDiaTonFovonSou.ode
+peMA.Ode5C1H.mode = he.h.m7_en_US_goadedes.heHE.ToDiaTonFovonSou.mode
 peMA.Ode5C1H.greekmelody = he.h.m7_en_US_goadedes.heHE.ToDiaTonFovonSou.greekname
 peMA.Ode5C1H.melody = he.h.m7_en_US_goadedes.heHE.ToDiaTonFovonSou.melody
 peMA.Ode5C1H.incipit = he.h.m7_en_US_goadedes.heHE.ToDiaTonFovonSou.incipit
 peMA.Ode5C1H.text = he.h.m7_en_US_goadedes.heHE.ToDiaTonFovonSou.text
 
-peMA.Ode5C11.ode = miscellanea_en_US_goadedes.misc.Ode5
-peMA.Ode5C11.mode = miscellanea_en_US_goadedes.misc.Mode7
+peMA.Ode5C11.ode = he.h.m7_en_US_goadedes.heHE.ToDiaTonFovonSou.ode
+peMA.Ode5C11.mode = he.h.m7_en_US_goadedes.heHE.ToDiaTonFovonSou.mode
 peMA.Ode5C11.greekmelody = he.h.m7_en_US_goadedes.heHE.ToDiaTonFovonSou.greekname
 peMA.Ode5C11.melody = he.h.m7_en_US_goadedes.heHE.ToDiaTonFovonSou.name
 peMA.Ode5C11.incipit = "That which on this day…"
 peMA.Ode5C11.text = "That which on this day has come down is strength divine: * the Spirit who is good, the Spirit of the wisdom of God, * the Spirit who proceeds from the Father * and is revealed to us believers through the Son. * To those in whom He dwells He imparts the holiness, * in which He is perceived by them to have it naturally."
 
-peMA.Ode5C2H.ode = miscellanea_en_US_goadedes.misc.Ode5
-peMA.Ode5C2H.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode5C2H.ode = he.h.m4_en_US_goadedes.heHE.LytirionKatharsin.ode
+peMA.Ode5C2H.mode = he.h.m4_en_US_goadedes.heHE.LytirionKatharsin.mode
 peMA.Ode5C2H.greekmelody = he.h.m4_en_US_goadedes.heHE.LytirionKatharsin.greekname
 peMA.Ode5C2H.melody = he.h.m4_en_US_goadedes.heHE.LytirionKatharsin.melody
 peMA.Ode5C2H.incipit = he.h.m4_en_US_goadedes.heHE.LytirionKatharsin.incipit
@@ -479,8 +479,8 @@ peMA.Ode5C2H5.text = he.h.m4_en_US_goadedes.heHE.LytirionKatharsin5.text
 peMA.Ode5C2H5a.text = he.h.m4_en_US_goadedes.heHE.LytirionKatharsin5a.text
 peMA.Ode5C2H5b.text = he.h.m4_en_US_goadedes.heHE.LytirionKatharsin5b.text
 
-peMA.Ode5C21.ode = miscellanea_en_US_goadedes.misc.Ode5
-peMA.Ode5C21.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode5C21.ode = he.h.m4_en_US_goadedes.heHE.LytirionKatharsin.ode
+peMA.Ode5C21.mode = he.h.m4_en_US_goadedes.heHE.LytirionKatharsin.mode
 peMA.Ode5C21.greekmelody = he.h.m4_en_US_goadedes.heHE.LytirionKatharsin.greekname
 peMA.Ode5C21.melody = he.h.m4_en_US_goadedes.heHE.LytirionKatharsin.name
 peMA.Ode5C21.incipit = "Essentially one…"
@@ -501,8 +501,8 @@ peMA.Ode5C215.text = "Of the Savior, being himself the Father’s power."
 peMA.Ode5C215a.text = "O"
 peMA.Ode5C215b.text = "f the Savior, being himself the Father’s power."
 
-peMA.Ode5C22.ode = miscellanea_en_US_goadedes.misc.Ode5
-peMA.Ode5C22.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode5C22.ode = he.h.m4_en_US_goadedes.heHE.LytirionKatharsin.ode
+peMA.Ode5C22.mode = he.h.m4_en_US_goadedes.heHE.LytirionKatharsin.mode
 peMA.Ode5C22.melody = he.h.m4_en_US_goadedes.heHE.LytirionKatharsin.name
 peMA.Ode5C22.incipit = "Sovereign God and Logos…"
 peMA.Ode5C22.text = "Sovereign God and Logos, Christ cured the minds and hearts * Of His Apostles of every sin and thereby * Made them into immaculate dwellings for himself. * Today to dwell in them forever has the light * Of His coequal and consubstantial Spirit come."
@@ -522,22 +522,22 @@ peMA.Ode5C225.text = "Of His coequal and consubstantial Spirit come."
 peMA.Ode5C225a.text = "O"
 peMA.Ode5C225b.text = "f His coequal and consubstantial Spirit come."
 
-peMA.Ode6C1H.ode = miscellanea_en_US_goadedes.misc.Ode6
-peMA.Ode6C1H.mode = miscellanea_en_US_goadedes.misc.Mode7
+peMA.Ode6C1H.ode = he.h.m7_en_US_goadedes.heHE.NaftionToSalo.ode
+peMA.Ode6C1H.mode = he.h.m7_en_US_goadedes.heHE.NaftionToSalo.mode
 peMA.Ode6C1H.greekmelody = he.h.m7_en_US_goadedes.heHE.NaftionToSalo.greekname
 peMA.Ode6C1H.melody = he.h.m7_en_US_goadedes.heHE.NaftionToSalo.melody
 peMA.Ode6C1H.incipit = he.h.m7_en_US_goadedes.heHE.NaftionToSalo.incipit
 peMA.Ode6C1H.text = he.h.m7_en_US_goadedes.heHE.NaftionToSalo.text
 
-peMA.Ode6C11.ode = miscellanea_en_US_goadedes.misc.Ode6
-peMA.Ode6C11.mode = miscellanea_en_US_goadedes.misc.Mode7
+peMA.Ode6C11.ode = he.h.m7_en_US_goadedes.heHE.NaftionToSalo.ode
+peMA.Ode6C11.mode = he.h.m7_en_US_goadedes.heHE.NaftionToSalo.mode
 peMA.Ode6C11.greekmelody = he.h.m7_en_US_goadedes.heHE.NaftionToSalo.greekname
 peMA.Ode6C11.melody = he.h.m7_en_US_goadedes.heHE.NaftionToSalo.name
 peMA.Ode6C11.incipit = "Even as You promised…"
 peMA.Ode6C11.text = "Even as You promised, You have richly poured out Your Spirit * on all flesh, according to Your holy Prophets, * and all the earth has been filled with Your knowledge, O Lord: * From the Father You the Son are without change * begotten, and the Spirit proceeds indivisibly."
 
-peMA.Ode6C2H.ode = miscellanea_en_US_goadedes.misc.Ode6
-peMA.Ode6C2H.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode6C2H.ode = he.h.m4_en_US_goadedes.heHE.IlasmosIminChriste.ode
+peMA.Ode6C2H.mode = he.h.m4_en_US_goadedes.heHE.IlasmosIminChriste.mode
 peMA.Ode6C2H.greekmelody = he.h.m4_en_US_goadedes.heHE.IlasmosIminChriste.greekname
 peMA.Ode6C2H.melody = he.h.m4_en_US_goadedes.heHE.IlasmosIminChriste.melody
 peMA.Ode6C2H.incipit = he.h.m4_en_US_goadedes.heHE.IlasmosIminChriste.incipit
@@ -558,8 +558,8 @@ peMA.Ode6C2H5.text = he.h.m4_en_US_goadedes.heHE.IlasmosIminChriste5.text
 peMA.Ode6C2H5a.text = he.h.m4_en_US_goadedes.heHE.IlasmosIminChriste5a.text
 peMA.Ode6C2H5b.text = he.h.m4_en_US_goadedes.heHE.IlasmosIminChriste5b.text
 
-peMA.Ode6C21.ode = miscellanea_en_US_goadedes.misc.Ode6
-peMA.Ode6C21.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode6C21.ode = he.h.m4_en_US_goadedes.heHE.IlasmosIminChriste.ode
+peMA.Ode6C21.mode = he.h.m4_en_US_goadedes.heHE.IlasmosIminChriste.mode
 peMA.Ode6C21.greekmelody = he.h.m4_en_US_goadedes.heHE.IlasmosIminChriste.greekname
 peMA.Ode6C21.melody = he.h.m4_en_US_goadedes.heHE.IlasmosIminChriste.name
 peMA.Ode6C21.incipit = "O almighty Lord…"
@@ -580,8 +580,8 @@ peMA.Ode6C215.text = "Rotten images and all defiling matter."
 peMA.Ode6C215a.text = "R"
 peMA.Ode6C215b.text = "otten images and all defiling matter."
 
-peMA.Ode6C22.ode = miscellanea_en_US_goadedes.misc.Ode6
-peMA.Ode6C22.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode6C22.ode = he.h.m4_en_US_goadedes.heHE.IlasmosIminChriste.ode
+peMA.Ode6C22.mode = he.h.m4_en_US_goadedes.heHE.IlasmosIminChriste.mode
 peMA.Ode6C22.melody = he.h.m4_en_US_goadedes.heHE.IlasmosIminChriste.name
 peMA.Ode6C22.incipit = "The Apostles of Christ…"
 peMA.Ode6C22.text = "The Apostles of Christ awaited the cherished * Honor of Your coming on them with wind and fire * In Zion, O Spirit, token of the Word and Son * Naturally begotten of the consubstantial * Father; and You censured the babbling of the pagans."
@@ -623,28 +623,28 @@ peSY.commemoration.narration.p06 = ""
 peSY.commemoration.narration.p07 = ""
 peSY.lastline = ""
 
-peMA.Ode7C1H.ode = miscellanea_en_US_goadedes.misc.Ode7
-peMA.Ode7C1H.mode = miscellanea_en_US_goadedes.misc.Mode7
+peMA.Ode7C1H.ode = he.h.m7_en_US_goadedes.heHE.OiEnKaminoTouPyros.ode
+peMA.Ode7C1H.mode = he.h.m7_en_US_goadedes.heHE.OiEnKaminoTouPyros.mode
 peMA.Ode7C1H.greekmelody = he.h.m7_en_US_goadedes.heHE.OiEnKaminoTouPyros.greekname
 peMA.Ode7C1H.melody = he.h.m7_en_US_goadedes.heHE.OiEnKaminoTouPyros.melody
 peMA.Ode7C1H.incipit = he.h.m7_en_US_goadedes.heHE.OiEnKaminoTouPyros.incipit
 peMA.Ode7C1H.text = he.h.m7_en_US_goadedes.heHE.OiEnKaminoTouPyros.text
 
-peMA.Ode7C11.ode = miscellanea_en_US_goadedes.misc.Ode7
-peMA.Ode7C11.mode = miscellanea_en_US_goadedes.misc.Mode7
+peMA.Ode7C11.ode = he.h.m7_en_US_goadedes.heHE.OiEnKaminoTouPyros.ode
+peMA.Ode7C11.mode = he.h.m7_en_US_goadedes.heHE.OiEnKaminoTouPyros.mode
 peMA.Ode7C11.greekmelody = he.h.m7_en_US_goadedes.heHE.OiEnKaminoTouPyros.greekname
 peMA.Ode7C11.melody = he.h.m7_en_US_goadedes.heHE.OiEnKaminoTouPyros.name
 peMA.Ode7C11.incipit = "As the Apostles proclaimed…"
 peMA.Ode7C11.text = "As the Apostles proclaimed the mighty works of God to the large crowd, * the Holy Spirit’s activity * was considered drunkenness by unbelievers. * Through it we know the one true God of our fathers is the Trinity."
 
-peMA.Ode7C12.ode = miscellanea_en_US_goadedes.misc.Ode7
-peMA.Ode7C12.mode = miscellanea_en_US_goadedes.misc.Mode7
+peMA.Ode7C12.ode = he.h.m7_en_US_goadedes.heHE.OiEnKaminoTouPyros.ode
+peMA.Ode7C12.mode = he.h.m7_en_US_goadedes.heHE.OiEnKaminoTouPyros.mode
 peMA.Ode7C12.melody = he.h.m7_en_US_goadedes.heHE.OiEnKaminoTouPyros.name
 peMA.Ode7C12.incipit = "Professing Orthodox doctrine…"
 peMA.Ode7C12.text = "Professing Orthodox doctrine, we say one undivided nature, * God the Father unoriginate * and coequal with the Logos and the Spirit. * We cry out, “You, O Lord, are God of our fathers, and blessed are You!”"
 
-peMA.Ode7C2H.ode = miscellanea_en_US_goadedes.misc.Ode7
-peMA.Ode7C2H.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode7C2H.ode = he.h.m4_en_US_goadedes.heHE.SymfononEthroisen.ode
+peMA.Ode7C2H.mode = he.h.m4_en_US_goadedes.heHE.SymfononEthroisen.mode
 peMA.Ode7C2H.greekmelody = he.h.m4_en_US_goadedes.heHE.SymfononEthroisen.greekname
 peMA.Ode7C2H.melody = he.h.m4_en_US_goadedes.heHE.SymfononEthroisen.melody
 peMA.Ode7C2H.incipit = he.h.m4_en_US_goadedes.heHE.SymfononEthroisen.incipit
@@ -665,8 +665,8 @@ peMA.Ode7C2H5.text = he.h.m4_en_US_goadedes.heHE.SymfononEthroisen5.text
 peMA.Ode7C2H5a.text = he.h.m4_en_US_goadedes.heHE.SymfononEthroisen5a.text
 peMA.Ode7C2H5b.text = he.h.m4_en_US_goadedes.heHE.SymfononEthroisen5b.text
 
-peMA.Ode7C21.ode = miscellanea_en_US_goadedes.misc.Ode7
-peMA.Ode7C21.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode7C21.ode = he.h.m4_en_US_goadedes.heHE.SymfononEthroisen.ode
+peMA.Ode7C21.mode = he.h.m4_en_US_goadedes.heHE.SymfononEthroisen.mode
 peMA.Ode7C21.greekmelody = he.h.m4_en_US_goadedes.heHE.SymfononEthroisen.greekname
 peMA.Ode7C21.melody = he.h.m4_en_US_goadedes.heHE.SymfononEthroisen.name
 peMA.Ode7C21.incipit = "On hearing the Apostles…"
@@ -687,8 +687,8 @@ peMA.Ode7C215.text = "Ever blessed are You, who renew the universe!"
 peMA.Ode7C215a.text = "E"
 peMA.Ode7C215b.text = "ver blessed are You, who renew the universe!"
 
-peMA.Ode7C22.ode = miscellanea_en_US_goadedes.misc.Ode7
-peMA.Ode7C22.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode7C22.ode = he.h.m4_en_US_goadedes.heHE.SymfononEthroisen.ode
+peMA.Ode7C22.mode = he.h.m4_en_US_goadedes.heHE.SymfononEthroisen.mode
 peMA.Ode7C22.melody = he.h.m4_en_US_goadedes.heHE.SymfononEthroisen.name
 peMA.Ode7C22.incipit = "Seer and Prophet…"
 peMA.Ode7C22.text = "Seer and Prophet Joel thundered an oracle, * Spoken on behalf of the most divine Logos: * I will pour out on all flesh my Spirit’s divine * Grace, and all who receive it will cry out together: * “Nature shining with triple splendor, You are blessed.”"
@@ -708,8 +708,8 @@ peMA.Ode7C225.text = "“Nature shining with triple splendor, You are blessed.�
 peMA.Ode7C225a.text = "“N"
 peMA.Ode7C225b.text = "ature shining with triple splendor, You are blessed.”"
 
-peMA.Ode7C23.ode = miscellanea_en_US_goadedes.misc.Ode7
-peMA.Ode7C23.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode7C23.ode = he.h.m4_en_US_goadedes.heHE.SymfononEthroisen.ode
+peMA.Ode7C23.mode = he.h.m4_en_US_goadedes.heHE.SymfononEthroisen.mode
 peMA.Ode7C23.melody = he.h.m4_en_US_goadedes.heHE.SymfononEthroisen.name
 peMA.Ode7C23.incipit = "Oh how enriched…"
 peMA.Ode7C23.text = "Oh how enriched with grace divine was the third hour! * For it indicated that three hypostases * In oneness of dominion ought to be worshiped. * Now on Day One of the Lord, Father, Son, and Spirit, * Holy Trinity, one essence, You are blessed."
@@ -729,28 +729,28 @@ peMA.Ode7C235.text = "Holy Trinity, one essence, You are blessed."
 peMA.Ode7C235a.text = "H"
 peMA.Ode7C235b.text = "oly Trinity, one essence, You are blessed."
 
-peMA.Ode8C1H.ode = miscellanea_en_US_goadedes.misc.Ode8
-peMA.Ode8C1H.mode = miscellanea_en_US_goadedes.misc.Mode7
+peMA.Ode8C1H.ode = he.h.m7_en_US_goadedes.heHE.AflektosPyri.ode
+peMA.Ode8C1H.mode = he.h.m7_en_US_goadedes.heHE.AflektosPyri.mode
 peMA.Ode8C1H.greekmelody = he.h.m7_en_US_goadedes.heHE.AflektosPyri.greekname
 peMA.Ode8C1H.melody = he.h.m7_en_US_goadedes.heHE.AflektosPyri.melody
 peMA.Ode8C1H.incipit = he.h.m7_en_US_goadedes.heHE.AflektosPyri.incipit
 peMA.Ode8C1H.text = he.h.m7_en_US_goadedes.heHE.AflektosPyri.text
 
-peMA.Ode8C11.ode = miscellanea_en_US_goadedes.misc.Ode8
-peMA.Ode8C11.mode = miscellanea_en_US_goadedes.misc.Mode7
+peMA.Ode8C11.ode = he.h.m7_en_US_goadedes.heHE.AflektosPyri.ode
+peMA.Ode8C11.mode = he.h.m7_en_US_goadedes.heHE.AflektosPyri.mode
 peMA.Ode8C11.greekmelody = he.h.m7_en_US_goadedes.heHE.AflektosPyri.greekname
 peMA.Ode8C11.melody = he.h.m7_en_US_goadedes.heHE.AflektosPyri.name
 peMA.Ode8C11.incipit = "Suddenly a sound came…"
 peMA.Ode8C11.text = "Suddenly a sound came from heaven like the rush of a mighty, * energizing wind of the all-holy Spirit, * and there appeared divided tongues as of fire * on the fishermen, who proclaimed the mighty works of God. * “O all you works of the Lord, sing a hymn to the Lord, * and exalt Him beyond measure unto all the ages.”"
 
-peMA.Ode8C12.ode = miscellanea_en_US_goadedes.misc.Ode8
-peMA.Ode8C12.mode = miscellanea_en_US_goadedes.misc.Mode7
+peMA.Ode8C12.ode = he.h.m7_en_US_goadedes.heHE.AflektosPyri.ode
+peMA.Ode8C12.mode = he.h.m7_en_US_goadedes.heHE.AflektosPyri.mode
 peMA.Ode8C12.melody = he.h.m7_en_US_goadedes.heHE.AflektosPyri.name
 peMA.Ode8C12.incipit = "We who have not come…"
 peMA.Ode8C12.text = "We who have not come now to a tangible mountain * nor are afraid of a blazing fire, * come and let us stand on Mt. Zion, in the city of the living God, * and join the Spirit-bearing Disciples and celebrate. * “O all you works of the Lord, sing a hymn to the Lord, * and exalt Him beyond measure unto all the ages.”"
 
-peMA.Ode8C2H.ode = miscellanea_en_US_goadedes.misc.Ode8
-peMA.Ode8C2H.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode8C2H.ode = he.h.m4_en_US_goadedes.heHE.LyeiTaDesma.ode
+peMA.Ode8C2H.mode = he.h.m4_en_US_goadedes.heHE.LyeiTaDesma.mode
 peMA.Ode8C2H.greekmelody = he.h.m4_en_US_goadedes.heHE.LyeiTaDesma.greekname
 peMA.Ode8C2H.melody = he.h.m4_en_US_goadedes.heHE.LyeiTaDesma.melody
 peMA.Ode8C2H.incipit = he.h.m4_en_US_goadedes.heHE.LyeiTaDesma.incipit
@@ -771,8 +771,8 @@ peMA.Ode8C2H5.text = he.h.m4_en_US_goadedes.heHE.LyeiTaDesma5.text
 peMA.Ode8C2H5a.text = he.h.m4_en_US_goadedes.heHE.LyeiTaDesma5a.text
 peMA.Ode8C2H5b.text = he.h.m4_en_US_goadedes.heHE.LyeiTaDesma5b.text
 
-peMA.Ode8C21.ode = miscellanea_en_US_goadedes.misc.Ode8
-peMA.Ode8C21.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode8C21.ode = he.h.m4_en_US_goadedes.heHE.LyeiTaDesma.ode
+peMA.Ode8C21.mode = he.h.m4_en_US_goadedes.heHE.LyeiTaDesma.mode
 peMA.Ode8C21.greekmelody = he.h.m4_en_US_goadedes.heHE.LyeiTaDesma.greekname
 peMA.Ode8C21.melody = he.h.m4_en_US_goadedes.heHE.LyeiTaDesma.name
 peMA.Ode8C21.incipit = "God the Spirit…"
@@ -793,8 +793,8 @@ peMA.Ode8C215.text = "Estranged once, now reconciled, sings, “You are blessed.
 peMA.Ode8C215a.text = "E"
 peMA.Ode8C215b.text = "stranged once, now reconciled, sings, “You are blessed.”"
 
-peMA.Ode8C22.ode = miscellanea_en_US_goadedes.misc.Ode8
-peMA.Ode8C22.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode8C22.ode = he.h.m4_en_US_goadedes.heHE.LyeiTaDesma.ode
+peMA.Ode8C22.mode = he.h.m4_en_US_goadedes.heHE.LyeiTaDesma.mode
 peMA.Ode8C22.melody = he.h.m4_en_US_goadedes.heHE.LyeiTaDesma.name
 peMA.Ode8C22.incipit = "Another Advocate…"
 peMA.Ode8C22.text = "Another Advocate is the Father’s Spirit; * Divine Light and giver of light, He is Savior, * And He comes at His own will. O Christ, You sent Him * Now as holy wind on Your Apostles to fill them. * Distribute Him, who hears us, also on Your servants."
@@ -814,8 +814,8 @@ peMA.Ode8C225.text = "Distribute Him, who hears us, also on Your servants."
 peMA.Ode8C225a.text = "D"
 peMA.Ode8C225b.text = "istribute Him, who hears us, also on Your servants."
 
-peMA.Ode8C23.ode = miscellanea_en_US_goadedes.misc.Ode8
-peMA.Ode8C23.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode8C23.ode = he.h.m4_en_US_goadedes.heHE.LyeiTaDesma.ode
+peMA.Ode8C23.mode = he.h.m4_en_US_goadedes.heHE.LyeiTaDesma.mode
 peMA.Ode8C23.melody = he.h.m4_en_US_goadedes.heHE.LyeiTaDesma.name
 peMA.Ode8C23.incipit = "God-inspired mouths…"
 peMA.Ode8C23.text = "God-inspired mouths of the Prophets proclaimed You, * Ruler, as the One who would come to earth in body, * And the Spirit, who proceeds from the Father’s bosom, * Coequal, uncreated co-creator, whom You sent * Evincing the doctrine of Your Incarnation."
@@ -835,28 +835,28 @@ peMA.Ode8C235.text = "Evincing the doctrine of Your Incarnation."
 peMA.Ode8C235a.text = "E"
 peMA.Ode8C235b.text = "vincing the doctrine of Your Incarnation."
 
-peMA.Ode9C1H.ode = miscellanea_en_US_goadedes.misc.Ode9
-peMA.Ode9C1H.mode = miscellanea_en_US_goadedes.misc.Mode7
+peMA.Ode9C1H.ode = he.h.m7_en_US_goadedes.heHE.MiTisFthoras.ode
+peMA.Ode9C1H.mode = he.h.m7_en_US_goadedes.heHE.MiTisFthoras.mode
 peMA.Ode9C1H.greekmelody = he.h.m7_en_US_goadedes.heHE.MiTisFthoras.greekname
 peMA.Ode9C1H.melody = he.h.m7_en_US_goadedes.heHE.MiTisFthoras.melody
 peMA.Ode9C1H.incipit = he.h.m7_en_US_goadedes.heHE.MiTisFthoras.incipit
 peMA.Ode9C1H.text = he.h.m7_en_US_goadedes.heHE.MiTisFthoras.text
 
-peMA.Ode9C11.ode = miscellanea_en_US_goadedes.misc.Ode9
-peMA.Ode9C11.mode = miscellanea_en_US_goadedes.misc.Mode7
+peMA.Ode9C11.ode = he.h.m7_en_US_goadedes.heHE.MiTisFthoras.ode
+peMA.Ode9C11.mode = he.h.m7_en_US_goadedes.heHE.MiTisFthoras.mode
 peMA.Ode9C11.greekmelody = he.h.m7_en_US_goadedes.heHE.MiTisFthoras.greekname
 peMA.Ode9C11.melody = he.h.m7_en_US_goadedes.heHE.MiTisFthoras.name
 peMA.Ode9C11.incipit = "That fire breathing…"
 peMA.Ode9C11.text = "That fire breathing and zealot Elijah joyfully * boarded the blazing and fiery chariot of old, * prefiguring fiery tongues, the Spirit who from heaven * inspired the Apostles, who being thus illumined made the Trinity known to everyone."
 
-peMA.Ode9C12.ode = miscellanea_en_US_goadedes.misc.Ode9
-peMA.Ode9C12.mode = miscellanea_en_US_goadedes.misc.Mode7
+peMA.Ode9C12.ode = he.h.m7_en_US_goadedes.heHE.MiTisFthoras.ode
+peMA.Ode9C12.mode = he.h.m7_en_US_goadedes.heHE.MiTisFthoras.mode
 peMA.Ode9C12.melody = he.h.m7_en_US_goadedes.heHE.MiTisFthoras.name
 peMA.Ode9C12.incipit = "Something unnatural…"
 peMA.Ode9C12.text = "Something unnatural and uncommon was heard today. * For by the grace of the Spirit, the voice of each Disciple * spoke a variety of languages. And therefore * the peoples, tongues, and races heard the mighty works of God and learned about the Holy Trinity."
 
-peMA.Ode9C2H.ode = miscellanea_en_US_goadedes.misc.Ode9
-peMA.Ode9C2H.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode9C2H.ode = he.h.m4_en_US_goadedes.heHE.ChairoisAnassa.ode
+peMA.Ode9C2H.mode = he.h.m4_en_US_goadedes.heHE.ChairoisAnassa.mode
 peMA.Ode9C2H.greekmelody = he.h.m4_en_US_goadedes.heHE.ChairoisAnassa.greekname
 peMA.Ode9C2H.melody = he.h.m4_en_US_goadedes.heHE.ChairoisAnassa.melody
 peMA.Ode9C2H.incipit = he.h.m4_en_US_goadedes.heHE.ChairoisAnassa.incipit
@@ -877,8 +877,8 @@ peMA.Ode9C2H5.text = he.h.m4_en_US_goadedes.heHE.ChairoisAnassa5.text
 peMA.Ode9C2H5a.text = he.h.m4_en_US_goadedes.heHE.ChairoisAnassa5a.text
 peMA.Ode9C2H5b.text = he.h.m4_en_US_goadedes.heHE.ChairoisAnassa5b.text
 
-peMA.Ode9C21.ode = miscellanea_en_US_goadedes.misc.Ode9
-peMA.Ode9C21.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode9C21.ode = he.h.m4_en_US_goadedes.heHE.ChairoisAnassa.ode
+peMA.Ode9C21.mode = he.h.m4_en_US_goadedes.heHE.ChairoisAnassa.mode
 peMA.Ode9C21.greekmelody = he.h.m4_en_US_goadedes.heHE.ChairoisAnassa.greekname
 peMA.Ode9C21.melody = he.h.m4_en_US_goadedes.heHE.ChairoisAnassa.name
 peMA.Ode9C21.incipit = "To extol the Virgin…"
@@ -899,8 +899,8 @@ peMA.Ode9C215.text = "Seated, He has sent down the grace of the Spirit."
 peMA.Ode9C215a.text = "S"
 peMA.Ode9C215b.text = "eated, He has sent down the grace of the Spirit."
 
-peMA.Ode9C22.ode = miscellanea_en_US_goadedes.misc.Ode9
-peMA.Ode9C22.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode9C22.ode = he.h.m4_en_US_goadedes.heHE.ChairoisAnassa.ode
+peMA.Ode9C22.mode = he.h.m4_en_US_goadedes.heHE.ChairoisAnassa.mode
 peMA.Ode9C22.melody = he.h.m4_en_US_goadedes.heHE.ChairoisAnassa.name
 peMA.Ode9C22.incipit = "Let us glorify…"
 peMA.Ode9C22.text = "Let us glorify the tri-luminous Essence * As being wise, indivisible, equipotent, * The Godhead, from which we have received the divine breath * Of dazzling grace that flows therefrom and that has made us * Resplendent through a mystical transformation."
@@ -920,13 +920,13 @@ peMA.Ode9C225.text = "Resplendent through a mystical transformation."
 peMA.Ode9C225a.text = "R"
 peMA.Ode9C225b.text = "esplendent through a mystical transformation."
 
-peMA.Exaposteilarion1.mode = miscellanea_en_US_goadedes.misc.Mode3
+peMA.Exaposteilarion1.mode = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.mode
 peMA.Exaposteilarion1.greekmelody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.greekname
 peMA.Exaposteilarion1.melody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.name
 peMA.Exaposteilarion1.incipit = "…"
 peMA.Exaposteilarion1.text = ""
 
-peMA.Exaposteilarion2.mode = miscellanea_en_US_goadedes.misc.Mode3
+peMA.Exaposteilarion2.mode = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.mode
 peMA.Exaposteilarion2.greekmelody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.greekname
 peMA.Exaposteilarion2.melody = he.a.m3_en_US_goadedes.heAU.OOuranonToisAstrois.name
 peMA.Exaposteilarion2.incipit = "…"

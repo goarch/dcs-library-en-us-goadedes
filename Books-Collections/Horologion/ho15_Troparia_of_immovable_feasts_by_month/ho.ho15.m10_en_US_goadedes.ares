@@ -12,7 +12,7 @@ hoD11.GeneralApolytikion1.name = ""
 hoD11.GeneralApolytikion2.name = ""
 
 hoD12.Apolytikion1.title = ""
-hoD12.Apolytikion1.mode = miscellanea_en_US_goadedes.misc.Mode5
+hoD12.Apolytikion1.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 hoD12.Apolytikion1.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 hoD12.Apolytikion1.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 hoD12.Apolytikion1.incipit = oc.m5.d3_en_US_goadedes.ocMA.Kathisma32.incipit

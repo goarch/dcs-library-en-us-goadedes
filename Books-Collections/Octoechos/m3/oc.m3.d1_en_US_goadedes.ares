@@ -173,13 +173,13 @@ ocMO.Ode3T.melody = he.h.m3_en_US_goadedes.heHE.OEkMiOnton.notmetered
 ocMO.Ode3T.incipit = "Christ came down…"
 ocMO.Ode3T.text = "Christ came down from His exalted throne; and in His benevolence, He exalted humanity through you, O all-immaculate Virgin; and He shined the tri-solar light on all."
 
-ocMO.Kathisma11.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocMO.Kathisma11.mode = he.a.m3_en_US_goadedes.heAU.TinOraiotita.mode
 ocMO.Kathisma11.greekmelody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.greekname
 ocMO.Kathisma11.melody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.name
 ocMO.Kathisma11.incipit = "Superessential God, one Lord…"
 ocMO.Kathisma11.text = "Superessential God, one Lord in Trinity, * O Christ, the radiance of the beginningless * eternal Father, and divine * Spirit, have mercy on us, Your servants. * All of us have sinned and failed, but we have not rejected You. * Therefore we implore You now, Lord in triple hypostases, * Since You have the control over all things * save Your creature from all calamity."
 
-ocMO.Kathisma12.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocMO.Kathisma12.mode = he.a.m3_en_US_goadedes.heAU.TinOraiotita.mode
 ocMO.Kathisma12.melody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.name
 ocMO.Kathisma12.incipit = "Superessential God…"
 ocMO.Kathisma12.text = "Superessential God, in His benevolence, * as Lord of all, for us became incarnate of you, * and He assumed our very essence and remained what He was before. * Henceforth we all worship Him as both human as well as God, * O Virgin, and proclaim that you are the Mother of God indeed, * and glorify the greatest of all wonders, * namely your seedless childbirth."
@@ -241,13 +241,13 @@ ocMO.Ode6T.melody = he.h.m3_en_US_goadedes.heHE.AvyssosEschati.notmetered
 ocMO.Ode6T.incipit = "O immaculate Virgin…"
 ocMO.Ode6T.text = "O immaculate Virgin, open to me the gates to the Light who was born of your womb, that I may see the thrice radiant ray of the Godhead, and glorify you, our Lady of resplendent light."
 
-ocMO.Kathisma21.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocMO.Kathisma21.mode = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.mode
 ocMO.Kathisma21.greekmelody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.greekname
 ocMO.Kathisma21.melody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.name
 ocMO.Kathisma21.incipit = "We extol the tri-solar dominion…"
 ocMO.Kathisma21.text = "We extol the tri-solar dominion * of the consubstantial divine nature, * and we sing the thrice-holy hymn and say, * “Holy are You, O Father unoriginate! * Holy are You, O Son, likewise unoriginate! * Holy Spirit! Our one and inseparate * humane God, Creator of the universe!”"
 
-ocMO.Kathisma22.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocMO.Kathisma22.mode = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.mode
 ocMO.Kathisma22.melody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.name
 ocMO.Kathisma22.incipit = "Uncontainable is God…"
 ocMO.Kathisma22.text = "Uncontainable is God the Logos, * yet He fit into your womb, O Virgin. * He was incarnate of you and appeared as a man, * without sustaining confusion nor division * of the Godhead, divine and unalterable. * Greatest miracle! And therefore we ever faithfully * declare and glorify you as the Mother of God."
@@ -327,25 +327,25 @@ ocMA.Kathisma12.melody = ""
 ocMA.Kathisma12.incipit = "You tasted death…"
 ocMA.Kathisma12.text = "You tasted death in the flesh, O Lord. But by Your resurrection, You cut off its bitterness and strengthened humanity against it, by reversing the failure that resulted in the ancient curse. O Defender of our life, glory to You, O Lord!"
 
-ocMA.Kathisma13.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocMA.Kathisma13.mode = he.a.m3_en_US_goadedes.heAU.TinOraiotita.mode
 ocMA.Kathisma13.greekmelody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.greekname
 ocMA.Kathisma13.melody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.melody
 ocMA.Kathisma13.incipit = he.a.m3_en_US_goadedes.heAU.TinOraiotita.incipit
 ocMA.Kathisma13.text = he.a.m3_en_US_goadedes.heAU.TinOraiotita.text
 
-ocMA.Kathisma21.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocMA.Kathisma21.mode = he.a.m3_en_US_goadedes.heAU.TinOraiotita.mode
 ocMA.Kathisma21.greekmelody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.greekname
 ocMA.Kathisma21.melody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.name
 ocMA.Kathisma21.incipit = "You voluntarily endured…"
 ocMA.Kathisma21.text = "You voluntarily endured Your suffering, * and Your divinity remained unchanged, O Lord. * Hades was terrified by this; and lamenting, it said to itself, * “I fear Him whose physical constitution is not destroyed. * I see the invisible One mystically waging war on me. * Now those whom I am holding are crying out, * ‘Glory to Your resurrection, O Christ!’”"
 
-ocMA.Kathisma22.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocMA.Kathisma22.mode = he.a.m3_en_US_goadedes.heAU.TinOraiotita.mode
 ocMA.Kathisma22.greekmelody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.greekname
 ocMA.Kathisma22.melody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.name
 ocMA.Kathisma22.incipit = "We the believers…"
 ocMA.Kathisma22.text = "We the believers now theologize about * the inexplicable, incomprehensible, * and hidden mystery of Your crucifixion and resurrection. * For death and the netherworld have been stripped of their spoils today, * and our human nature has now put on the imperishable. * And therefore in thanksgiving we cry aloud: * Glory to Your resurrection, O Christ."
 
-ocMA.Kathisma23.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocMA.Kathisma23.mode = he.a.m3_en_US_goadedes.heAU.TinOraiotita.mode
 ocMA.Kathisma23.greekmelody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.greekname
 ocMA.Kathisma23.melody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.name
 ocMA.Kathisma23.incipit = "You carried mystically…"
@@ -675,7 +675,7 @@ ocMA.OdeS6C32.melody = he.h.m3_en_US_goadedes.heHE.SkinoseosIonas.name
 ocMA.OdeS6C32.incipit = "…"
 ocMA.OdeS6C32.text = ""
 
-ocMA.Kontakion.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocMA.Kontakion.mode = he.a.m3_en_US_goadedes.heAU.IParthenosSimeron.mode
 ocMA.Kontakion.melody = he.a.m3_en_US_goadedes.heAU.IParthenosSimeron.name
 ocMA.Kontakion.incipit = "From the tomb You rose…"
 ocMA.Kontakion.text = "From the tomb You rose today, O Lord of tender compassion, also from the gates of death You led us out, O our Savior. On this day Adam is dancing and Eve rejoices, and with them the holy Patriarchs and the Prophets are unceasingly extolling the divine power of Your authority."

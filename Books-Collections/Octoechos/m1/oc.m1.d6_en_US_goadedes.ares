@@ -2,39 +2,39 @@ A_Resource_Whose_Name = oc.m1.d6_en_US_goadedes
 
 ocBK.ModeNaked = miscellanea_en_US_goadedes.misc.Mode1.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_goadedes.misc.Mode1
+ocVE.Stichera1.mode = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.mode
 ocVE.Stichera1.greekmelody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.greekname
 ocVE.Stichera1.melody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.name
 ocVE.Stichera1.incipit = "…"
 ocVE.Stichera1.text = ""
 
-ocVE.Stichera2.mode = miscellanea_en_US_goadedes.misc.Mode1
+ocVE.Stichera2.mode = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.mode
 ocVE.Stichera2.melody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.name
 ocVE.Stichera2.incipit = "Alas! My heart has been hardened…"
 ocVE.Stichera2.text = "Alas! My heart has been hardened. Guilty am I and condemned, * because my thoughts are wicked. I am wholly dejected. * I cry to You, O Savior, the Logos of God, * and I pray You alleviate * the great commotion and turbulence of my thoughts * and my hidden sins, O merciful Lord."
 
-ocVE.Stichera3.mode = miscellanea_en_US_goadedes.misc.Mode1
+ocVE.Stichera3.mode = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.mode
 ocVE.Stichera3.melody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.name
 ocVE.Stichera3.incipit = "…"
 ocVE.Stichera3.text = ""
 
-ocVE.Stichera4.mode = miscellanea_en_US_goadedes.misc.Mode1
+ocVE.Stichera4.mode = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.mode
 ocVE.Stichera4.greekmelody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.greekname
 ocVE.Stichera4.melody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.name
 ocVE.Stichera4.incipit = "All-holy Virgin, my hope…"
 ocVE.Stichera4.text = "All-holy Virgin, my hope is that I be saved through you. * I always designate you as my certain salvation. * Keep me safe from harm, evil, passions, and all * unexpected calamity, * and most of all keep me free from a frame of mind * that is merciless and miserly."
 
-ocVE.Stichera5.mode = miscellanea_en_US_goadedes.misc.Mode1
+ocVE.Stichera5.mode = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.mode
 ocVE.Stichera5.melody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_goadedes.misc.Mode1
+ocVE.Stichera6.mode = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.mode
 ocVE.Stichera6.melody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.name
 ocVE.Stichera6.incipit = "…"
 ocVE.Stichera6.text = ""
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode1
+ocVE.SticTheotokion.mode = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.mode
 ocVE.SticTheotokion.greekmelody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.greekname
 ocVE.SticTheotokion.melody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.name
 ocVE.SticTheotokion.incipit = "…"
@@ -55,7 +55,7 @@ ocVE.Aposticha3.melody = ""
 ocVE.Aposticha3.incipit = oc.m1.d2_en_US_goadedes.ocVE.Aposticha3.incipit
 ocVE.Aposticha3.text = oc.m1.d2_en_US_goadedes.ocVE.Aposticha3.text
 
-ocVE.AposTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode1
+ocVE.AposTheotokion.mode = he.a.m1_en_US_goadedes.heAU.PaneffimoiMartyres.mode
 ocVE.AposTheotokion.greekmelody = he.a.m1_en_US_goadedes.heAU.PaneffimoiMartyres.greekname
 ocVE.AposTheotokion.melody = he.a.m1_en_US_goadedes.heAU.PaneffimoiMartyres.name
 ocVE.AposTheotokion.incipit = "…"
@@ -76,31 +76,31 @@ ocMA.Kathisma12.melody = ""
 ocMA.Kathisma12.incipit = oc.m1.d4_en_US_goadedes.ocMA.Kathisma12.incipit
 ocMA.Kathisma12.text = oc.m1.d4_en_US_goadedes.ocMA.Kathisma12.text
 
-ocMA.Kathisma13.mode = miscellanea_en_US_goadedes.misc.Mode1
+ocMA.Kathisma13.mode = he.a.m1_en_US_goadedes.heAU.TonTafonSouSotir.mode
 ocMA.Kathisma13.greekmelody = he.a.m1_en_US_goadedes.heAU.TonTafonSouSotir.greekname
 ocMA.Kathisma13.melody = he.a.m1_en_US_goadedes.heAU.TonTafonSouSotir.name
 ocMA.Kathisma13.incipit = "You put to flight the foes…"
 ocMA.Kathisma13.text = "You put the foes to flight, by Your Cross, Christ our Savior. * Now crumble into dust their heretical teachings, * exalting the horn of strength of Your one holy catholic Church. * Master, put a stop to their disturbance against us. * Rectify the schisms of the Orthodox peoples, * at Your Mother’s persistent prayers."
 
-ocMA.Kathisma21.mode = miscellanea_en_US_goadedes.misc.Mode1
+ocMA.Kathisma21.mode = he.a.m1_en_US_goadedes.heAU.TouLithouSfragisthentos.mode
 ocMA.Kathisma21.greekmelody = he.a.m1_en_US_goadedes.heAU.TouLithouSfragisthentos.greekname
 ocMA.Kathisma21.melody = he.a.m1_en_US_goadedes.heAU.TouLithouSfragisthentos.name
 ocMA.Kathisma21.incipit = oc.m1.d4_en_US_goadedes.ocMA.Kathisma21.incipit
 ocMA.Kathisma21.text = oc.m1.d4_en_US_goadedes.ocMA.Kathisma21.text
 
-ocMA.Kathisma22.mode = miscellanea_en_US_goadedes.misc.Mode1
+ocMA.Kathisma22.mode = he.a.m1_en_US_goadedes.heAU.TonTafonSouSotir.mode
 ocMA.Kathisma22.greekmelody = he.a.m1_en_US_goadedes.heAU.TonTafonSouSotir.greekname
 ocMA.Kathisma22.melody = he.a.m1_en_US_goadedes.heAU.TonTafonSouSotir.name
 ocMA.Kathisma22.incipit = oc.m1.d4_en_US_goadedes.ocMA.Kathisma22.incipit
 ocMA.Kathisma22.text = oc.m1.d4_en_US_goadedes.ocMA.Kathisma22.text
 
-ocMA.Kathisma23.mode = miscellanea_en_US_goadedes.misc.Mode1
+ocMA.Kathisma23.mode = he.a.m1_en_US_goadedes.heAU.TonTafonSouSotir.mode
 ocMA.Kathisma23.greekmelody = he.a.m1_en_US_goadedes.heAU.TonTafonSouSotir.greekname
 ocMA.Kathisma23.melody = he.a.m1_en_US_goadedes.heAU.TonTafonSouSotir.name
 ocMA.Kathisma23.incipit = "I see You on the Cross…"
 ocMA.Kathisma23.text = "“I see You on the Cross, dead and naked, O Jesus. * My soul is truly pierced, and my heart is in anguish, * my Son most benevolent, and omnipotent God of all.” * So the blameless one cried out with sighs and lamented. * We extol her as the Lord’s immaculate Mother * and glorify her faithfully."
 
-ocMA.Kathisma31.mode = miscellanea_en_US_goadedes.misc.Mode1
+ocMA.Kathisma31.mode = he.a.m1_en_US_goadedes.heAU.TonTafonSouSotir.mode
 ocMA.Kathisma31.greekmelody = he.a.m1_en_US_goadedes.heAU.TonTafonSouSotir.greekname
 ocMA.Kathisma31.melody = he.a.m1_en_US_goadedes.heAU.TonTafonSouSotir.name
 ocMA.Kathisma31.incipit = "By being crucified…"
@@ -111,7 +111,7 @@ ocMA.Kathisma32.melody = ""
 ocMA.Kathisma32.incipit = oc.m1.d2_en_US_goadedes.ocMA.Kathisma32.incipit
 ocMA.Kathisma32.text = oc.m1.d2_en_US_goadedes.ocMA.Kathisma32.text
 
-ocMA.Kathisma33.mode = miscellanea_en_US_goadedes.misc.Mode1
+ocMA.Kathisma33.mode = he.a.m1_en_US_goadedes.heAU.TonTafonSouSotir.mode
 ocMA.Kathisma33.greekmelody = he.a.m1_en_US_goadedes.heAU.TonTafonSouSotir.greekname
 ocMA.Kathisma33.melody = he.a.m1_en_US_goadedes.heAU.TonTafonSouSotir.name
 ocMA.Kathisma33.incipit = oc.m1.d4_en_US_goadedes.ocMA.Kathisma33.incipit
@@ -637,7 +637,7 @@ ocMA.Aposticha3.melody = ""
 ocMA.Aposticha3.incipit = oc.m1.d2_en_US_goadedes.ocMA.Aposticha3.incipit
 ocMA.Aposticha3.text = oc.m1.d2_en_US_goadedes.ocMA.Aposticha3.text
 
-ocMA.AposTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode1
+ocMA.AposTheotokion.mode = he.a.m1_en_US_goadedes.heAU.PaneffimoiMartyres.mode
 ocMA.AposTheotokion.greekmelody = he.a.m1_en_US_goadedes.heAU.PaneffimoiMartyres.greekname
 ocMA.AposTheotokion.melody = he.a.m1_en_US_goadedes.heAU.PaneffimoiMartyres.name
 ocMA.AposTheotokion.incipit = "…"
@@ -648,32 +648,32 @@ ocMA.ApolTheotokion.melody = ""
 ocMA.ApolTheotokion.incipit = oc.m1.d2_en_US_goadedes.ocMA.Kathisma13.incipit
 ocMA.ApolTheotokion.text = oc.m1.d2_en_US_goadedes.ocMA.Kathisma13.text
 
-ocLI.Beatitudes1.mode = miscellanea_en_US_goadedes.misc.Mode1
+ocLI.Beatitudes1.mode = he.h.m1_en_US_goadedes.heHE.StereothitoIKardiaMou.mode
 ocLI.Beatitudes1.melody = he.h.m1_en_US_goadedes.heHE.StereothitoIKardiaMou.name
 ocLI.Beatitudes1.incipit = oc.m1.d1_en_US_goadedes.ocLI.Beatitudes1.incipit
 ocLI.Beatitudes1.text = oc.m1.d1_en_US_goadedes.ocLI.Beatitudes1.text
 
-ocLI.Beatitudes2.mode = miscellanea_en_US_goadedes.misc.Mode1
+ocLI.Beatitudes2.mode = he.h.m1_en_US_goadedes.heHE.StereothitoIKardiaMou.mode
 ocLI.Beatitudes2.melody = he.h.m1_en_US_goadedes.heHE.StereothitoIKardiaMou.name
 ocLI.Beatitudes2.incipit = "…"
 ocLI.Beatitudes2.text = ""
 
-ocLI.Beatitudes3.mode = miscellanea_en_US_goadedes.misc.Mode1
+ocLI.Beatitudes3.mode = he.h.m1_en_US_goadedes.heHE.StereothitoIKardiaMou.mode
 ocLI.Beatitudes3.melody = he.h.m1_en_US_goadedes.heHE.StereothitoIKardiaMou.name
 ocLI.Beatitudes3.incipit = "…"
 ocLI.Beatitudes3.text = ""
 
-ocLI.Beatitudes4.mode = miscellanea_en_US_goadedes.misc.Mode1
+ocLI.Beatitudes4.mode = he.h.m1_en_US_goadedes.heHE.StereothitoIKardiaMou.mode
 ocLI.Beatitudes4.melody = he.h.m1_en_US_goadedes.heHE.StereothitoIKardiaMou.name
 ocLI.Beatitudes4.incipit = "…"
 ocLI.Beatitudes4.text = ""
 
-ocLI.BeatitudesTr.mode = miscellanea_en_US_goadedes.misc.Mode1
+ocLI.BeatitudesTr.mode = he.h.m1_en_US_goadedes.heHE.StereothitoIKardiaMou.mode
 ocLI.BeatitudesTr.melody = he.h.m1_en_US_goadedes.heHE.StereothitoIKardiaMou.name
 ocLI.BeatitudesTr.incipit = "…"
 ocLI.BeatitudesTr.text = ""
 
-ocLI.BeatitudesT.mode = miscellanea_en_US_goadedes.misc.Mode1
+ocLI.BeatitudesT.mode = he.h.m1_en_US_goadedes.heHE.StereothitoIKardiaMou.mode
 ocLI.BeatitudesT.melody = he.h.m1_en_US_goadedes.heHE.StereothitoIKardiaMou.name
 ocLI.BeatitudesT.incipit = "…"
 ocLI.BeatitudesT.text = ""
@@ -699,7 +699,7 @@ octrMA.Kathisma11.melody = ""
 octrMA.Kathisma11.incipit = oc.m1.d4_en_US_goadedes.ocMA.Kathisma12.incipit
 octrMA.Kathisma11.text = oc.m1.d4_en_US_goadedes.ocMA.Kathisma12.text
 
-octrMA.Kathisma12.mode = miscellanea_en_US_goadedes.misc.Mode1
+octrMA.Kathisma12.mode = he.a.m1_en_US_goadedes.heAU.TonTafonSouSotir.mode
 octrMA.Kathisma12.greekmelody = he.a.m1_en_US_goadedes.heAU.TonTafonSouSotir.greekname
 octrMA.Kathisma12.melody = he.a.m1_en_US_goadedes.heAU.TonTafonSouSotir.name
 octrMA.Kathisma12.incipit = oc.m1.d4_en_US_goadedes.ocMA.Kathisma22.incipit

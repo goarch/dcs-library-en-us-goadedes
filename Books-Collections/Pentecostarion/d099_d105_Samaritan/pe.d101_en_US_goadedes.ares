@@ -101,18 +101,18 @@ peMA.LaudsGlory.melody = pe.d098_en_US_goadedes.peMA.AposGlory.melody
 peMA.LaudsGlory.incipit = pe.d098_en_US_goadedes.peMA.AposGlory.incipit
 peMA.LaudsGlory.text = pe.d098_en_US_goadedes.peMA.AposGlory.text
 
-peMA.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode2
+peMA.Aposticha1.mode = he.a.m2_en_US_goadedes.heAU.OikosTouEfratha.mode
 peMA.Aposticha1.greekmelody = he.a.m2_en_US_goadedes.heAU.OikosTouEfratha.greekname
 peMA.Aposticha1.melody = he.a.m2_en_US_goadedes.heAU.OikosTouEfratha.name
 peMA.Aposticha1.incipit = "…"
 peMA.Aposticha1.text = ""
 
-peMA.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode2
+peMA.Aposticha2.mode = he.a.m2_en_US_goadedes.heAU.OikosTouEfratha.mode
 peMA.Aposticha2.melody = he.a.m2_en_US_goadedes.heAU.OikosTouEfratha.name
 peMA.Aposticha2.incipit = "…"
 peMA.Aposticha2.text = ""
 
-peMA.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode2
+peMA.Aposticha3.mode = he.a.m2_en_US_goadedes.heAU.OikosTouEfratha.mode
 peMA.Aposticha3.melody = he.a.m2_en_US_goadedes.heAU.OikosTouEfratha.name
 peMA.Aposticha3.incipit = "…"
 peMA.Aposticha3.text = ""

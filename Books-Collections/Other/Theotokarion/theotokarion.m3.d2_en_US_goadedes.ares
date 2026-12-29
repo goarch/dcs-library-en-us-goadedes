@@ -9,175 +9,175 @@ thCA.media.text = properties_en_US_goadedes.media.key
 
 thCA.verse = prayers_en_US_goadedes.pr.verse_Theotokos.text
 
-thCA.Ode11.ode = miscellanea_en_US_goadedes.misc.Ode1
-thCA.Ode11.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode11.ode = he.h.m3_en_US_goadedes.heHE.ChersonAvyssotokon.ode
+thCA.Ode11.mode = he.h.m3_en_US_goadedes.heHE.ChersonAvyssotokon.mode
 thCA.Ode11.melody = he.h.m3_en_US_goadedes.heHE.ChersonAvyssotokon.name
 thCA.Ode11.incipit = "…"
 thCA.Ode11.text = "Grappling with woes and troubles in the present life * is beneficial to one’s soul. * And when we encounter troubles, * we always call upon you * for help, most holy Theotokos, * and pray to you unceasingly. * Lady, we are your servants. * Do not ignore our cry for help."
 
-thCA.Ode12.ode = miscellanea_en_US_goadedes.misc.Ode1
-thCA.Ode12.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode12.ode = he.h.m3_en_US_goadedes.heHE.ChersonAvyssotokon.ode
+thCA.Ode12.mode = he.h.m3_en_US_goadedes.heHE.ChersonAvyssotokon.mode
 thCA.Ode12.melody = he.h.m3_en_US_goadedes.heHE.ChersonAvyssotokon.name
 thCA.Ode12.incipit = "…"
 thCA.Ode12.text = "Paul taught the root of every evil in this life * is desiring to be rich. * An example of its profit * is the noose Judas purchased. * Let us who count ourselves as Christians * and truly wish to serve the Lord * pray to the Theotokos, * to help us to reject this vice."
 
-thCA.Ode13.ode = miscellanea_en_US_goadedes.misc.Ode1
-thCA.Ode13.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode13.ode = he.h.m3_en_US_goadedes.heHE.ChersonAvyssotokon.ode
+thCA.Ode13.mode = he.h.m3_en_US_goadedes.heHE.ChersonAvyssotokon.mode
 thCA.Ode13.melody = he.h.m3_en_US_goadedes.heHE.ChersonAvyssotokon.name
 thCA.Ode13.incipit = "…"
 thCA.Ode13.text = "Life free of all possessions is the centerpiece * of the virtues, gracing them, * as the sun adorns the planets * of our own solar system. * So let us who have been impeded * by darkness of the passions now * run to the holy Virgin, * illumined by this virtue’s light."
 
-thCA.Ode14.ode = miscellanea_en_US_goadedes.misc.Ode1
-thCA.Ode14.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode14.ode = he.h.m3_en_US_goadedes.heHE.ChersonAvyssotokon.ode
+thCA.Ode14.mode = he.h.m3_en_US_goadedes.heHE.ChersonAvyssotokon.mode
 thCA.Ode14.melody = he.h.m3_en_US_goadedes.heHE.ChersonAvyssotokon.name
 thCA.Ode14.incipit = "…"
 thCA.Ode14.text = "Many intrusive, sinful, and corruptive thoughts * rage inside me like a storm, * that is threatening to sink me * in the pit of destruction. * I pray you, O all-holy Virgin, * to be my pilot, steering me * safely to the divine port * of honorable blessedness."
 
-thCA.Ode31.ode = miscellanea_en_US_goadedes.misc.Ode3
-thCA.Ode31.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode31.ode = he.h.m3_en_US_goadedes.heHE.ToStereoma.ode
+thCA.Ode31.mode = he.h.m3_en_US_goadedes.heHE.ToStereoma.mode
 thCA.Ode31.melody = he.h.m3_en_US_goadedes.heHE.ToStereoma.name
 thCA.Ode31.incipit = "…"
 thCA.Ode31.text = "O all-lauded one, * we who grew fat with the pleasures * of life, and obese and thick with sinful passions, * have forsaken * the commandments of Christ our God."
 
-thCA.Ode32.ode = miscellanea_en_US_goadedes.misc.Ode3
-thCA.Ode32.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode32.ode = he.h.m3_en_US_goadedes.heHE.ToStereoma.ode
+thCA.Ode32.mode = he.h.m3_en_US_goadedes.heHE.ToStereoma.mode
 thCA.Ode32.melody = he.h.m3_en_US_goadedes.heHE.ToStereoma.name
 thCA.Ode32.incipit = "…"
 thCA.Ode32.text = "Very powerful * among the passions is envy. * It touches the best of us. So I implore you, * most pure Virgin, * by your intercessions, rid me of it."
 
-thCA.Ode33.ode = miscellanea_en_US_goadedes.misc.Ode3
-thCA.Ode33.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode33.ode = he.h.m3_en_US_goadedes.heHE.ToStereoma.ode
+thCA.Ode33.mode = he.h.m3_en_US_goadedes.heHE.ToStereoma.mode
 thCA.Ode33.melody = he.h.m3_en_US_goadedes.heHE.ToStereoma.name
 thCA.Ode33.incipit = "…"
 thCA.Ode33.text = "Immature are they * who to attract human glory * perform their ascetic feats, O all-pure Virgin. * By your guidance, * may we never succumb to that."
 
-thCA.Ode34.ode = miscellanea_en_US_goadedes.misc.Ode3
-thCA.Ode34.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode34.ode = he.h.m3_en_US_goadedes.heHE.ToStereoma.ode
+thCA.Ode34.mode = he.h.m3_en_US_goadedes.heHE.ToStereoma.mode
 thCA.Ode34.melody = he.h.m3_en_US_goadedes.heHE.ToStereoma.name
 thCA.Ode34.incipit = "…"
 thCA.Ode34.text = "I your servant pray * to you with hope, holy Virgin. * With faith I rely on you not to ignore me, * but to save me, * O immaculate Bride of God."
 
-thCA.Ode41.ode = miscellanea_en_US_goadedes.misc.Ode4
-thCA.Ode41.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode41.ode = he.h.m3_en_US_goadedes.heHE.EkalypsenOuranous.ode
+thCA.Ode41.mode = he.h.m3_en_US_goadedes.heHE.EkalypsenOuranous.mode
 thCA.Ode41.melody = he.h.m3_en_US_goadedes.heHE.EkalypsenOuranous.name
 thCA.Ode41.incipit = "…"
 thCA.Ode41.text = "In Paradise long ago, the adversary employed * the sense of vision to beguile * and capture our ancestors. * O immaculate Virgin Theotokos, and likewise now, * with the sense of vision, * he attempts to take from me * the divine garment of chastity and to clothe me in sin."
 
-thCA.Ode42.ode = miscellanea_en_US_goadedes.misc.Ode4
-thCA.Ode42.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode42.ode = he.h.m3_en_US_goadedes.heHE.EkalypsenOuranous.ode
+thCA.Ode42.mode = he.h.m3_en_US_goadedes.heHE.EkalypsenOuranous.mode
 thCA.Ode42.melody = he.h.m3_en_US_goadedes.heHE.EkalypsenOuranous.name
 thCA.Ode42.incipit = "…"
 thCA.Ode42.text = "O Virgin Mother of God, the adversary deceives * my sense perception by the charms * he embedded within me, * and by which he is pulling me down into the pit of death. * I pray you save me * from his convoluted nets, * for you gave birth to the Word who subdued that great whale of hell."
 
-thCA.Ode43.ode = miscellanea_en_US_goadedes.misc.Ode4
-thCA.Ode43.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode43.ode = he.h.m3_en_US_goadedes.heHE.EkalypsenOuranous.ode
+thCA.Ode43.mode = he.h.m3_en_US_goadedes.heHE.EkalypsenOuranous.mode
 thCA.Ode43.melody = he.h.m3_en_US_goadedes.heHE.EkalypsenOuranous.name
 thCA.Ode43.incipit = "…"
 thCA.Ode43.text = "The devious enemy is like venomous snake, * lurking in wait along the road, * that is the carnal movements; * and my mind is a traveler, whom he unexpectedly * attacks and poisons * with the passions, leading me * to spiritual death. O Virgin, I pray you rescue me."
 
-thCA.Ode44.ode = miscellanea_en_US_goadedes.misc.Ode4
-thCA.Ode44.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode44.ode = he.h.m3_en_US_goadedes.heHE.EkalypsenOuranous.ode
+thCA.Ode44.mode = he.h.m3_en_US_goadedes.heHE.EkalypsenOuranous.mode
 thCA.Ode44.melody = he.h.m3_en_US_goadedes.heHE.EkalypsenOuranous.name
 thCA.Ode44.incipit = "…"
 thCA.Ode44.text = "The foes in their envy seek to cut me down with their swords, * which are the pleasures of the flesh. * They stretched the soul-destroying bows * against me, and they readied their instruments of death. * Therefore I pray you, * O my Lady, strike them down; * like a potter’s vessels shatter them with your iron staff."
 
-thCA.Ode51.ode = miscellanea_en_US_goadedes.misc.Ode5
-thCA.Ode51.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode51.ode = he.h.m3_en_US_goadedes.heHE.OsEidenIsaias.ode
+thCA.Ode51.mode = he.h.m3_en_US_goadedes.heHE.OsEidenIsaias.mode
 thCA.Ode51.melody = he.h.m3_en_US_goadedes.heHE.OsEidenIsaias.name
 thCA.Ode51.incipit = "…"
 thCA.Ode51.text = "The devious one hooked me using the lure * of carnal pleasure deviously, * and he pulled me in like a fish unable to speak. * O Virgin, the guard of my life, * I your servant pray and earnestly implore: * Deliver me swiftly from his nets and his hooks in me."
 
-thCA.Ode52.ode = miscellanea_en_US_goadedes.misc.Ode5
-thCA.Ode52.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode52.ode = he.h.m3_en_US_goadedes.heHE.OsEidenIsaias.ode
+thCA.Ode52.mode = he.h.m3_en_US_goadedes.heHE.OsEidenIsaias.mode
 thCA.Ode52.melody = he.h.m3_en_US_goadedes.heHE.OsEidenIsaias.name
 thCA.Ode52.incipit = "…"
 thCA.Ode52.text = "Our God, who is magnificent in His might * and rich in tender mercy, for love * of mankind, O Virgin, assumed our flesh from you. * He came to us, saying, “Repent! * And I promise you eternal life on high.” * Instead I disfigure myself with the pleasures of life."
 
-thCA.Ode53.ode = miscellanea_en_US_goadedes.misc.Ode5
-thCA.Ode53.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode53.ode = he.h.m3_en_US_goadedes.heHE.OsEidenIsaias.ode
+thCA.Ode53.mode = he.h.m3_en_US_goadedes.heHE.OsEidenIsaias.mode
 thCA.Ode53.melody = he.h.m3_en_US_goadedes.heHE.OsEidenIsaias.name
 thCA.Ode53.incipit = "…"
 thCA.Ode53.text = "Because of you, O Virgin, the human race * has joined the hosts of Angels on high. * And now there are people who aspire to live * and emulate angelic life, * in virginity and chastity on earth. * O good Lady, grant me, I pray you, to be one of them."
 
-thCA.Ode54.ode = miscellanea_en_US_goadedes.misc.Ode5
-thCA.Ode54.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode54.ode = he.h.m3_en_US_goadedes.heHE.OsEidenIsaias.ode
+thCA.Ode54.mode = he.h.m3_en_US_goadedes.heHE.OsEidenIsaias.mode
 thCA.Ode54.melody = he.h.m3_en_US_goadedes.heHE.OsEidenIsaias.name
 thCA.Ode54.incipit = "…"
 thCA.Ode54.text = "You see that I am physically out of shape, * and you know the distress of my soul * and the flaws and restlessness of my intellect. * O Virgin, have mercy on me. * I entreat you, count me worthy of your grace, * and save me, that I may glorify you who shelter me."
 
-thCA.Ode61.ode = miscellanea_en_US_goadedes.misc.Ode6
-thCA.Ode61.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode61.ode = he.h.m3_en_US_goadedes.heHE.EvoiseSoi.ode
+thCA.Ode61.mode = he.h.m3_en_US_goadedes.heHE.EvoiseSoi.mode
 thCA.Ode61.melody = he.h.m3_en_US_goadedes.heHE.EvoiseSoi.name
 thCA.Ode61.incipit = "…"
 thCA.Ode61.text = "When I partake of Holy Communion, * I neither shudder nor tremble in awe. * I continue sinning. * I am therefore infirm, O Virgin."
 
-thCA.Ode62.ode = miscellanea_en_US_goadedes.misc.Ode6
-thCA.Ode62.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode62.ode = he.h.m3_en_US_goadedes.heHE.EvoiseSoi.ode
+thCA.Ode62.mode = he.h.m3_en_US_goadedes.heHE.EvoiseSoi.mode
 thCA.Ode62.melody = he.h.m3_en_US_goadedes.heHE.EvoiseSoi.name
 thCA.Ode62.incipit = "…"
 thCA.Ode62.text = "I live in languor. My ways are worldly. * Therefore a stranger am I to Christ’s * gifts of grace, O Virgin * and immaculate Theotokos."
 
-thCA.Ode63.ode = miscellanea_en_US_goadedes.misc.Ode6
-thCA.Ode63.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode63.ode = he.h.m3_en_US_goadedes.heHE.EvoiseSoi.ode
+thCA.Ode63.mode = he.h.m3_en_US_goadedes.heHE.EvoiseSoi.mode
 thCA.Ode63.melody = he.h.m3_en_US_goadedes.heHE.EvoiseSoi.name
 thCA.Ode63.incipit = "…"
 thCA.Ode63.text = "Since I do not wish to live by narrow * monastic rules, I am headed down * the easy and wide path * that leads to destruction, O Lady."
 
-thCA.Ode64.ode = miscellanea_en_US_goadedes.misc.Ode6
-thCA.Ode64.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode64.ode = he.h.m3_en_US_goadedes.heHE.EvoiseSoi.ode
+thCA.Ode64.mode = he.h.m3_en_US_goadedes.heHE.EvoiseSoi.mode
 thCA.Ode64.melody = he.h.m3_en_US_goadedes.heHE.EvoiseSoi.name
 thCA.Ode64.incipit = "…"
 thCA.Ode64.text = "My consolation are you, O Virgin. * You are my hope, you are all my strength, * light, and life, O Lady. * Therefore I flee to you for refuge."
 
-thCA.Kathisma11.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Kathisma11.mode = he.a.m3_en_US_goadedes.heAU.IParthenosSimeron.mode
 thCA.Kathisma11.melody = he.a.m3_en_US_goadedes.heAU.IParthenosSimeron.name
 thCA.Kathisma11.incipit = "…"
 thCA.Kathisma11.text = "With my heart defiled I pray, * opening lips that are unworthy, * and with ardent faith I say * to you, O Lady Theotokos: * Rescue me, for I am sinking in my transgressions. * Pity me, for I am dying in desperation. * Being saved, I will salute you: * Rejoice, O Virgin, the boast of Christians all!"
 
-thCA.Ode71.ode = miscellanea_en_US_goadedes.misc.Ode7
-thCA.Ode71.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode71.ode = he.h.m3_en_US_goadedes.heHE.SeTonEnPyri.ode
+thCA.Ode71.mode = he.h.m3_en_US_goadedes.heHE.SeTonEnPyri.mode
 thCA.Ode71.melody = he.h.m3_en_US_goadedes.heHE.SeTonEnPyri.name
 thCA.Ode71.incipit = "…"
 thCA.Ode71.text = "When I meditate on Judgment Day * and being judged impartially, * and I take account of all the sins that I have done, * I lose hope of salvation. * I implore you, O Virgin, * to drive away far from me the gloomy clouds of despair."
 
-thCA.Ode72.ode = miscellanea_en_US_goadedes.misc.Ode7
-thCA.Ode72.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode72.ode = he.h.m3_en_US_goadedes.heHE.SeTonEnPyri.ode
+thCA.Ode72.mode = he.h.m3_en_US_goadedes.heHE.SeTonEnPyri.mode
 thCA.Ode72.melody = he.h.m3_en_US_goadedes.heHE.SeTonEnPyri.name
 thCA.Ode72.incipit = "…"
 thCA.Ode72.text = "I implore you, all-immaculate * Virgin, to make me shine again * with the light of self-reproach and with the vigilance * of soul, for I am sleepy. * Overeating has made me * lazy and careless and lax. Lady, correct me, I pray."
 
-thCA.Ode73.ode = miscellanea_en_US_goadedes.misc.Ode7
-thCA.Ode73.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode73.ode = he.h.m3_en_US_goadedes.heHE.SeTonEnPyri.ode
+thCA.Ode73.mode = he.h.m3_en_US_goadedes.heHE.SeTonEnPyri.mode
 thCA.Ode73.melody = he.h.m3_en_US_goadedes.heHE.SeTonEnPyri.name
 thCA.Ode73.incipit = "…"
 thCA.Ode73.text = "Seeing how temptations come at me, * flaring up like a furnace fire, * I the wretched one am frightened. I lament and weep * and implore you, O Virgin, * as the spring of compassion, * that you extinguish it with mercy like a whistling wind."
 
-thCA.Ode74.ode = miscellanea_en_US_goadedes.misc.Ode7
-thCA.Ode74.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode74.ode = he.h.m3_en_US_goadedes.heHE.SeTonEnPyri.ode
+thCA.Ode74.mode = he.h.m3_en_US_goadedes.heHE.SeTonEnPyri.mode
 thCA.Ode74.melody = he.h.m3_en_US_goadedes.heHE.SeTonEnPyri.name
 thCA.Ode74.incipit = "…"
 thCA.Ode74.text = "Massive is the storm of trespasses * that assails me the wretched one. * And the turbulence is driving me to crash and burn. * O Virgin Theotokos, * who gave birth to the Pilot, * I pray you guide me to the port of dispassion and peace."
 
-thCA.Ode81.ode = miscellanea_en_US_goadedes.misc.Ode8
-thCA.Ode81.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode81.ode = he.h.m3_en_US_goadedes.heHE.AstektoPyri.ode
+thCA.Ode81.mode = he.h.m3_en_US_goadedes.heHE.AstektoPyri.mode
 thCA.Ode81.melody = he.h.m3_en_US_goadedes.heHE.AstektoPyri.name
 thCA.Ode81.incipit = "…"
 thCA.Ode81.text = "O Mother of God, when King David * committed adultery and murder, he lamented, * and he sang, “Have mercy on me, O God.” * But my sins are numberless. * How will I obtain absolution from Christ your Son, * if not by your entreaties to Him to forgive me."
 
-thCA.Ode82.ode = miscellanea_en_US_goadedes.misc.Ode8
-thCA.Ode82.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode82.ode = he.h.m3_en_US_goadedes.heHE.AstektoPyri.ode
+thCA.Ode82.mode = he.h.m3_en_US_goadedes.heHE.AstektoPyri.mode
 thCA.Ode82.melody = he.h.m3_en_US_goadedes.heHE.AstektoPyri.name
 thCA.Ode82.incipit = "…"
 thCA.Ode82.text = "O Mother of God, it is useless. * Day by day I entertain my futile hopes, O Lady. * For I make attempts at repentance, * then again my habits prevail, * and I scurry back to the stench and impurity * of the sinful passions, like a dog to its vomit."
 
-thCA.Ode83.ode = miscellanea_en_US_goadedes.misc.Ode8
-thCA.Ode83.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode83.ode = he.h.m3_en_US_goadedes.heHE.AstektoPyri.ode
+thCA.Ode83.mode = he.h.m3_en_US_goadedes.heHE.AstektoPyri.mode
 thCA.Ode83.melody = he.h.m3_en_US_goadedes.heHE.AstektoPyri.name
 thCA.Ode83.incipit = "…"
 thCA.Ode83.text = "Repentance: it raises the fallen. * Sinners sign a contract for a second chance at living * in the Lord, your Son, holy Virgin. * Grief and weeping purify * and present them radiant to Him who fashioned them. * Theotokos, may I your servant be among them."
 
-thCA.Ode84.ode = miscellanea_en_US_goadedes.misc.Ode8
-thCA.Ode84.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode84.ode = he.h.m3_en_US_goadedes.heHE.AstektoPyri.ode
+thCA.Ode84.mode = he.h.m3_en_US_goadedes.heHE.AstektoPyri.mode
 thCA.Ode84.melody = he.h.m3_en_US_goadedes.heHE.AstektoPyri.name
 thCA.Ode84.incipit = "…"
 thCA.Ode84.text = "O Lady, my soul is filled with sorrows; * and my life draws near to Hades; I have been counted * like a person slain and alone * and helpless by my enemies. * Holy Virgin, show them that you are the mighty aid * of the world, and also the helper of the helpless."
@@ -188,46 +188,46 @@ thCA.Ode8H.melody = he.h.m3_en_US_goadedes.heHE.AstektoPyri.melody
 thCA.Ode8H.incipit = he.h.m3_en_US_goadedes.heHE.AstektoPyri.incipit
 thCA.Ode8H.text = he.h.m3_en_US_goadedes.heHE.AstektoPyri.text
 
-thCA.Ode91.ode = miscellanea_en_US_goadedes.misc.Ode9
-thCA.Ode91.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode91.ode = he.h.m3_en_US_goadedes.heHE.EnNomoSkia.ode
+thCA.Ode91.mode = he.h.m3_en_US_goadedes.heHE.EnNomoSkia.mode
 thCA.Ode91.melody = he.h.m3_en_US_goadedes.heHE.EnNomoSkia.name
 thCA.Ode91.incipit = "…"
 thCA.Ode91.text = "I pray, Virgin Mother, grant to me, * sinful and passionate that I am, * to pour out many tears of heartfelt sorrow, * soulful sighs of grief, * that I might mourn, like those sisters, * the grievous death of my mind; * so that Your Son will pity me * and resurrect it like Lazarus."
 
-thCA.Ode92.ode = miscellanea_en_US_goadedes.misc.Ode9
-thCA.Ode92.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode92.ode = he.h.m3_en_US_goadedes.heHE.EnNomoSkia.ode
+thCA.Ode92.mode = he.h.m3_en_US_goadedes.heHE.EnNomoSkia.mode
 thCA.Ode92.melody = he.h.m3_en_US_goadedes.heHE.EnNomoSkia.name
 thCA.Ode92.incipit = "…"
 thCA.Ode92.text = "All-holy and all-immaculate * Lady, you physically mothered Christ, * a person of the Trinity. As I am * destitute of all * the virtues, please now endow me * with that divine trinity * of virtues, fear of God, compunction, * and humility guarding me."
 
-thCA.Ode93.ode = miscellanea_en_US_goadedes.misc.Ode9
-thCA.Ode93.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode93.ode = he.h.m3_en_US_goadedes.heHE.EnNomoSkia.ode
+thCA.Ode93.mode = he.h.m3_en_US_goadedes.heHE.EnNomoSkia.mode
 thCA.Ode93.melody = he.h.m3_en_US_goadedes.heHE.EnNomoSkia.name
 thCA.Ode93.incipit = "…"
 thCA.Ode93.text = "Inspired writings all recommend * putting to death the mind set on flesh; * for thus the soul’s revival is effected, * and it runs to God, * and it advances towards heaven * and to the mansions on high. * Implore your Son, O Bride of God, * to allow me to attain this bliss."
 
-thCA.Ode94.ode = miscellanea_en_US_goadedes.misc.Ode9
-thCA.Ode94.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Ode94.ode = he.h.m3_en_US_goadedes.heHE.EnNomoSkia.ode
+thCA.Ode94.mode = he.h.m3_en_US_goadedes.heHE.EnNomoSkia.mode
 thCA.Ode94.melody = he.h.m3_en_US_goadedes.heHE.EnNomoSkia.name
 thCA.Ode94.incipit = "…"
 thCA.Ode94.text = "The night of the passions darkens me. * Lady, I pray you to shine on me * the daylight of dispassion. For my spirit * rises from the night * to you with heartfelt compunction, * all-holy Virgin; for you * have borne the Lord, who is the Light * who has dawned upon the earth through you."
 
-thCA.Stichera01.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Stichera01.mode = he.a.m3_en_US_goadedes.heAU.MegaliTouStavrouSou.mode
 thCA.Stichera01.melody = he.a.m3_en_US_goadedes.heAU.MegaliTouStavrouSou.name
 thCA.Stichera01.incipit = "…"
 thCA.Stichera01.text = "Rejoice, O Virgin! All the holy Prophets boast in you, * the Master’s bridal chamber. * Rejoice! The swift and light cloud! * We salute you, the immaculate and blessed Mother. * Rejoice! The joy of the world! * Rejoice! The Orthodox ascribe their successes to you."
 
-thCA.Stichera02.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Stichera02.mode = he.a.m3_en_US_goadedes.heAU.MegaliTouStavrouSou.mode
 thCA.Stichera02.melody = he.a.m3_en_US_goadedes.heAU.MegaliTouStavrouSou.name
 thCA.Stichera02.incipit = "…"
 thCA.Stichera02.text = "Rejoice, all-holy Virgin! You made the Apostles strong. * Rejoice, O golden lamp-stand * and jar that held the manna! * We salute you, for you made the Christian faith to blossom; * for you gave birth to the Light * ineffably. Rejoice, fiery throne of God Most High!"
 
-thCA.Stichera03.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Stichera03.mode = he.a.m3_en_US_goadedes.heAU.MegaliTouStavrouSou.mode
 thCA.Stichera03.melody = he.a.m3_en_US_goadedes.heAU.MegaliTouStavrouSou.name
 thCA.Stichera03.incipit = "…"
 thCA.Stichera03.text = "The table and the holy tabernacle long ago * prefigured you, O Virgin, * as did the uncut mountain * of the Lord. And therefore we salute you, bridge and ladder. * Rejoice, O Mother of God! * Our indestructible, most sacred protection! Rejoice!"
 
-thCA.Stichera04.mode = miscellanea_en_US_goadedes.misc.Mode3
+thCA.Stichera04.mode = he.a.m3_en_US_goadedes.heAU.MegaliTouStavrouSou.mode
 thCA.Stichera04.melody = he.a.m3_en_US_goadedes.heAU.MegaliTouStavrouSou.name
 thCA.Stichera04.incipit = "…"
 thCA.Stichera04.text = "O Lady, fill my heart with godly joy and happiness, * and I will glorify you; * for unto me, your servant, * you give joy; and you are also my assured protection. * And I have placed all my hope * in you alone, all-immaculate Mother of God."

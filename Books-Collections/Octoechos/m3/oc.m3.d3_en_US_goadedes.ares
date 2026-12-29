@@ -2,39 +2,39 @@ A_Resource_Whose_Name = oc.m3.d3_en_US_goadedes
 
 ocBK.ModeNaked = miscellanea_en_US_goadedes.misc.Mode3.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocVE.Stichera1.mode = he.a.m3_en_US_goadedes.heAU.MegaliTouStavrouSou.mode
 ocVE.Stichera1.greekmelody = he.a.m3_en_US_goadedes.heAU.MegaliTouStavrouSou.greekname
 ocVE.Stichera1.melody = he.a.m3_en_US_goadedes.heAU.MegaliTouStavrouSou.name
 ocVE.Stichera1.incipit = "…"
 ocVE.Stichera1.text = ""
 
-ocVE.Stichera2.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocVE.Stichera2.mode = he.a.m3_en_US_goadedes.heAU.MegaliTouStavrouSou.mode
 ocVE.Stichera2.melody = he.a.m3_en_US_goadedes.heAU.MegaliTouStavrouSou.name
 ocVE.Stichera2.incipit = "Now I who am condemned…"
 ocVE.Stichera2.text = "Now I who am condemned no longer have the confidence * to lift my eyes and look up into the heights of heaven, * as the multitude of my offences drags me down. * I pray to You, O Savior, as did the publican, * “Have mercy on me, the sinner.”"
 
-ocVE.Stichera3.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocVE.Stichera3.mode = he.a.m3_en_US_goadedes.heAU.MegaliTouStavrouSou.mode
 ocVE.Stichera3.melody = he.a.m3_en_US_goadedes.heAU.MegaliTouStavrouSou.name
 ocVE.Stichera3.incipit = "…"
 ocVE.Stichera3.text = ""
 
-ocVE.Stichera4.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocVE.Stichera4.mode = he.a.m3_en_US_goadedes.heAU.MegaliTouStavrouSou.mode
 ocVE.Stichera4.greekmelody = he.a.m3_en_US_goadedes.heAU.MegaliTouStavrouSou.greekname
 ocVE.Stichera4.melody = he.a.m3_en_US_goadedes.heAU.MegaliTouStavrouSou.name
 ocVE.Stichera4.incipit = "O Baptist of the Savior…"
 ocVE.Stichera4.text = "O Baptist of the Savior, you have shined like morning light * throughout the world, illumining hearts of the believers * who honor you as the glorious Forerunner. * We pray that you illumine both our minds and souls, * so that we may extol you."
 
-ocVE.Stichera5.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocVE.Stichera5.mode = he.a.m3_en_US_goadedes.heAU.MegaliTouStavrouSou.mode
 ocVE.Stichera5.melody = he.a.m3_en_US_goadedes.heAU.MegaliTouStavrouSou.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocVE.Stichera6.mode = he.a.m3_en_US_goadedes.heAU.MegaliTouStavrouSou.mode
 ocVE.Stichera6.melody = he.a.m3_en_US_goadedes.heAU.MegaliTouStavrouSou.name
 ocVE.Stichera6.incipit = "…"
 ocVE.Stichera6.text = ""
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocVE.SticTheotokion.mode = he.a.m3_en_US_goadedes.heAU.MegaliTouStavrouSou.mode
 ocVE.SticTheotokion.greekmelody = he.a.m3_en_US_goadedes.heAU.MegaliTouStavrouSou.greekname
 ocVE.SticTheotokion.melody = he.a.m3_en_US_goadedes.heAU.MegaliTouStavrouSou.name
 ocVE.SticTheotokion.incipit = "…"
@@ -45,13 +45,13 @@ ocVE.Aposticha1.melody = ""
 ocVE.Aposticha1.incipit = oc.m3.d2_en_US_goadedes.ocVE.Aposticha1.incipit
 ocVE.Aposticha1.text = oc.m3.d2_en_US_goadedes.ocVE.Aposticha1.text
 
-ocVE.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocVE.Aposticha2.mode = he.a.m3_en_US_goadedes.heAU.SosonMeKyrie.mode
 ocVE.Aposticha2.greekmelody = he.a.m3_en_US_goadedes.heAU.SosonMeKyrie.greekname
 ocVE.Aposticha2.melody = he.a.m3_en_US_goadedes.heAU.SosonMeKyrie.melody
 ocVE.Aposticha2.incipit = he.a.m3_en_US_goadedes.heAU.SosonMeKyrie.incipit
 ocVE.Aposticha2.text = he.a.m3_en_US_goadedes.heAU.SosonMeKyrie.text
 
-ocVE.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocVE.Aposticha3.mode = he.a.m3_en_US_goadedes.heAU.MegaliTonMartyronSou.mode
 ocVE.Aposticha3.greekmelody = he.a.m3_en_US_goadedes.heAU.MegaliTonMartyronSou.greekname
 ocVE.Aposticha3.melody = he.a.m3_en_US_goadedes.heAU.MegaliTonMartyronSou.melody
 ocVE.Aposticha3.incipit = he.a.m3_en_US_goadedes.heAU.MegaliTonMartyronSou.incipit
@@ -92,19 +92,19 @@ ocMA.Kathisma22.melody = ""
 ocMA.Kathisma22.incipit = "When the time comes…"
 ocMA.Kathisma22.text = "When the time comes for the just judgment, and the Judge of all will pass judgment, what defense will you present, O my soul, unless before the end you cry to Him, “I have sinned, O God; have mercy on me.”"
 
-ocMA.Kathisma23.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocMA.Kathisma23.mode = he.a.m3_en_US_goadedes.heAU.TinOraiotita.mode
 ocMA.Kathisma23.greekmelody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.greekname
 ocMA.Kathisma23.melody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.name
 ocMA.Kathisma23.incipit = "O Maiden blest of God…"
 ocMA.Kathisma23.text = "O Maiden blest of God, unwedded Mother, come * and cure my ailing soul, I pray you earnestly, * for I the am dreadfully held fast by my offenses, wretch that I am. * Therefore I cry out to you * with profound sighing of my heart, * O all-blameless Bride of God, * accept me who have greatly sinned, * that I may cry aloud to you with confidence: * Rejoice, O Maiden full of grace."
 
-ocMA.Kathisma31.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocMA.Kathisma31.mode = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.mode
 ocMA.Kathisma31.greekmelody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.greekname
 ocMA.Kathisma31.melody = he.a.m3_en_US_goadedes.heAU.TheiasPisteos.name
 ocMA.Kathisma31.incipit = "We rely on you…"
 ocMA.Kathisma31.text = "We rely on you and your protection, * and we soulfully with faith implore you, * O St. John, Prophet, Forerunner, blest by God, * to quell the storm of diseases afflicting us, * the woes and dangers that shake us like turbulence. * Frustrate every plot that enemies have prepared for us, * and ask the Lord to grant us the great mercy."
 
-ocMA.Kathisma32.mode = miscellanea_en_US_goadedes.misc.Mode3
+ocMA.Kathisma32.mode = he.a.m3_en_US_goadedes.heAU.TinOraiotita.mode
 ocMA.Kathisma32.greekmelody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.greekname
 ocMA.Kathisma32.melody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.name
 ocMA.Kathisma32.incipit = "…"

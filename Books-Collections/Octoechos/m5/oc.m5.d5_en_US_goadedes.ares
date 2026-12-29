@@ -2,39 +2,39 @@ A_Resource_Whose_Name = oc.m5.d5_en_US_goadedes
 
 ocBK.ModeNaked = miscellanea_en_US_goadedes.misc.Mode5.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.Stichera1.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera1.greekmelody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.greekname
 ocVE.Stichera1.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera1.incipit = "Holy Apostles, you were the swift…"
 ocVE.Stichera1.text = "Holy Apostles, you were the swift * and sharpened arrows that were sent by the Mighty One, * the King, into all the earth, even to the ends of the world, * and you dulled and blunted all the fiery darts * and poisonous arrows of evil demons, O blessed ones. * You trampled pagan polytheism underfoot, * and you taught to all how to rightly believe in God. * You were the sheep of Christ our God, the chief shepherd of His flock. * You are the ones whom He sent out amidst the wolves, O all-holy ones, * so that you might tame them * and their savagery, through faith in the only God of all."
 
-ocVE.Stichera2.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.Stichera2.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera2.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera2.incipit = "You were friends and disciples…"
 ocVE.Stichera2.text = "You were friends and disciples of Christ, * the hypostatic Word of God, who with utmost love * came down and sojourned with mortals, for He indeed had assumed * our entire nature deifying it. * And therefore you followed in His divine steps, O wisest men. * You imitated His example of poverty, * counting all as refuse, as glorious Paul declared. * Thus for your journey you did not provide yourselves with a staff * or with a bag; and abstained from a second garment, as He decreed. * And hence you were truly counted worthy to inherit heavenly treasures now."
 
-ocVE.Stichera3.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.Stichera3.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera3.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera3.incipit = "…"
 ocVE.Stichera3.text = ""
 
-ocVE.Stichera4.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.Stichera4.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera4.greekmelody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.greekname
 ocVE.Stichera4.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera4.incipit = "…"
 ocVE.Stichera4.text = ""
 
-ocVE.Stichera5.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.Stichera5.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera5.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera5.incipit = "…"
 ocVE.Stichera5.text = ""
 
-ocVE.Stichera6.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.Stichera6.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocVE.Stichera6.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocVE.Stichera6.incipit = "…"
 ocVE.Stichera6.text = ""
 
-ocVE.SticTheotokion.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocVE.SticTheotokion.mode = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.mode
 ocVE.SticTheotokion.greekmelody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.greekname
 ocVE.SticTheotokion.melody = he.a.m5_en_US_goadedes.heAU.ChairoisAskitikon.name
 ocVE.SticTheotokion.incipit = "…"
@@ -65,37 +65,37 @@ ocVE.ApolTheotokionVM.melody = ""
 ocVE.ApolTheotokionVM.incipit = "…"
 ocVE.ApolTheotokionVM.text = ""
 
-ocMA.Kathisma11.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMA.Kathisma11.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma11.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma11.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma11.incipit = "Let us honor the ministers…"
 ocMA.Kathisma11.text = "Let us honor the ministers and eyewitnesses * of the Word, O believers, with spiritual songs, * and with hymns let us extol the wise Apostles of Christ. * For they earnestly implore Him and intercede with Him * for all of us who revere them * and venerate their holy relics and celebrate their memory."
 
-ocMA.Kathisma12.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMA.Kathisma12.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma12.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma12.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma12.incipit = "Let us all now extol…"
 ocMA.Kathisma12.text = "Let us all now extol the Apostles of Christ, * for they preached to believers the Orthodox faith * and Lord’s unerring teaching, and they also dispelled * the confusing clouds of heresy, and throughout the world * they shined and the grace of Spirit’s * illumination and dogmas, and they pray for the salvation of all."
 
-ocMA.Kathisma13.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMA.Kathisma13.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma13.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma13.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma13.incipit = "O immaculate, pure…"
 ocMA.Kathisma13.text = "O immaculate, pure, ever-virgin Bride of God, * we extol you along with the divine eyewitnesses. * For the Savior who is mighty has done great things for you, * and the Father’s pre-eternally begotten only Son * was well pleased to be carried * in your womb and to be born from you, * to save the human race from the devil’s deceit."
 
-ocMA.Kathisma21.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMA.Kathisma21.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma21.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma21.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma21.incipit = "Let us extol the Apostles…"
 ocMA.Kathisma21.text = "Let us extol the Apostles in sacred hymns of praise, * those godly preachers and eyewitnesses of the Word of God. * They were spiritual fishermen, by whom the nations were caught. * They are the ones introduced us to the knowledge of Christ; * and they freed from deception * the human race and made us worthy of the Kingdom of God."
 
-ocMA.Kathisma22.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMA.Kathisma22.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma22.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma22.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma22.incipit = "I entreat you…"
 ocMA.Kathisma22.text = "I entreat you, the Savior’s Disciples and divine * God-inspired Apostles, who sowed the saving Word * everywhere throughout the earth, and who enlightened all * who were sitting in the darkness and shadow: Shine the light * into my soul that is darkened * by the murkiness of the passions, at your entreaties, O all-wise Saints."
 
-ocMA.Kathisma23.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMA.Kathisma23.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma23.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma23.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma23.incipit = "O immaculate Virgin…"
@@ -111,7 +111,7 @@ ocMA.Kathisma32.melody = miscellanea_en_US_goadedes.misc.Automelon
 ocMA.Kathisma32.incipit = "…"
 ocMA.Kathisma32.text = ""
 
-ocMA.Kathisma33.mode = miscellanea_en_US_goadedes.misc.Mode5
+ocMA.Kathisma33.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma33.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma33.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma33.incipit = oc.m5.d3_en_US_goadedes.ocVE.ApolTheotokionVM.incipit
@@ -666,7 +666,7 @@ octrMA.Kathisma12.melody = oc.m5.d5_en_US_goadedes.ocMA.Kathisma12.melody
 octrMA.Kathisma12.incipit = oc.m5.d5_en_US_goadedes.ocMA.Kathisma12.incipit
 octrMA.Kathisma12.text = oc.m5.d5_en_US_goadedes.ocMA.Kathisma12.text
 
-octrMA.Kathisma1T.mode = miscellanea_en_US_goadedes.misc.Mode5
+octrMA.Kathisma1T.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 octrMA.Kathisma1T.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 octrMA.Kathisma1T.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 octrMA.Kathisma1T.incipit = "O immaculate, pure…"

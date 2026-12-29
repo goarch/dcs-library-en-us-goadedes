@@ -150,19 +150,19 @@ peVE.Apolytikion1.melody = ""
 peVE.Apolytikion1.incipit = "…"
 peVE.Apolytikion1.text = ""
 
-peMA.Kathisma11.mode = miscellanea_en_US_goadedes.misc.Mode1
+peMA.Kathisma11.mode = he.a.m1_en_US_goadedes.heAU.TouLithouSfragisthentos.mode
 peMA.Kathisma11.greekmelody = he.a.m1_en_US_goadedes.heAU.TouLithouSfragisthentos.greekname
 peMA.Kathisma11.melody = he.a.m1_en_US_goadedes.heAU.TouLithouSfragisthentos.name
 peMA.Kathisma11.incipit = "As Angels were amazed…"
 peMA.Kathisma11.text = "As Angels were amazed at Your unusual ascension, * and Your Disciples gazed in awe as You, O Savior, were taken up, * in glory You ascended as God. * O Master, gates were lifted up for You. * And therefore the heavenly hosts cried aloud in amazement, * “Glory to Your descent, O Savior! * Glory to Your eternal rule! * Glory to Your Ascension, only benevolent Lord.”"
 
-peMA.Kathisma21.mode = miscellanea_en_US_goadedes.misc.Mode3
+peMA.Kathisma21.mode = he.a.m3_en_US_goadedes.heAU.TinOraiotita.mode
 peMA.Kathisma21.greekmelody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.greekname
 peMA.Kathisma21.melody = he.a.m3_en_US_goadedes.heAU.TinOraiotita.name
 peMA.Kathisma21.incipit = "The unoriginate…"
 peMA.Kathisma21.text = "The unoriginate and pre-eternal God * assumed humanity’s nature, and mystically * He deified it; and today, He ascended to heaven. * As He was proceeding up with great glory into the heights, * Angels to Apostles said, “This is the One who will come again.” * They worshiped Him together and cried aloud, * “Glory to God who has ascended!”"
 
-peMA.Kathisma31.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Kathisma31.mode = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.mode
 peMA.Kathisma31.greekmelody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.greekname
 peMA.Kathisma31.melody = he.a.m5_en_US_goadedes.heAU.TonSynanarchonLogon.name
 peMA.Kathisma31.incipit = "You descended from heaven…"
@@ -198,339 +198,339 @@ peMA.C2.poet = poets_en_US_goadedes.po.IosifThessalonikis
 peMA.C2.title = titles_en_US_goadedes.ti.Canon2Feast
 peMA.C2.verse = prayers_en_US_goadedes.pr.verse_God.text
 
-peMA.Ode1C1H.ode = miscellanea_en_US_goadedes.misc.Ode1
-peMA.Ode1C1H.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode1C1H.ode = he.h.m5_en_US_goadedes.heHE.ToSotiriTheo.ode
+peMA.Ode1C1H.mode = he.h.m5_en_US_goadedes.heHE.ToSotiriTheo.mode
 peMA.Ode1C1H.greekmelody = he.h.m5_en_US_goadedes.heHE.ToSotiriTheo.greekname
 peMA.Ode1C1H.melody = he.h.m5_en_US_goadedes.heHE.ToSotiriTheo.melody
 peMA.Ode1C1H.incipit = he.h.m5_en_US_goadedes.heHE.ToSotiriTheo.incipit
 peMA.Ode1C1H.text = he.h.m5_en_US_goadedes.heHE.ToSotiriTheo.text
 
-peMA.Ode1C11.ode = miscellanea_en_US_goadedes.misc.Ode1
-peMA.Ode1C11.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode1C11.ode = he.h.m5_en_US_goadedes.heHE.ToSotiriTheo.ode
+peMA.Ode1C11.mode = he.h.m5_en_US_goadedes.heHE.ToSotiriTheo.mode
 peMA.Ode1C11.greekmelody = he.h.m5_en_US_goadedes.heHE.ToSotiriTheo.greekname
 peMA.Ode1C11.melody = he.h.m5_en_US_goadedes.heHE.ToSotiriTheo.name
 peMA.Ode1C11.incipit = "All you people…"
 peMA.Ode1C11.text = "All you people, let us sing a song of victory to Christ * who on the shoulders of the Cherubim * was taken up with glory, and with himself seated us * at the right hand of the Father, for He is glorified."
 
-peMA.Ode1C12.ode = miscellanea_en_US_goadedes.misc.Ode1
-peMA.Ode1C12.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode1C12.ode = he.h.m5_en_US_goadedes.heHE.ToSotiriTheo.ode
+peMA.Ode1C12.mode = he.h.m5_en_US_goadedes.heHE.ToSotiriTheo.mode
 peMA.Ode1C12.melody = he.h.m5_en_US_goadedes.heHE.ToSotiriTheo.name
 peMA.Ode1C12.incipit = "When they beheld…"
 peMA.Ode1C12.text = "When they beheld in the heights with His flesh Christ, who is * the Mediator between God and men, * the hosts of Angels were astounded, and with one accord * they sang unto Him a song a victory."
 
-peMA.Ode1C13.ode = miscellanea_en_US_goadedes.misc.Ode1
-peMA.Ode1C13.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode1C13.ode = he.h.m5_en_US_goadedes.heHE.ToSotiriTheo.ode
+peMA.Ode1C13.mode = he.h.m5_en_US_goadedes.heHE.ToSotiriTheo.mode
 peMA.Ode1C13.melody = he.h.m5_en_US_goadedes.heHE.ToSotiriTheo.name
 peMA.Ode1C13.incipit = "To our God who appeared…"
 peMA.Ode1C13.text = "To our God who appeared on Mount Sinai and gave * the law to Moses the seer of God * and who ascended from the Mount of Olives physically, * to Him only let us sing, for He is glorified."
 
-peMA.Ode1C1T.ode = miscellanea_en_US_goadedes.misc.Ode1
-peMA.Ode1C1T.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode1C1T.ode = he.h.m5_en_US_goadedes.heHE.ToSotiriTheo.ode
+peMA.Ode1C1T.mode = he.h.m5_en_US_goadedes.heHE.ToSotiriTheo.mode
 peMA.Ode1C1T.melody = he.h.m5_en_US_goadedes.heHE.ToSotiriTheo.name
 peMA.Ode1C1T.incipit = "O spotless Mother of God…"
 peMA.Ode1C1T.text = "O spotless Mother of God, without ceasing intercede * with Him who from you was incarnated * and who did not depart from His Father’s bosom, as God, * to save us whom He created from all calamity."
 
-peMA.Ode1C2H.ode = miscellanea_en_US_goadedes.misc.Ode1
-peMA.Ode1C2H.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode1C2H.ode = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.ode
+peMA.Ode1C2H.mode = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.mode
 peMA.Ode1C2H.greekmelody = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.greekname
 peMA.Ode1C2H.melody = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.melody
 peMA.Ode1C2H.incipit = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.incipit
 peMA.Ode1C2H.text = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.text
 
-peMA.Ode1C21.ode = miscellanea_en_US_goadedes.misc.Ode1
-peMA.Ode1C21.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode1C21.ode = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.ode
+peMA.Ode1C21.mode = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.mode
 peMA.Ode1C21.greekmelody = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.greekname
 peMA.Ode1C21.melody = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.name
 peMA.Ode1C21.incipit = "Immortal by nature…"
 peMA.Ode1C21.text = "Immortal by nature, You rose within three days, O Lord, and then * appeared to the Eleven and to the Disciples all. * After forty days, You went back to the Father, * riding on a cloud, O Christ who are the Maker of all."
 
-peMA.Ode1C22.ode = miscellanea_en_US_goadedes.misc.Ode1
-peMA.Ode1C22.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode1C22.ode = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.ode
+peMA.Ode1C22.mode = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.mode
 peMA.Ode1C22.melody = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.name
 peMA.Ode1C22.incipit = "Divinely inspired…"
 peMA.Ode1C22.text = "Divinely inspired was the Psalmist David, who vividly * described how the Lord went up to heaven with a shout * and the trumpet sound, ascending now incarnate, * to sit at the right hand of the Father and Source of lights."
 
-peMA.Ode1C23.ode = miscellanea_en_US_goadedes.misc.Ode1
-peMA.Ode1C23.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode1C23.ode = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.ode
+peMA.Ode1C23.mode = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.mode
 peMA.Ode1C23.melody = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.name
 peMA.Ode1C23.incipit = "The world had grown old…"
 peMA.Ode1C23.text = "The world had grown old because of many sins, so You made it new * by Your holy Passion and Your Resurrection, O Lord. * And when You returned, ascending to the heavens, * a bright cloud transported You. Glory to your glory!"
 
-peMA.Ode1C2T.ode = miscellanea_en_US_goadedes.misc.Ode1
-peMA.Ode1C2T.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode1C2T.ode = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.ode
+peMA.Ode1C2T.mode = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.mode
 peMA.Ode1C2T.melody = he.h.m4_en_US_goadedes.heHE.AnoixoToStomaMou.name
 peMA.Ode1C2T.incipit = "All-spotless…"
 peMA.Ode1C2T.text = "All-spotless and blameless Lady, you gave birth to the Lord of all, * who deigned for our sakes to suffer voluntarily. * After He arose, He ascended to His Father, * from whom He had never left, even though incarnate."
 
-peMA.Ode3C1H.ode = miscellanea_en_US_goadedes.misc.Ode3
-peMA.Ode3C1H.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode3C1H.ode = he.h.m5_en_US_goadedes.heHE.DynameiTouStavrouSou.ode
+peMA.Ode3C1H.mode = he.h.m5_en_US_goadedes.heHE.DynameiTouStavrouSou.mode
 peMA.Ode3C1H.greekmelody = he.h.m5_en_US_goadedes.heHE.DynameiTouStavrouSou.greekname
 peMA.Ode3C1H.melody = he.h.m5_en_US_goadedes.heHE.DynameiTouStavrouSou.melody
 peMA.Ode3C1H.incipit = he.h.m5_en_US_goadedes.heHE.DynameiTouStavrouSou.incipit
 peMA.Ode3C1H.text = he.h.m5_en_US_goadedes.heHE.DynameiTouStavrouSou.text
 
-peMA.Ode3C11.ode = miscellanea_en_US_goadedes.misc.Ode3
-peMA.Ode3C11.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode3C11.ode = he.h.m5_en_US_goadedes.heHE.DynameiTouStavrouSou.ode
+peMA.Ode3C11.mode = he.h.m5_en_US_goadedes.heHE.DynameiTouStavrouSou.mode
 peMA.Ode3C11.greekmelody = he.h.m5_en_US_goadedes.heHE.DynameiTouStavrouSou.greekname
 peMA.Ode3C11.melody = he.h.m5_en_US_goadedes.heHE.DynameiTouStavrouSou.name
 peMA.Ode3C11.incipit = "Ascending to Your Father…"
 peMA.Ode3C11.text = "Ascending to Your Father, O Christ, * You have exalted our humanity, * in Your ineffable love for us * and compassion, O Giver of life."
 
-peMA.Ode3C12.ode = miscellanea_en_US_goadedes.misc.Ode3
-peMA.Ode3C12.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode3C12.ode = he.h.m5_en_US_goadedes.heHE.DynameiTouStavrouSou.ode
+peMA.Ode3C12.mode = he.h.m5_en_US_goadedes.heHE.DynameiTouStavrouSou.mode
 peMA.Ode3C12.melody = he.h.m5_en_US_goadedes.heHE.DynameiTouStavrouSou.name
 peMA.Ode3C12.incipit = "The orders of the Angels…"
 peMA.Ode3C12.text = "The orders of the Angels beheld * our human nature going up with You; * and they struck with astonishment, * and extolled You as the Savior of all."
 
-peMA.Ode3C13.ode = miscellanea_en_US_goadedes.misc.Ode3
-peMA.Ode3C13.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode3C13.ode = he.h.m5_en_US_goadedes.heHE.DynameiTouStavrouSou.ode
+peMA.Ode3C13.mode = he.h.m5_en_US_goadedes.heHE.DynameiTouStavrouSou.mode
 peMA.Ode3C13.melody = he.h.m5_en_US_goadedes.heHE.DynameiTouStavrouSou.name
 peMA.Ode3C13.incipit = "Angelic hosts…"
 peMA.Ode3C13.text = "Angelic hosts, O Christ, were amazed, * as they beheld You being taken up * with Your body into the heavens; * and they praised Your Ascension, O Lord."
 
-peMA.Ode3C14.ode = miscellanea_en_US_goadedes.misc.Ode3
-peMA.Ode3C14.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode3C14.ode = he.h.m5_en_US_goadedes.heHE.DynameiTouStavrouSou.ode
+peMA.Ode3C14.mode = he.h.m5_en_US_goadedes.heHE.DynameiTouStavrouSou.mode
 peMA.Ode3C14.melody = he.h.m5_en_US_goadedes.heHE.DynameiTouStavrouSou.name
 peMA.Ode3C14.incipit = "Our human nature…"
 peMA.Ode3C14.text = "Our human nature fell into death. * O Christ, You came and resurrected it * and by ascending exalted it, * glorifying us with You, O Lord."
 
-peMA.Ode3C1T.ode = miscellanea_en_US_goadedes.misc.Ode3
-peMA.Ode3C1T.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode3C1T.ode = he.h.m5_en_US_goadedes.heHE.DynameiTouStavrouSou.ode
+peMA.Ode3C1T.mode = he.h.m5_en_US_goadedes.heHE.DynameiTouStavrouSou.mode
 peMA.Ode3C1T.melody = he.h.m5_en_US_goadedes.heHE.DynameiTouStavrouSou.name
 peMA.Ode3C1T.incipit = "O Maiden pure…"
 peMA.Ode3C1T.text = "O Maiden pure, unceasingly pray * to Christ, who came forth from your virgin womb, * that those who praise you as Mother of God * be delivered from the Devil’s deceit."
 
-peMA.Ode3C2H.ode = miscellanea_en_US_goadedes.misc.Ode3
-peMA.Ode3C2H.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode3C2H.ode = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.ode
+peMA.Ode3C2H.mode = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.mode
 peMA.Ode3C2H.greekmelody = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.greekname
 peMA.Ode3C2H.melody = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.melody
 peMA.Ode3C2H.incipit = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.incipit
 peMA.Ode3C2H.text = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.text
 
-peMA.Ode3C21.ode = miscellanea_en_US_goadedes.misc.Ode3
-peMA.Ode3C21.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode3C21.ode = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.ode
+peMA.Ode3C21.mode = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.mode
 peMA.Ode3C21.greekmelody = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.greekname
 peMA.Ode3C21.melody = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.name
 peMA.Ode3C21.incipit = "Behold, Christ the Lord…"
 peMA.Ode3C21.text = "“Behold, Christ the Lord and King of glory is coming, now that He has put on * a body, which was made of earth. * Therefore lift up your heavenly gates.” * Thus did the lower bodiless orders call out to the higher ones."
 
-peMA.Ode3C22.ode = miscellanea_en_US_goadedes.misc.Ode3
-peMA.Ode3C22.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode3C22.ode = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.ode
+peMA.Ode3C22.mode = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.mode
 peMA.Ode3C22.melody = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.name
 peMA.Ode3C22.incipit = "Adam was beguiled…"
 peMA.Ode3C22.text = "Adam was beguiled by the serpent. O Christ, You came down to look for him, * assuming his humanity. * You found him and ascended and sat * at Your coequal Father’s right, while angels praised and exalted You."
 
-peMA.Ode3C23.ode = miscellanea_en_US_goadedes.misc.Ode3
-peMA.Ode3C23.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode3C23.ode = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.ode
+peMA.Ode3C23.mode = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.mode
 peMA.Ode3C23.melody = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.name
 peMA.Ode3C23.incipit = "The feast of the glorious…"
 peMA.Ode3C23.text = "The feast of the glorious Ascension of Christ the Creator of the world * is celebrated joyfully * in heaven and on earth today; * for by His will He visibly unites what used to be separate."
 
-peMA.Ode3C2T.ode = miscellanea_en_US_goadedes.misc.Ode3
-peMA.Ode3C2T.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode3C2T.ode = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.ode
+peMA.Ode3C2T.mode = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.mode
 peMA.Ode3C2T.melody = he.h.m4_en_US_goadedes.heHE.TousSousYmnologous.name
 peMA.Ode3C2T.incipit = "Lady, you gave birth…"
 peMA.Ode3C2T.text = "Lady, you gave birth to the destroyer of death, yes the only deathless God. * O Virgin Mother wholly pure, * ever entreat Him earnestly * to kill the passions that will be the death of me, and to save my soul."
 
-peMA.Ode3Kathisma1.mode = miscellanea_en_US_goadedes.misc.Mode8
+peMA.Ode3Kathisma1.mode = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.mode
 peMA.Ode3Kathisma1.greekmelody = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.greekname
 peMA.Ode3Kathisma1.melody = he.a.m8_en_US_goadedes.heAU.TinSofianKaiLogon.name
 peMA.Ode3Kathisma1.incipit = "Leaving peace…"
 peMA.Ode3Kathisma1.text = "Leaving peace to Your followers on the earth, * then embarking on clouds from heaven, O Lord, * You ascended and sat at the right hand of the Father, * one in essence with Him and the Holy Spirit, as You are. * For You appeared in flesh, but did not turn from what You were. * Now You are awaiting the present age’s conclusion; * then You will return to earth and will judge the entire world. * O righteous Judge of all, * spare our souls, we pray You, O God, * and forgive us, Your servants, all our sins, * for You are compassionate and merciful."
 
-peMA.Ode4C1H.ode = miscellanea_en_US_goadedes.misc.Ode4
-peMA.Ode4C1H.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode4C1H.ode = he.h.m5_en_US_goadedes.heHE.EisakikoaTinAkoin.ode
+peMA.Ode4C1H.mode = he.h.m5_en_US_goadedes.heHE.EisakikoaTinAkoin.mode
 peMA.Ode4C1H.greekmelody = he.h.m5_en_US_goadedes.heHE.EisakikoaTinAkoin.greekname
 peMA.Ode4C1H.melody = he.h.m5_en_US_goadedes.heHE.EisakikoaTinAkoin.melody
 peMA.Ode4C1H.incipit = he.h.m5_en_US_goadedes.heHE.EisakikoaTinAkoin.incipit
 peMA.Ode4C1H.text = he.h.m5_en_US_goadedes.heHE.EisakikoaTinAkoin.text
 
-peMA.Ode4C11.ode = miscellanea_en_US_goadedes.misc.Ode4
-peMA.Ode4C11.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode4C11.ode = he.h.m5_en_US_goadedes.heHE.EisakikoaTinAkoin.ode
+peMA.Ode4C11.mode = he.h.m5_en_US_goadedes.heHE.EisakikoaTinAkoin.mode
 peMA.Ode4C11.greekmelody = he.h.m5_en_US_goadedes.heHE.EisakikoaTinAkoin.greekname
 peMA.Ode4C11.melody = he.h.m5_en_US_goadedes.heHE.EisakikoaTinAkoin.name
 peMA.Ode4C11.incipit = "You ascended in glory…"
 peMA.Ode4C11.text = "You ascended in glory, O King of Angels and Lord, * in order to send to us the Comforter from the Father. * So we cry aloud: Glory be to Your Ascension, O Christ!"
 
-peMA.Ode4C12.ode = miscellanea_en_US_goadedes.misc.Ode4
-peMA.Ode4C12.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode4C12.ode = he.h.m5_en_US_goadedes.heHE.EisakikoaTinAkoin.ode
+peMA.Ode4C12.mode = he.h.m5_en_US_goadedes.heHE.EisakikoaTinAkoin.mode
 peMA.Ode4C12.melody = he.h.m5_en_US_goadedes.heHE.EisakikoaTinAkoin.name
 peMA.Ode4C12.incipit = "As the Savior…"
 peMA.Ode4C12.text = "As the Savior was ascending to the Father with His flesh, * all the regiments of Angels were in wonderment of Him, * and they cried aloud: “Glory be to Your Ascension, O Christ!”"
 
-peMA.Ode4C13.ode = miscellanea_en_US_goadedes.misc.Ode4
-peMA.Ode4C13.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode4C13.ode = he.h.m5_en_US_goadedes.heHE.EisakikoaTinAkoin.ode
+peMA.Ode4C13.mode = he.h.m5_en_US_goadedes.heHE.EisakikoaTinAkoin.mode
 peMA.Ode4C13.melody = he.h.m5_en_US_goadedes.heHE.EisakikoaTinAkoin.name
 peMA.Ode4C13.incipit = "The celestial Powers…"
 peMA.Ode4C13.text = "The celestial Powers called out to the orders above them, * “Lift up your gates for Christ! He is indeed of Master and King, * whom we extol together with the Father and the Spirit.”"
 
-peMA.Ode4C1T.ode = miscellanea_en_US_goadedes.misc.Ode4
-peMA.Ode4C1T.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode4C1T.ode = he.h.m5_en_US_goadedes.heHE.EisakikoaTinAkoin.ode
+peMA.Ode4C1T.mode = he.h.m5_en_US_goadedes.heHE.EisakikoaTinAkoin.mode
 peMA.Ode4C1T.melody = he.h.m5_en_US_goadedes.heHE.EisakikoaTinAkoin.name
 peMA.Ode4C1T.incipit = "The Virgin gave birth…"
 peMA.Ode4C1T.text = "The Virgin gave birth without suffering maternal labor. * She is a mother indeed, while truly remaining virgin. * And we salute her and sing to her, “Mother of God, rejoice!”"
 
-peMA.Ode4C2H.ode = miscellanea_en_US_goadedes.misc.Ode4
-peMA.Ode4C2H.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode4C2H.ode = he.h.m4_en_US_goadedes.heHE.OKathimenosEnDoxi.ode
+peMA.Ode4C2H.mode = he.h.m4_en_US_goadedes.heHE.OKathimenosEnDoxi.mode
 peMA.Ode4C2H.greekmelody = he.h.m4_en_US_goadedes.heHE.OKathimenosEnDoxi.greekname
 peMA.Ode4C2H.melody = he.h.m4_en_US_goadedes.heHE.OKathimenosEnDoxi.melody
 peMA.Ode4C2H.incipit = he.h.m4_en_US_goadedes.heHE.OKathimenosEnDoxi.incipit
 peMA.Ode4C2H.text = he.h.m4_en_US_goadedes.heHE.OKathimenosEnDoxi.text
 
-peMA.Ode4C21.ode = miscellanea_en_US_goadedes.misc.Ode4
-peMA.Ode4C21.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode4C21.ode = he.h.m4_en_US_goadedes.heHE.OKathimenosEnDoxi.ode
+peMA.Ode4C21.mode = he.h.m4_en_US_goadedes.heHE.OKathimenosEnDoxi.mode
 peMA.Ode4C21.greekmelody = he.h.m4_en_US_goadedes.heHE.OKathimenosEnDoxi.greekname
 peMA.Ode4C21.melody = he.h.m4_en_US_goadedes.heHE.OKathimenosEnDoxi.name
 peMA.Ode4C21.incipit = "The life-giving Savior…"
 peMA.Ode4C21.text = "The life-giving Savior Jesus * took His friends, whom He loved, with Him * up the Mount of Olives, * and He blessed them, lifting up both His hands. * And then He rode on a cloud and reached the bosom of * God the Father, from which He was not absent at any time."
 
-peMA.Ode4C22.ode = miscellanea_en_US_goadedes.misc.Ode4
-peMA.Ode4C22.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode4C22.ode = he.h.m4_en_US_goadedes.heHE.OKathimenosEnDoxi.ode
+peMA.Ode4C22.mode = he.h.m4_en_US_goadedes.heHE.OKathimenosEnDoxi.mode
 peMA.Ode4C22.melody = he.h.m4_en_US_goadedes.heHE.OKathimenosEnDoxi.name
 peMA.Ode4C22.incipit = "Celebrating…"
 peMA.Ode4C22.text = "Celebrating is the whole world, * visible and invisible. * Everywhere, rejoicing. * Angels all exult with and humanity, * for the Ascension of the Christ, who in His goodness took flesh, * thus uniting with us; and they unceasingly sing His praise."
 
-peMA.Ode4C23.ode = miscellanea_en_US_goadedes.misc.Ode4
-peMA.Ode4C23.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode4C23.ode = he.h.m4_en_US_goadedes.heHE.OKathimenosEnDoxi.ode
+peMA.Ode4C23.mode = he.h.m4_en_US_goadedes.heHE.OKathimenosEnDoxi.mode
 peMA.Ode4C23.melody = he.h.m4_en_US_goadedes.heHE.OKathimenosEnDoxi.name
 peMA.Ode4C23.incipit = "O almighty Master…"
 peMA.Ode4C23.text = "O almighty Master Jesus, * in Your love for humanity, * as You are immortal, * You have given all immortality; * for You destroyed death’s dominion and You gloriously * have ascended, with Your holy Disciples as witnesses."
 
-peMA.Ode4C2T.ode = miscellanea_en_US_goadedes.misc.Ode4
-peMA.Ode4C2T.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode4C2T.ode = he.h.m4_en_US_goadedes.heHE.OKathimenosEnDoxi.ode
+peMA.Ode4C2T.mode = he.h.m4_en_US_goadedes.heHE.OKathimenosEnDoxi.mode
 peMA.Ode4C2T.melody = he.h.m4_en_US_goadedes.heHE.OKathimenosEnDoxi.name
 peMA.Ode4C2T.incipit = "Blessed is your chosen…"
 peMA.Ode4C2T.text = "Blessed is your chosen belly, * for it incomprehensibly * contained Him who emptied * Hades’ belly extraordinarily. * O all-immaculate and all-blameless Virgin, pray * to Your Son and God, to save the people who sing your praise."
 
-peMA.Ode5C1H.ode = miscellanea_en_US_goadedes.misc.Ode5
-peMA.Ode5C1H.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode5C1H.ode = he.h.m5_en_US_goadedes.heHE.OrthrizontesVoomenSoi.ode
+peMA.Ode5C1H.mode = he.h.m5_en_US_goadedes.heHE.OrthrizontesVoomenSoi.mode
 peMA.Ode5C1H.greekmelody = he.h.m5_en_US_goadedes.heHE.OrthrizontesVoomenSoi.greekname
 peMA.Ode5C1H.melody = he.h.m5_en_US_goadedes.heHE.OrthrizontesVoomenSoi.melody
 peMA.Ode5C1H.incipit = he.h.m5_en_US_goadedes.heHE.OrthrizontesVoomenSoi.incipit
 peMA.Ode5C1H.text = he.h.m5_en_US_goadedes.heHE.OrthrizontesVoomenSoi.text
 
-peMA.Ode5C11.ode = miscellanea_en_US_goadedes.misc.Ode5
-peMA.Ode5C11.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode5C11.ode = he.h.m5_en_US_goadedes.heHE.OrthrizontesVoomenSoi.ode
+peMA.Ode5C11.mode = he.h.m5_en_US_goadedes.heHE.OrthrizontesVoomenSoi.mode
 peMA.Ode5C11.greekmelody = he.h.m5_en_US_goadedes.heHE.OrthrizontesVoomenSoi.greekname
 peMA.Ode5C11.melody = he.h.m5_en_US_goadedes.heHE.OrthrizontesVoomenSoi.name
 peMA.Ode5C11.incipit = "O merciful Redeemer…"
 peMA.Ode5C11.text = "O merciful Redeemer, when You had filled the world with joy, * You returned, incarnate now, * to Your celestial hosts on high."
 
-peMA.Ode5C12.ode = miscellanea_en_US_goadedes.misc.Ode5
-peMA.Ode5C12.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode5C12.ode = he.h.m5_en_US_goadedes.heHE.OrthrizontesVoomenSoi.ode
+peMA.Ode5C12.mode = he.h.m5_en_US_goadedes.heHE.OrthrizontesVoomenSoi.mode
 peMA.Ode5C12.melody = he.h.m5_en_US_goadedes.heHE.OrthrizontesVoomenSoi.name
 peMA.Ode5C12.incipit = "O Lord, the hosts…"
 peMA.Ode5C12.text = "O Lord, the hosts of Angels were watching as You ascended, * and they cried aloud and said, * “Lift up the gates for our King and God!”"
 
-peMA.Ode5C13.ode = miscellanea_en_US_goadedes.misc.Ode5
-peMA.Ode5C13.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode5C13.ode = he.h.m5_en_US_goadedes.heHE.OrthrizontesVoomenSoi.ode
+peMA.Ode5C13.mode = he.h.m5_en_US_goadedes.heHE.OrthrizontesVoomenSoi.mode
 peMA.Ode5C13.melody = he.h.m5_en_US_goadedes.heHE.OrthrizontesVoomenSoi.name
 peMA.Ode5C13.incipit = "The host of the Apostles…"
 peMA.Ode5C13.text = "The host of the Apostles beheld the Savior ascending. * They trembled and cried aloud, * “O Christ our King, we give glory to You!”"
 
-peMA.Ode5C1T.ode = miscellanea_en_US_goadedes.misc.Ode5
-peMA.Ode5C1T.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode5C1T.ode = he.h.m5_en_US_goadedes.heHE.OrthrizontesVoomenSoi.ode
+peMA.Ode5C1T.mode = he.h.m5_en_US_goadedes.heHE.OrthrizontesVoomenSoi.mode
 peMA.Ode5C1T.melody = he.h.m5_en_US_goadedes.heHE.OrthrizontesVoomenSoi.name
 peMA.Ode5C1T.incipit = "We praise you…"
 peMA.Ode5C1T.text = "We praise you who are virgin after childbirth, O Theotokos. * You gave birth to God the Word * incarnate, for the sake of the world."
 
-peMA.Ode5C2H.ode = miscellanea_en_US_goadedes.misc.Ode5
-peMA.Ode5C2H.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode5C2H.ode = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.ode
+peMA.Ode5C2H.mode = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.mode
 peMA.Ode5C2H.greekmelody = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.greekname
 peMA.Ode5C2H.melody = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.melody
 peMA.Ode5C2H.incipit = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.incipit
 peMA.Ode5C2H.text = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.text
 
-peMA.Ode5C21.ode = miscellanea_en_US_goadedes.misc.Ode5
-peMA.Ode5C21.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode5C21.ode = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.ode
+peMA.Ode5C21.mode = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.mode
 peMA.Ode5C21.greekmelody = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.greekname
 peMA.Ode5C21.melody = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.name
 peMA.Ode5C21.incipit = "Once You had put death…"
 peMA.Ode5C21.text = "Once You had put death to death by Your own death, O Christ our God, * You took Your beloved friends and went up * that holy mountain, the Mt. of Olives, O Lord. * From there You ascended and returned * to Your Father in the heights, carried up on a cloud of light."
 
-peMA.Ode5C22.ode = miscellanea_en_US_goadedes.misc.Ode5
-peMA.Ode5C22.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode5C22.ode = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.ode
+peMA.Ode5C22.mode = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.mode
 peMA.Ode5C22.melody = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.name
 peMA.Ode5C22.incipit = "Your Birth was unusual…"
 peMA.Ode5C22.text = "Your Birth was unusual, Your Resurrection also was * unusual, likewise was Your awesome, * divine Ascension, O Lord and Giver of life. * Elijah prefigured this of old: * a chariot took him up, as he praised You who love mankind."
 
-peMA.Ode5C23.ode = miscellanea_en_US_goadedes.misc.Ode5
-peMA.Ode5C23.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode5C23.ode = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.ode
+peMA.Ode5C23.mode = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.mode
 peMA.Ode5C23.melody = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.name
 peMA.Ode5C23.incipit = "Two Angels addressed…"
 peMA.Ode5C23.text = "Two Angels addressed the Lord’s Apostles as they gazed at Him, * “Men of Galilee, why are you startled * by the Ascension of Christ the Giver of life? * He will likewise come again to earth * to judge the entire world, as the most righteous Judge of all.”"
 
-peMA.Ode5C2T.ode = miscellanea_en_US_goadedes.misc.Ode5
-peMA.Ode5C2T.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode5C2T.ode = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.ode
+peMA.Ode5C2T.mode = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.mode
 peMA.Ode5C2T.melody = he.h.m4_en_US_goadedes.heHE.ExestiTaSympanta.name
 peMA.Ode5C2T.incipit = "Now Christ is ascending…"
 peMA.Ode5C2T.text = "Now Christ is ascending to His Father whom He never left, * even when from you, O Theotokos, * He was incarnate with soul and intellect, * and kept your virginity intact, * even after childbirth, in His mercy ineffable."
 
-peMA.Ode6C1H.ode = miscellanea_en_US_goadedes.misc.Ode6
-peMA.Ode6C1H.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode6C1H.ode = he.h.m5_en_US_goadedes.heHE.EkykloseMeAvyssos.ode
+peMA.Ode6C1H.mode = he.h.m5_en_US_goadedes.heHE.EkykloseMeAvyssos.mode
 peMA.Ode6C1H.greekmelody = he.h.m5_en_US_goadedes.heHE.EkykloseMeAvyssos.greekname
 peMA.Ode6C1H.melody = he.h.m5_en_US_goadedes.heHE.EkykloseMeAvyssos.melody
 peMA.Ode6C1H.incipit = he.h.m5_en_US_goadedes.heHE.EkykloseMeAvyssos.incipit
 peMA.Ode6C1H.text = he.h.m5_en_US_goadedes.heHE.EkykloseMeAvyssos.text
 
-peMA.Ode6C11.ode = miscellanea_en_US_goadedes.misc.Ode6
-peMA.Ode6C11.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode6C11.ode = he.h.m5_en_US_goadedes.heHE.EkykloseMeAvyssos.ode
+peMA.Ode6C11.mode = he.h.m5_en_US_goadedes.heHE.EkykloseMeAvyssos.mode
 peMA.Ode6C11.greekmelody = he.h.m5_en_US_goadedes.heHE.EkykloseMeAvyssos.greekname
 peMA.Ode6C11.melody = he.h.m5_en_US_goadedes.heHE.EkykloseMeAvyssos.name
 peMA.Ode6C11.incipit = "The host of the Apostles…"
 peMA.Ode6C11.text = "The host of the Apostles watched as Christ the Creator was taken up, * exultant with hope about the Spirit He promised them. * They sang with fear and love, “Glory to Your ascent, O Lord!”"
 
-peMA.Ode6C12.ode = miscellanea_en_US_goadedes.misc.Ode6
-peMA.Ode6C12.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode6C12.ode = he.h.m5_en_US_goadedes.heHE.EkykloseMeAvyssos.ode
+peMA.Ode6C12.mode = he.h.m5_en_US_goadedes.heHE.EkykloseMeAvyssos.mode
 peMA.Ode6C12.melody = he.h.m5_en_US_goadedes.heHE.EkykloseMeAvyssos.name
 peMA.Ode6C12.incipit = "O Christ, Your angel messengers…"
 peMA.Ode6C12.text = "O Christ, Your angel messengers appeared to Your Disciples and said to them, * “This Jesus, who was taken up will come in the same way * as you saw him go, in the flesh as the just Judge of all.”"
 
-peMA.Ode6C13.ode = miscellanea_en_US_goadedes.misc.Ode6
-peMA.Ode6C13.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode6C13.ode = he.h.m5_en_US_goadedes.heHE.EkykloseMeAvyssos.ode
+peMA.Ode6C13.mode = he.h.m5_en_US_goadedes.heHE.EkykloseMeAvyssos.mode
 peMA.Ode6C13.melody = he.h.m5_en_US_goadedes.heHE.EkykloseMeAvyssos.name
 peMA.Ode6C13.incipit = "O Savior, when the Powers…"
 peMA.Ode6C13.text = "O Savior, when the Powers of the heavens witnessed Your bodily * ascent into heaven, they were awestruck and cried aloud, * “O Master, great indeed is Your love for humanity!”"
 
-peMA.Ode6C1T.ode = miscellanea_en_US_goadedes.misc.Ode6
-peMA.Ode6C1T.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode6C1T.ode = he.h.m5_en_US_goadedes.heHE.EkykloseMeAvyssos.ode
+peMA.Ode6C1T.mode = he.h.m5_en_US_goadedes.heHE.EkykloseMeAvyssos.mode
 peMA.Ode6C1T.melody = he.h.m5_en_US_goadedes.heHE.EkykloseMeAvyssos.name
 peMA.Ode6C1T.incipit = "We glorify you…"
 peMA.Ode6C1T.text = "We glorify you worthily, O glorious Mary, and call you gate * of heaven, and mountain, ladder, bush that was not consumed; * and for the Orthodox, Lady, you are pride and joy."
 
-peMA.Ode6C2H.ode = miscellanea_en_US_goadedes.misc.Ode6
-peMA.Ode6C2H.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode6C2H.ode = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.ode
+peMA.Ode6C2H.mode = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.mode
 peMA.Ode6C2H.greekmelody = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.greekname
 peMA.Ode6C2H.melody = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.melody
 peMA.Ode6C2H.incipit = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.incipit
 peMA.Ode6C2H.text = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.text
 
-peMA.Ode6C21.ode = miscellanea_en_US_goadedes.misc.Ode6
-peMA.Ode6C21.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode6C21.ode = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.ode
+peMA.Ode6C21.mode = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.mode
 peMA.Ode6C21.greekmelody = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.greekname
 peMA.Ode6C21.melody = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.name
 peMA.Ode6C21.incipit = "Let clouds rain down…"
 peMA.Ode6C21.text = "Let clouds rain down on us from on high * and sprinkle us on earth with eternal joy, for Christ ascends today * unto His Father upon a cloud, * as if upon the chariot of the Cherubim."
 
-peMA.Ode6C22.ode = miscellanea_en_US_goadedes.misc.Ode6
-peMA.Ode6C22.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode6C22.ode = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.ode
+peMA.Ode6C22.mode = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.mode
 peMA.Ode6C22.melody = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.name
 peMA.Ode6C22.incipit = "Appearing in the likeness…"
 peMA.Ode6C22.text = "Appearing in the likeness of flesh, * You gathered into one things that formerly were separate, O Christ; * and You ascended, as Your beloved * Disciples gazed toward heaven, O tender-loving Lord."
 
-peMA.Ode6C23.ode = miscellanea_en_US_goadedes.misc.Ode6
-peMA.Ode6C23.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode6C23.ode = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.ode
+peMA.Ode6C23.mode = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.mode
 peMA.Ode6C23.melody = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.name
 peMA.Ode6C23.incipit = "The holy Angels…"
 peMA.Ode6C23.text = "The holy Angels, beholding Christ * united with our physical flesh, remarked, “Why are His garments red?” * Because He bears on His flesh the marks * of His all-holy Passion that He endured for us."
 
-peMA.Ode6C2T.ode = miscellanea_en_US_goadedes.misc.Ode6
-peMA.Ode6C2T.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode6C2T.ode = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.ode
+peMA.Ode6C2T.mode = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.mode
 peMA.Ode6C2T.melody = he.h.m4_en_US_goadedes.heHE.TinTheianTaftin.name
 peMA.Ode6C2T.incipit = "O Virgin pure…"
 peMA.Ode6C2T.text = "O Virgin pure, we extol and praise * your marvelous conceiving and childbirth, through which we have been saved * from death and ruin and suffering * and from the bleak imprisonment in the netherworld."
 
-peMA.Kontakion1.mode = miscellanea_en_US_goadedes.misc.Mode6
+peMA.Kontakion1.mode = he.a.m6_en_US_goadedes.heAU.TinYperImon.mode
 peMA.Kontakion1.greekmelody = he.a.m6_en_US_goadedes.heAU.TinYperImon.greekname
 peMA.Kontakion1.melody = he.a.m6_en_US_goadedes.heAU.TinYperImon.melody
 peMA.Kontakion1.incipit = he.a.m6_en_US_goadedes.heAU.TinYperImon.incipit
@@ -551,174 +551,174 @@ peSY.commemoration.narration.p06 = ""
 peSY.commemoration.narration.p07 = ""
 peSY.lastline = ""
 
-peMA.Ode7C1H.ode = miscellanea_en_US_goadedes.misc.Ode7
-peMA.Ode7C1H.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode7C1H.ode = he.h.m5_en_US_goadedes.heHE.OEnKaminoPyros.ode
+peMA.Ode7C1H.mode = he.h.m5_en_US_goadedes.heHE.OEnKaminoPyros.mode
 peMA.Ode7C1H.greekmelody = he.h.m5_en_US_goadedes.heHE.OEnKaminoPyros.greekname
 peMA.Ode7C1H.melody = he.h.m5_en_US_goadedes.heHE.OEnKaminoPyros.melody
 peMA.Ode7C1H.incipit = he.h.m5_en_US_goadedes.heHE.OEnKaminoPyros.incipit
 peMA.Ode7C1H.text = he.h.m5_en_US_goadedes.heHE.OEnKaminoPyros.text
 
-peMA.Ode7C11.ode = miscellanea_en_US_goadedes.misc.Ode7
-peMA.Ode7C11.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode7C11.ode = he.h.m5_en_US_goadedes.heHE.OEnKaminoPyros.ode
+peMA.Ode7C11.mode = he.h.m5_en_US_goadedes.heHE.OEnKaminoPyros.mode
 peMA.Ode7C11.greekmelody = he.h.m5_en_US_goadedes.heHE.OEnKaminoPyros.greekname
 peMA.Ode7C11.melody = he.h.m5_en_US_goadedes.heHE.OEnKaminoPyros.name
 peMA.Ode7C11.incipit = "Taken to heaven…"
 peMA.Ode7C11.text = "Taken to heaven upon a cloud of light, You saved the world. * You are the God of our fathers, Lord, and blessed are You."
 
-peMA.Ode7C12.ode = miscellanea_en_US_goadedes.misc.Ode7
-peMA.Ode7C12.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode7C12.ode = he.h.m5_en_US_goadedes.heHE.OEnKaminoPyros.ode
+peMA.Ode7C12.mode = he.h.m5_en_US_goadedes.heHE.OEnKaminoPyros.mode
 peMA.Ode7C12.melody = he.h.m5_en_US_goadedes.heHE.OEnKaminoPyros.name
 peMA.Ode7C12.incipit = "Upon Your shoulders…"
 peMA.Ode7C12.text = "Upon Your shoulders, O Christ, You took our errant human nature. * When You ascended, You brought it to Your Father and God."
 
-peMA.Ode7C13.ode = miscellanea_en_US_goadedes.misc.Ode7
-peMA.Ode7C13.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode7C13.ode = he.h.m5_en_US_goadedes.heHE.OEnKaminoPyros.ode
+peMA.Ode7C13.mode = he.h.m5_en_US_goadedes.heHE.OEnKaminoPyros.mode
 peMA.Ode7C13.melody = he.h.m5_en_US_goadedes.heHE.OEnKaminoPyros.name
 peMA.Ode7C13.incipit = "Unto Your bodiless Father…"
 peMA.Ode7C13.text = "Unto Your bodiless Father You ascended with Your body. * You are the God of our fathers, Lord, and blessed are You."
 
-peMA.Ode7C14.ode = miscellanea_en_US_goadedes.misc.Ode7
-peMA.Ode7C14.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode7C14.ode = he.h.m5_en_US_goadedes.heHE.OEnKaminoPyros.ode
+peMA.Ode7C14.mode = he.h.m5_en_US_goadedes.heHE.OEnKaminoPyros.mode
 peMA.Ode7C14.melody = he.h.m5_en_US_goadedes.heHE.OEnKaminoPyros.name
 peMA.Ode7C14.incipit = "Our human nature…"
 peMA.Ode7C14.text = "Our human nature had died because of sin; then You, O Savior, * truly assumed it and brought it to Your Father and God."
 
-peMA.Ode7C1T.ode = miscellanea_en_US_goadedes.misc.Ode7
-peMA.Ode7C1T.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode7C1T.ode = he.h.m5_en_US_goadedes.heHE.OEnKaminoPyros.ode
+peMA.Ode7C1T.mode = he.h.m5_en_US_goadedes.heHE.OEnKaminoPyros.mode
 peMA.Ode7C1T.melody = he.h.m5_en_US_goadedes.heHE.OEnKaminoPyros.name
 peMA.Ode7C1T.incipit = "You who were born…"
 peMA.Ode7C1T.text = "You who were born of a Virgin, making her the Theotokos, * You are the God of our fathers, Lord, and blessed are You."
 
-peMA.Ode7C2H.ode = miscellanea_en_US_goadedes.misc.Ode7
-peMA.Ode7C2H.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode7C2H.ode = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.ode
+peMA.Ode7C2H.mode = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.mode
 peMA.Ode7C2H.greekmelody = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.greekname
 peMA.Ode7C2H.melody = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.melody
 peMA.Ode7C2H.incipit = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.incipit
 peMA.Ode7C2H.text = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.text
 
-peMA.Ode7C21.ode = miscellanea_en_US_goadedes.misc.Ode7
-peMA.Ode7C21.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode7C21.ode = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.ode
+peMA.Ode7C21.mode = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.mode
 peMA.Ode7C21.greekmelody = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.greekname
 peMA.Ode7C21.melody = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.name
 peMA.Ode7C21.incipit = "Lord and Light…"
 peMA.Ode7C21.text = "Lord and Light, a cloud * of light came down and picked You up incomprehensibly * and took You up from the earth. * As You were ascending, the celestial hierarchies * were extolling You * with the Apostles, crying out, “Lord and God, You are blessed!”"
 
-peMA.Ode7C22.ode = miscellanea_en_US_goadedes.misc.Ode7
-peMA.Ode7C22.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode7C22.ode = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.ode
+peMA.Ode7C22.mode = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.mode
 peMA.Ode7C22.melody = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.name
 peMA.Ode7C22.incipit = "Let us all applaud…"
 peMA.Ode7C22.text = "Let us all applaud * and celebrate and clap our hands for the Ascension of Christ * and with the Psalmist sing, * “God ascended with a shout, the Lord with the sound * of the trumpet”; and, * coequal with the Father, He sits forever at His right hand."
 
-peMA.Ode7C23.ode = miscellanea_en_US_goadedes.misc.Ode7
-peMA.Ode7C23.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode7C23.ode = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.ode
+peMA.Ode7C23.mode = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.mode
 peMA.Ode7C23.melody = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.name
 peMA.Ode7C23.incipit = "Long ago the great…"
 peMA.Ode7C23.text = "Long ago the great * Moses the Prophet sang his ode, “Rejoice and worship Him,” * O all you sons of God * and heavenly Angels. Now to Christ the King of all, * who ascends today, * we all cry out, “O Lord, the God of our fathers, You are blessed.”"
 
-peMA.Ode7C2T.ode = miscellanea_en_US_goadedes.misc.Ode7
-peMA.Ode7C2T.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode7C2T.ode = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.ode
+peMA.Ode7C2T.mode = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.mode
 peMA.Ode7C2T.melody = he.h.m4_en_US_goadedes.heHE.OukElatrefsan.name
 peMA.Ode7C2T.incipit = "Paradoxical, the miracles…"
 peMA.Ode7C2T.text = "Paradoxical, * the miracles, O Lady full of grace! How you contained * the uncontainable God! * For our sake becoming poor when He assumed our flesh, * He revived mankind. * And now with glory great today, He ascends into the heavens."
 
-peMA.Ode8C1H.ode = miscellanea_en_US_goadedes.misc.Ode8
-peMA.Ode8C1H.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode8C1H.ode = he.h.m5_en_US_goadedes.heHE.TonEkPatrosProAionon.ode
+peMA.Ode8C1H.mode = he.h.m5_en_US_goadedes.heHE.TonEkPatrosProAionon.mode
 peMA.Ode8C1H.greekmelody = he.h.m5_en_US_goadedes.heHE.TonEkPatrosProAionon.greekname
 peMA.Ode8C1H.melody = he.h.m5_en_US_goadedes.heHE.TonEkPatrosProAionon.melody
 peMA.Ode8C1H.incipit = he.h.m5_en_US_goadedes.heHE.TonEkPatrosProAionon.incipit
 peMA.Ode8C1H.text = he.h.m5_en_US_goadedes.heHE.TonEkPatrosProAionon.text
 
-peMA.Ode8C11.ode = miscellanea_en_US_goadedes.misc.Ode8
-peMA.Ode8C11.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode8C11.ode = he.h.m5_en_US_goadedes.heHE.TonEkPatrosProAionon.ode
+peMA.Ode8C11.mode = he.h.m5_en_US_goadedes.heHE.TonEkPatrosProAionon.mode
 peMA.Ode8C11.greekmelody = he.h.m5_en_US_goadedes.heHE.TonEkPatrosProAionon.greekname
 peMA.Ode8C11.melody = he.h.m5_en_US_goadedes.heHE.TonEkPatrosProAionon.name
 peMA.Ode8C11.incipit = "He is the Giver of life…"
 peMA.Ode8C11.text = "He is the Giver of life, and in His two natures Christ flew up * into the heavens with glory and is seated with the Father there. * Praise Him, priests and people, exalt Him beyond measure, unto all the ages."
 
-peMA.Ode8C12.ode = miscellanea_en_US_goadedes.misc.Ode8
-peMA.Ode8C12.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode8C12.ode = he.h.m5_en_US_goadedes.heHE.TonEkPatrosProAionon.ode
+peMA.Ode8C12.mode = he.h.m5_en_US_goadedes.heHE.TonEkPatrosProAionon.mode
 peMA.Ode8C12.melody = he.h.m5_en_US_goadedes.heHE.TonEkPatrosProAionon.name
 peMA.Ode8C12.incipit = "You have delivered…"
 peMA.Ode8C12.text = "You have delivered creation from its bondage to idolatry * and to Your Father presented it, now free because of You, O Christ. * Savior, we extol and exalt You beyond measure, unto all the ages."
 
-peMA.Ode8C13.ode = miscellanea_en_US_goadedes.misc.Ode8
-peMA.Ode8C13.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode8C13.ode = he.h.m5_en_US_goadedes.heHE.TonEkPatrosProAionon.ode
+peMA.Ode8C13.mode = he.h.m5_en_US_goadedes.heHE.TonEkPatrosProAionon.mode
 peMA.Ode8C13.melody = he.h.m5_en_US_goadedes.heHE.TonEkPatrosProAionon.name
 peMA.Ode8C13.incipit = "By His divine condescension…"
 peMA.Ode8C13.text = "By His divine condescension has the Lord brought down the enemy, * and by His holy ascension He has lifted up humanity. * Praise Him, priests and people, exalt Him beyond measure, unto all the ages."
 
-peMA.Ode8C1T.ode = miscellanea_en_US_goadedes.misc.Ode8
-peMA.Ode8C1T.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode8C1T.ode = he.h.m5_en_US_goadedes.heHE.TonEkPatrosProAionon.ode
+peMA.Ode8C1T.mode = he.h.m5_en_US_goadedes.heHE.TonEkPatrosProAionon.mode
 peMA.Ode8C1T.melody = he.h.m5_en_US_goadedes.heHE.TonEkPatrosProAionon.name
 peMA.Ode8C1T.incipit = "O Virgin pure…"
 peMA.Ode8C1T.text = "O Virgin pure Theotokos, you are higher than the Cherubim, * for in your womb you had carried their own Master who is ridden by them. * Joining all the Angels, we mortals glorify Him, unto all the ages."
 
-peMA.Ode8C2H.ode = miscellanea_en_US_goadedes.misc.Ode8
-peMA.Ode8C2H.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode8C2H.ode = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.ode
+peMA.Ode8C2H.mode = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.mode
 peMA.Ode8C2H.greekmelody = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.greekname
 peMA.Ode8C2H.melody = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.melody
 peMA.Ode8C2H.incipit = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.incipit
 peMA.Ode8C2H.text = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.text
 
-peMA.Ode8C21.ode = miscellanea_en_US_goadedes.misc.Ode8
-peMA.Ode8C21.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode8C21.ode = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.ode
+peMA.Ode8C21.mode = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.mode
 peMA.Ode8C21.greekmelody = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.greekname
 peMA.Ode8C21.melody = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.name
 peMA.Ode8C21.incipit = "Two Angels appeared…"
 peMA.Ode8C21.text = "Two Angels appeared to the Apostles * when Christ had ascended, and they said to them, * “Why do you men stand and gaze * into heaven marveling? * This Jesus who was taken up into the heavens from you * will come again in the way as you saw Him; * as He alone is Judge, He will judge on earth all people.”"
 
-peMA.Ode8C22.ode = miscellanea_en_US_goadedes.misc.Ode8
-peMA.Ode8C22.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode8C22.ode = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.ode
+peMA.Ode8C22.mode = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.mode
 peMA.Ode8C22.melody = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.name
 peMA.Ode8C22.incipit = "Ascribe greatness…"
 peMA.Ode8C22.text = "Ascribe greatness to our God, O people, * together, and let us shout aloud to Him. * Make a joyful noise to Him. * Sing His praise and clap our hands. * Our God ascended into heaven from the earth today, * as Angels and Archangels extolled Him, * as their Lord and Master and Maker of the whole world."
 
-peMA.Ode8C23.ode = miscellanea_en_US_goadedes.misc.Ode8
-peMA.Ode8C23.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode8C23.ode = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.ode
+peMA.Ode8C23.mode = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.mode
 peMA.Ode8C23.melody = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.name
 peMA.Ode8C23.incipit = "Higher than the Angels…"
 peMA.Ode8C23.text = "Higher than the Angels is exalted * our nature that long ago had fallen down. * On the throne of God it now * sits incomprehensibly. * Come all and let us celebrate, and let us shout aloud, * “O all you works of the Lord, to all ages * sing praises to the Lord and exalt Him beyond measure.”"
 
-peMA.Ode8C2T.ode = miscellanea_en_US_goadedes.misc.Ode8
-peMA.Ode8C2T.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode8C2T.ode = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.ode
+peMA.Ode8C2T.mode = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.mode
 peMA.Ode8C2T.melody = he.h.m4_en_US_goadedes.heHE.PaidasEvageis.name
 peMA.Ode8C2T.incipit = "Your Son and our God…"
 peMA.Ode8C2T.text = "Your Son and our God, O Theotokos, * plundered death and Hades by His Cross. * He rose within three days and showed * himself to His Disciples and friends. * Then He ascended into heaven after forty days. * And we now worship Him and extol you, * and we glorify you and Him to all the ages."
 
-peMA.Ode9C1H.ode = miscellanea_en_US_goadedes.misc.Ode9
-peMA.Ode9C1H.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode9C1H.ode = he.h.m5_en_US_goadedes.heHE.SeTinYperNoun.ode
+peMA.Ode9C1H.mode = he.h.m5_en_US_goadedes.heHE.SeTinYperNoun.mode
 peMA.Ode9C1H.greekmelody = he.h.m5_en_US_goadedes.heHE.SeTinYperNoun.greekname
 peMA.Ode9C1H.melody = he.h.m5_en_US_goadedes.heHE.SeTinYperNoun.melody
 peMA.Ode9C1H.incipit = he.h.m5_en_US_goadedes.heHE.SeTinYperNoun.incipit
 peMA.Ode9C1H.text = he.h.m5_en_US_goadedes.heHE.SeTinYperNoun.text
 
-peMA.Ode9C11.ode = miscellanea_en_US_goadedes.misc.Ode9
-peMA.Ode9C11.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode9C11.ode = he.h.m5_en_US_goadedes.heHE.SeTinYperNoun.ode
+peMA.Ode9C11.mode = he.h.m5_en_US_goadedes.heHE.SeTinYperNoun.mode
 peMA.Ode9C11.greekmelody = he.h.m5_en_US_goadedes.heHE.SeTinYperNoun.greekname
 peMA.Ode9C11.melody = he.h.m5_en_US_goadedes.heHE.SeTinYperNoun.name
 peMA.Ode9C11.incipit = "Watching You…"
 peMA.Ode9C11.text = "Watching You the world’s Redeemer, O Christ our God, * be divinely exalted into heaven, with fear and awe * the Apostles exultantly magnified You."
 
-peMA.Ode9C12.ode = miscellanea_en_US_goadedes.misc.Ode9
-peMA.Ode9C12.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode9C12.ode = he.h.m5_en_US_goadedes.heHE.SeTinYperNoun.ode
+peMA.Ode9C12.mode = he.h.m5_en_US_goadedes.heHE.SeTinYperNoun.mode
 peMA.Ode9C12.melody = he.h.m5_en_US_goadedes.heHE.SeTinYperNoun.name
 peMA.Ode9C12.incipit = "Watching as Your body…"
 peMA.Ode9C12.text = "Watching as Your body, which was deified, O Christ, * was ascending into the heights of heaven, the Angels, * one to another, signaled, “This is truly our God.”"
 
-peMA.Ode9C13.ode = miscellanea_en_US_goadedes.misc.Ode9
-peMA.Ode9C13.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode9C13.ode = he.h.m5_en_US_goadedes.heHE.SeTinYperNoun.ode
+peMA.Ode9C13.mode = he.h.m5_en_US_goadedes.heHE.SeTinYperNoun.mode
 peMA.Ode9C13.melody = he.h.m5_en_US_goadedes.heHE.SeTinYperNoun.name
 peMA.Ode9C13.incipit = "Christ our God…"
 peMA.Ode9C13.text = "Christ our God, as incorporeal orders beheld * You ascending on clouds into the heavens, they cried aloud, * “This is the King of glory. Lift the gates for Him!”"
 
-peMA.Ode9C14.ode = miscellanea_en_US_goadedes.misc.Ode9
-peMA.Ode9C14.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode9C14.ode = he.h.m5_en_US_goadedes.heHE.SeTinYperNoun.ode
+peMA.Ode9C14.mode = he.h.m5_en_US_goadedes.heHE.SeTinYperNoun.mode
 peMA.Ode9C14.melody = he.h.m5_en_US_goadedes.heHE.SeTinYperNoun.name
 peMA.Ode9C14.incipit = "You descended…"
 peMA.Ode9C14.text = "You descended even to the netherworld, O Lord, * and You saved all humanity; and now You exalted it * by Your glorious ascension. We magnify You."
 
-peMA.Ode9C1T.ode = miscellanea_en_US_goadedes.misc.Ode9
-peMA.Ode9C1T.mode = miscellanea_en_US_goadedes.misc.Mode5
+peMA.Ode9C1T.ode = he.h.m5_en_US_goadedes.heHE.SeTinYperNoun.ode
+peMA.Ode9C1T.mode = he.h.m5_en_US_goadedes.heHE.SeTinYperNoun.mode
 peMA.Ode9C1T.melody = he.h.m5_en_US_goadedes.heHE.SeTinYperNoun.name
 peMA.Ode9C1T.incipit = "Theotokos, as the Mother…"
 peMA.Ode9C1T.text = "Theotokos, as the Mother of Christ God, rejoice! * As you witnessed Your Son ascend to heaven from earth today * on the clouds with the Angels, you magnified Him."
@@ -726,57 +726,57 @@ peMA.Ode9C1T.text = "Theotokos, as the Mother of Christ God, rejoice! * As you w
 peMA.Ode9C2M01.incipit = "The Angels, beholding…"
 peMA.Ode9C2M01.text = "The Angels, beholding the Lord’s ascension, were filled with great astonishment, * at how with glory He was lifted from the earth into heaven."
 
-peMA.Ode9C2H.ode = miscellanea_en_US_goadedes.misc.Ode9
-peMA.Ode9C2H.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode9C2H.ode = he.h.m4_en_US_goadedes.heHE.ApasGigenis.ode
+peMA.Ode9C2H.mode = he.h.m4_en_US_goadedes.heHE.ApasGigenis.mode
 peMA.Ode9C2H.greekmelody = he.h.m4_en_US_goadedes.heHE.ApasGigenis.greekname
 peMA.Ode9C2H.melody = he.h.m4_en_US_goadedes.heHE.ApasGigenis.melody
 peMA.Ode9C2H.incipit = he.h.m4_en_US_goadedes.heHE.ApasGigenis.incipit
 peMA.Ode9C2H.text = he.h.m4_en_US_goadedes.heHE.ApasGigenis.text
 
-peMA.Ode9C21.ode = miscellanea_en_US_goadedes.misc.Ode9
-peMA.Ode9C21.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode9C21.ode = he.h.m4_en_US_goadedes.heHE.ApasGigenis.ode
+peMA.Ode9C21.mode = he.h.m4_en_US_goadedes.heHE.ApasGigenis.mode
 peMA.Ode9C21.greekmelody = he.h.m4_en_US_goadedes.heHE.ApasGigenis.greekname
 peMA.Ode9C21.melody = he.h.m4_en_US_goadedes.heHE.ApasGigenis.name
 peMA.Ode9C21.incipit = "Oh, the gifts of God…"
 peMA.Ode9C21.text = "Oh, the gifts of God, * beyond comprehension! Oh, the awesome mystery! * For the Lord and Ruler of all * from earth ascended to heaven, whence He came, * and sent to His Disciples the all-holy Spirit of God, * who illumined their souls and their intellects, * and effectively set them afire with grace."
 
-peMA.Ode9C22.ode = miscellanea_en_US_goadedes.misc.Ode9
-peMA.Ode9C22.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode9C22.ode = he.h.m4_en_US_goadedes.heHE.ApasGigenis.ode
+peMA.Ode9C22.mode = he.h.m4_en_US_goadedes.heHE.ApasGigenis.mode
 peMA.Ode9C22.melody = he.h.m4_en_US_goadedes.heHE.ApasGigenis.name
 peMA.Ode9C22.incipit = "To the sacred corps…"
 peMA.Ode9C22.text = "To the sacred corps * of holy Disciples did the risen Lord command, * “Stay here in Jerusalem, * until I send you another Comforter, * who shares the Father’s throne and is of equal honor with Me, * whom you see now taken up into the heights, * being carried aloft on a cloud of light.”"
 
-peMA.Ode9C23.ode = miscellanea_en_US_goadedes.misc.Ode9
-peMA.Ode9C23.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode9C23.ode = he.h.m4_en_US_goadedes.heHE.ApasGigenis.ode
+peMA.Ode9C23.mode = he.h.m4_en_US_goadedes.heHE.ApasGigenis.mode
 peMA.Ode9C23.melody = he.h.m4_en_US_goadedes.heHE.ApasGigenis.name
 peMA.Ode9C23.incipit = "Even though the Lord…"
 peMA.Ode9C23.text = "Even though the Lord * became poor assuming flesh, now His magnificence * higher than the heavens is raised. * Our fallen nature is honored evermore * by session with the Father. Therefore let us celebrate * and with one voice jubilantly cry aloud, * and with gladness of heart let us clap our hands."
 
-peMA.Ode9C2T.ode = miscellanea_en_US_goadedes.misc.Ode9
-peMA.Ode9C2T.mode = miscellanea_en_US_goadedes.misc.Mode4
+peMA.Ode9C2T.ode = he.h.m4_en_US_goadedes.heHE.ApasGigenis.ode
+peMA.Ode9C2T.mode = he.h.m4_en_US_goadedes.heHE.ApasGigenis.mode
 peMA.Ode9C2T.melody = he.h.m4_en_US_goadedes.heHE.ApasGigenis.name
 peMA.Ode9C2T.incipit = "Visibly from you…"
 peMA.Ode9C2T.text = "Visibly from you, * O all-blameless Virgin, Light from Light has shone on all, * and He has entirely * dispelled the darkness of deathly godlessness * and led into the light those who had lain asleep in the night. * Therefore as all generations ought to do, * we the faithful forever will call you blessed."
 
-peMA.Exaposteilarion1.mode = miscellanea_en_US_goadedes.misc.Mode2
+peMA.Exaposteilarion1.mode = he.a.m2_en_US_goadedes.heAU.TonMathitonOrontonSe.mode
 peMA.Exaposteilarion1.greekmelody = he.a.m2_en_US_goadedes.heAU.TonMathitonOrontonSe.greekname
 peMA.Exaposteilarion1.melody = he.a.m2_en_US_goadedes.heAU.TonMathitonOrontonSe.melody
 peMA.Exaposteilarion1.incipit = he.a.m2_en_US_goadedes.heAU.TonMathitonOrontonSe.incipit
 peMA.Exaposteilarion1.text = he.a.m2_en_US_goadedes.heAU.TonMathitonOrontonSe.text
 
-peMA.Lauds1.mode = miscellanea_en_US_goadedes.misc.Mode1
+peMA.Lauds1.mode = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.mode
 peMA.Lauds1.greekmelody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.greekname
 peMA.Lauds1.melody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.name
 peMA.Lauds1.incipit = "…"
 peMA.Lauds1.text = ""
 
-peMA.Lauds2.mode = miscellanea_en_US_goadedes.misc.Mode1
+peMA.Lauds2.mode = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.mode
 peMA.Lauds2.greekmelody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.greekname
 peMA.Lauds2.melody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.name
 peMA.Lauds2.incipit = "…"
 peMA.Lauds2.text = ""
 
-peMA.Lauds3.mode = miscellanea_en_US_goadedes.misc.Mode1
+peMA.Lauds3.mode = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.mode
 peMA.Lauds3.greekmelody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.greekname
 peMA.Lauds3.melody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.name
 peMA.Lauds3.incipit = "…"

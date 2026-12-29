@@ -66,7 +66,7 @@ peMA.Lauds1.melody = miscellanea_en_US_goadedes.misc.Automelon
 peMA.Lauds1.incipit = oc.m8.d1_en_US_goadedes.ocMA.Lauds1.incipit
 peMA.Lauds1.text = oc.m8.d1_en_US_goadedes.ocMA.Lauds1.text
 
-peMA.Lauds2.mode = miscellanea_en_US_goadedes.misc.Mode8
+peMA.Lauds2.mode = he.a.m8_en_US_goadedes.heAU.KyrieEiKaiKritirio.mode
 peMA.Lauds2.melody = he.a.m8_en_US_goadedes.heAU.KyrieEiKaiKritirio.name
 peMA.Lauds2.incipit = oc.m8.d1_en_US_goadedes.ocMA.Lauds2.incipit
 peMA.Lauds2.text = oc.m8.d1_en_US_goadedes.ocMA.Lauds2.text

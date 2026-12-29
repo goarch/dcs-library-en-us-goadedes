@@ -14,18 +14,18 @@ peHO.note2 = ""
 peDA.dismissal = dismissals_en_US_goadedes.dis00.pentecost
 peDA.dismissal.incipit = dismissals_en_US_goadedes.dis00.pentecost.incipit
 
-peVE.Stichera01.mode = miscellanea_en_US_goadedes.misc.Mode4
+peVE.Stichera01.mode = he.a.m4_en_US_goadedes.heAU.EdokasSimeiosin.mode
 peVE.Stichera01.greekmelody = he.a.m4_en_US_goadedes.heAU.EdokasSimeiosin.greekname
 peVE.Stichera01.melody = he.a.m4_en_US_goadedes.heAU.EdokasSimeiosin.name
 peVE.Stichera01.incipit = "…"
 peVE.Stichera01.text = ""
 
-peVE.Stichera02.mode = miscellanea_en_US_goadedes.misc.Mode4
+peVE.Stichera02.mode = he.a.m4_en_US_goadedes.heAU.EdokasSimeiosin.mode
 peVE.Stichera02.melody = he.a.m4_en_US_goadedes.heAU.EdokasSimeiosin.name
 peVE.Stichera02.incipit = "…"
 peVE.Stichera02.text = ""
 
-peVE.Stichera03.mode = miscellanea_en_US_goadedes.misc.Mode4
+peVE.Stichera03.mode = he.a.m4_en_US_goadedes.heAU.EdokasSimeiosin.mode
 peVE.Stichera03.melody = he.a.m4_en_US_goadedes.heAU.EdokasSimeiosin.name
 peVE.Stichera03.incipit = "…"
 peVE.Stichera03.text = ""
@@ -35,18 +35,18 @@ peVE.SticGlory.melody = ""
 peVE.SticGlory.incipit = "…"
 peVE.SticGlory.text = ""
 
-peVE.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode1
+peVE.Aposticha1.mode = he.a.m1_en_US_goadedes.heAU.PaneffimoiMartyres.mode
 peVE.Aposticha1.greekmelody = he.a.m1_en_US_goadedes.heAU.PaneffimoiMartyres.greekname
 peVE.Aposticha1.melody = he.a.m1_en_US_goadedes.heAU.PaneffimoiMartyres.name
 peVE.Aposticha1.incipit = "…"
 peVE.Aposticha1.text = ""
 
-peVE.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode1
+peVE.Aposticha2.mode = he.a.m1_en_US_goadedes.heAU.PaneffimoiMartyres.mode
 peVE.Aposticha2.melody = he.a.m1_en_US_goadedes.heAU.PaneffimoiMartyres.name
 peVE.Aposticha2.incipit = "…"
 peVE.Aposticha2.text = ""
 
-peVE.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode1
+peVE.Aposticha3.mode = he.a.m1_en_US_goadedes.heAU.PaneffimoiMartyres.mode
 peVE.Aposticha3.melody = he.a.m1_en_US_goadedes.heAU.PaneffimoiMartyres.name
 peVE.Aposticha3.incipit = "…"
 peVE.Aposticha3.text = ""
@@ -56,7 +56,7 @@ peVE.AposGlory.melody = pe.d120_en_US_goadedes.peVE.LityGlory.melody
 peVE.AposGlory.incipit = pe.d120_en_US_goadedes.peVE.LityGlory.incipit
 peVE.AposGlory.text = pe.d120_en_US_goadedes.peVE.LityGlory.text
 
-peMA.Kathisma11.mode = miscellanea_en_US_goadedes.misc.Mode8
+peMA.Kathisma11.mode = he.a.m8_en_US_goadedes.heAU.ToProstachthen.mode
 peMA.Kathisma11.greekmelody = he.a.m8_en_US_goadedes.heAU.ToProstachthen.greekname
 peMA.Kathisma11.melody = he.a.m8_en_US_goadedes.heAU.ToProstachthen.name
 peMA.Kathisma11.incipit = pe.d120_en_US_goadedes.peMA.Kathisma31.incipit
@@ -68,18 +68,18 @@ peMA.Kathisma21.melody = pe.d120_en_US_goadedes.peMA.Ode3Kathisma1.melody
 peMA.Kathisma21.incipit = pe.d120_en_US_goadedes.peMA.Ode3Kathisma1.incipit
 peMA.Kathisma21.text = pe.d120_en_US_goadedes.peMA.Ode3Kathisma1.text
 
-peMA.Aposticha1.mode = miscellanea_en_US_goadedes.misc.Mode1
+peMA.Aposticha1.mode = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.mode
 peMA.Aposticha1.greekmelody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.greekname
 peMA.Aposticha1.melody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.name
 peMA.Aposticha1.incipit = "…"
 peMA.Aposticha1.text = ""
 
-peMA.Aposticha2.mode = miscellanea_en_US_goadedes.misc.Mode1
+peMA.Aposticha2.mode = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.mode
 peMA.Aposticha2.melody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.name
 peMA.Aposticha2.incipit = "…"
 peMA.Aposticha2.text = ""
 
-peMA.Aposticha3.mode = miscellanea_en_US_goadedes.misc.Mode1
+peMA.Aposticha3.mode = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.mode
 peMA.Aposticha3.melody = he.a.m1_en_US_goadedes.heAU.TonOuranionTagmaton.name
 peMA.Aposticha3.incipit = "…"
 peMA.Aposticha3.text = ""

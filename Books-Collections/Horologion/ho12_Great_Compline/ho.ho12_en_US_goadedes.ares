@@ -139,19 +139,19 @@ hoCO.Key1207.rubric = ""
 
 hoCO.Key1300.rubric = ""
 hoCO.Key1301.rubric = ""
-hoCO.Key1301.mode = miscellanea_en_US_goadedes.misc.Mode2
+hoCO.Key1301.mode = he.a.m2_en_US_goadedes.heAU.OteEkTouXylou.mode
 hoCO.Key1301.melody = he.a.m2_en_US_goadedes.heAU.OteEkTouXylou.name
 hoCO.Key1301.incipit = oc.m2.d5_en_US_goadedes.ocVE.AposTheotokion.incipit
 hoCO.Key1301.text = oc.m2.d5_en_US_goadedes.ocVE.AposTheotokion.text
 
 hoCO.Key1302.rubric = ""
-hoCO.Key1302.mode = miscellanea_en_US_goadedes.misc.Mode1
+hoCO.Key1302.mode = he.a.m1_en_US_goadedes.heAU.PaneffimoiMartyres.mode
 hoCO.Key1302.melody = he.a.m1_en_US_goadedes.heAU.PaneffimoiMartyres.name
 hoCO.Key1302.incipit = oc.m1.d3_en_US_goadedes.ocMA.AposTheotokion.incipit
 hoCO.Key1302.text = oc.m1.d3_en_US_goadedes.ocMA.AposTheotokion.text
 
 hoCO.Key1303.rubric = ""
-hoCO.Key1303.mode = miscellanea_en_US_goadedes.misc.Mode1
+hoCO.Key1303.mode = he.a.m1_en_US_goadedes.heAU.PaneffimoiMartyres.mode
 hoCO.Key1303.melody = he.a.m1_en_US_goadedes.heAU.PaneffimoiMartyres.name
 hoCO.Key1303.incipit = "…"
 hoCO.Key1303.text = ""
